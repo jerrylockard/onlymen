@@ -5,6 +5,7 @@ import {useLingui} from '@lingui/react'
 import {Trans} from '@lingui/react/macro'
 
 import {useWebMediaQueries} from '#/lib/hooks/useWebMediaQueries'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {ErrorBoundary} from '#/view/com/util/ErrorBoundary'
 import {Logo} from '#/view/icons/Logo'
 import {Logotype} from '#/view/icons/Logotype'
@@ -165,20 +166,18 @@ function Footer() {
       ]}>
       <InlineLinkText
         label={_(msg`Learn more about OnlyMen`)}
-        to="https://bsky.social">
-        <Trans>Business</Trans>
+        to={SUPPORT_LINKS.home}>
+        <Trans comment="Link to the OnlyMen website">About</Trans>
       </InlineLinkText>
       <InlineLinkText
-        label={_(msg`Read the OnlyMen blog`)}
-        to="https://bsky.social/about/blog">
-        <Trans>Blog</Trans>
+        label={_(msg`Read the Terms of Service`)}
+        to={SUPPORT_LINKS.terms}>
+        <Trans>Terms</Trans>
       </InlineLinkText>
       <InlineLinkText
-        label={_(msg`See jobs at OnlyMen`)}
-        to="https://bsky.social/about/join">
-        <Trans comment="Link to a page with job openings at OnlyMen">
-          Jobs
-        </Trans>
+        label={_(msg`Read the Privacy Policy`)}
+        to={SUPPORT_LINKS.privacy}>
+        <Trans>Privacy</Trans>
       </InlineLinkText>
 
       <View style={a.flex_1} />

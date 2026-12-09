@@ -72,6 +72,21 @@ describe('MetricsClient', () => {
     jest.clearAllMocks()
   })
 
+  it('sends nothing when no metrics host is set', async () => {
+    const mutableEnv = env as {METRICS_API_HOST: string}
+    const host = mutableEnv.METRICS_API_HOST
+    mutableEnv.METRICS_API_HOST = ''
+    try {
+      const client = new MetricsClient<TestEvents>()
+      client.track('click', {button: 'submit'})
+      client.flush()
+      await jest.advanceTimersByTimeAsync(10_000)
+      expect(fetchMock).not.toHaveBeenCalled()
+    } finally {
+      mutableEnv.METRICS_API_HOST = host
+    }
+  })
+
   it('flushes events on interval', async () => {
     const client = new MetricsClient<TestEvents>()
     client.track('click', {button: 'submit'})

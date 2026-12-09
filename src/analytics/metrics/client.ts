@@ -57,8 +57,6 @@ export class MetricsClient<M extends Record<string, any>> {
     payload: M[E],
     metadata: Record<string, any> = {},
   ) {
-    this.start()
-
     const e: Event<M> = {
       source: 'app',
       time: Date.now(),
@@ -66,9 +64,17 @@ export class MetricsClient<M extends Record<string, any>> {
       payload,
       metadata,
     }
-    this.queue.push(e)
 
     logger.debug(`event: ${e.event as string}`, e)
+
+    /*
+     * No metrics host configured (the OnlyMen default): drop the event so
+     * nothing is queued or sent. See docs/analytics.md.
+     */
+    if (!env.METRICS_API_HOST) return
+
+    this.start()
+    this.queue.push(e)
 
     if (this.queue.length > this.maxBatchSize) {
       this.flush()

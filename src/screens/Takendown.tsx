@@ -13,6 +13,7 @@ import {
   MOD_PROXY_SERVICE,
 } from '#/lib/constants'
 import {cleanError} from '#/lib/strings/errors'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {useAppviewClient, useSession, useSessionApi} from '#/state/session'
 import {CharProgress} from '#/view/com/composer/char-progress/CharProgress'
 import {Logo} from '#/view/icons/Logo'
@@ -212,7 +213,7 @@ export function Takendown() {
                   Your account was found to be in violation of the{' '}
                   <SimpleInlineLinkText
                     label={_(msg`OnlyMen Terms of Service`)}
-                    to="https://bsky.social/about/support/tos"
+                    to={SUPPORT_LINKS.terms}
                     style={[a.text_md, a.leading_snug]}>
                     OnlyMen Terms of Service
                   </SimpleInlineLinkText>

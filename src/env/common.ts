@@ -84,25 +84,30 @@ export const MOD_PROXY_DID: DidString | undefined =
   process.env.EXPO_PUBLIC_MOD_PROXY_DID
 
 /**
- * Metrics API host
+ * Metrics (usage analytics) API host. OnlyMen ships with no default so the
+ * app never sends usage events to Bluesky's servers. Empty means metrics are
+ * off. See docs/analytics.md.
  */
 export const METRICS_API_HOST: string =
-  process.env.EXPO_PUBLIC_METRICS_API_HOST || 'https://events.bsky.app'
+  process.env.EXPO_PUBLIC_METRICS_API_HOST || ''
 
 /**
- * Growthbook API host
+ * Growthbook (feature flags and experiments) API host. Empty means off, and
+ * every feature flag uses its built-in default. See docs/analytics.md.
  */
 export const GROWTHBOOK_API_HOST: string =
-  process.env.EXPO_PUBLIC_GROWTHBOOK_API_HOST || `${METRICS_API_HOST}/gb`
+  process.env.EXPO_PUBLIC_GROWTHBOOK_API_HOST ||
+  (METRICS_API_HOST ? `${METRICS_API_HOST}/gb` : '')
 
 /**
- * Growthbook client key
+ * Growthbook client key. Empty means off. See docs/analytics.md.
  */
 export const GROWTHBOOK_CLIENT_KEY: string =
-  process.env.EXPO_PUBLIC_GROWTHBOOK_CLIENT_KEY || 'sdk-7gkUkGy9wguUjyFe'
+  process.env.EXPO_PUBLIC_GROWTHBOOK_CLIENT_KEY || ''
 
 /**
- * Sentry DSN for telemetry
+ * Sentry DSN for crash and error reports. Unset means Sentry is off. See
+ * docs/analytics.md.
  */
 export const SENTRY_DSN: string | undefined = process.env.EXPO_PUBLIC_SENTRY_DSN
 
@@ -114,7 +119,7 @@ export const SENTRY_DSN: string | undefined = process.env.EXPO_PUBLIC_SENTRY_DSN
  * name. Source map uploads must use the same name, see `SENTRY_RELEASE` in
  * the CI workflows, `Dockerfile` and `scripts/post-web-build.js`.
  */
-export const SENTRY_RELEASE = `xyz.blueskyweb.app@${RELEASE_VERSION}`
+export const SENTRY_RELEASE = `gay.onlymen.app@${RELEASE_VERSION}`
 
 /**
  * Bitdrift API key. If undefined, Bitdrift should be disabled.

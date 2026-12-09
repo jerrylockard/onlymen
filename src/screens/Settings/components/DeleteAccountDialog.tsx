@@ -7,6 +7,7 @@ import {Trans} from '@lingui/react/macro'
 import {useCleanError} from '#/lib/hooks/useCleanError'
 import {sanitizeHandle} from '#/lib/strings/handles'
 import {checkAndFormatResetCode} from '#/lib/strings/password'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {logger} from '#/logger'
 import {
   useChatClient,
@@ -336,7 +337,7 @@ function DeleteAccountDialogInner({
                 </Span>{' '}
                 and all associated data. Note that this will affect any other{' '}
                 <SimpleInlineLinkText
-                  to="https://bsky.social/about/faq"
+                  to={SUPPORT_LINKS.help}
                   label={_(msg`AT Protocol FAQ`)}>
                   AT Protocol
                 </SimpleInlineLinkText>{' '}

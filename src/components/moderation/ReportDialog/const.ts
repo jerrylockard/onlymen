@@ -1,12 +1,13 @@
 import {applicationId} from 'expo-application'
 
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {type ParsedReportSubject} from '#/components/moderation/ReportDialog/types'
 import {IS_ANDROID, IS_IOS, IS_WEB} from '#/env'
 import {com, tools} from '#/lexicons'
 
-export const DMCA_LINK = 'https://bsky.social/about/support/copyright'
-export const SUPPORT_PAGE = 'https://bsky.social/about/support'
-export const NCII_FORM = 'https://forms.bsky.app/f/ncii'
+export const DMCA_LINK = SUPPORT_LINKS.copyright
+export const SUPPORT_PAGE = SUPPORT_LINKS.support
+export const NCII_FORM = SUPPORT_LINKS.reportNcii
 
 /**
  * Identifies this client as the source of a report.

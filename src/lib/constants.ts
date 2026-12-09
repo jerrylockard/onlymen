@@ -2,6 +2,7 @@ import {type Insets, Platform} from 'react-native'
 import {type Service} from '@atproto/lex'
 import {api} from '@bsky/sdk'
 
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {BLUESKY_PROXY_DID, CHAT_PROXY_DID, IS_DEV, MOD_PROXY_DID} from '#/env'
 import {type app} from '#/lexicons'
 
@@ -12,12 +13,11 @@ export const BSKY_SERVICE = 'https://bsky.social'
 export const BSKY_SERVICE_DID = 'did:web:bsky.social'
 export const PUBLIC_BSKY_SERVICE = 'https://public.api.bsky.app'
 export const DEFAULT_SERVICE = BSKY_SERVICE
-const HELP_DESK_LANG = 'en-us'
-export const HELP_DESK_URL = `https://blueskyweb.zendesk.com/hc/${HELP_DESK_LANG}`
+export const HELP_DESK_URL = SUPPORT_LINKS.help
 export const CHAT_SERVICE = 'https://api.bsky.chat'
 export const EMBED_SERVICE = 'https://embed.bsky.app'
 export const EMBED_SCRIPT = `${EMBED_SERVICE}/static/embed.js`
-export const BSKY_DOWNLOAD_URL = 'https://bsky.app/download'
+export const BSKY_DOWNLOAD_URL = SUPPORT_LINKS.home
 export const STARTER_PACK_DEFAULT_SIZE = 150
 export const STARTER_PACK_MAX_SIZE = 500
 export const CARD_ASPECT_RATIO = 1200 / 630
@@ -42,22 +42,16 @@ export const DISCOVER_DEBUG_DIDS: Record<string, true> = {
   'did:plc:2dzyut5lxna5ljiaasgeuffz': true, // darrin.bsky.team
 }
 
-const BASE_FEEDBACK_FORM_URL = `${HELP_DESK_URL}/requests/new`
-export function FEEDBACK_FORM_URL({
-  email,
-  handle,
-}: {
+/**
+ * Feedback link. The email and handle are accepted so callers don't need to
+ * change, but they are not added to the URL: OnlyMen's support page doesn't
+ * read them, and personal details shouldn't sit in a link.
+ */
+export function FEEDBACK_FORM_URL(_details: {
   email?: string
   handle?: string
 }): string {
-  let str = BASE_FEEDBACK_FORM_URL
-  if (email) {
-    str += `?tf_anonymous_requester_email=${encodeURIComponent(email)}`
-    if (handle) {
-      str += `&tf_17205412673421=${encodeURIComponent(handle)}`
-    }
-  }
-  return str
+  return SUPPORT_LINKS.support
 }
 
 export const MAX_DISPLAY_NAME = 64
@@ -142,7 +136,7 @@ export function LINK_FAVICON_PROXY() {
   return IS_DEV ? STAGING_LINK_FAVICON_PROXY : PROD_LINK_FAVICON_PROXY
 }
 
-export const STATUS_PAGE_URL = 'https://status.bsky.app/'
+export const STATUS_PAGE_URL = SUPPORT_LINKS.status
 
 // Hitslop constants
 export const createHitslop = (size: number): Insets => ({
@@ -235,15 +229,14 @@ export const EMOJI_REACTION_LIMIT = 5
 
 export const urls = {
   website: {
+    /** These were Bluesky blog posts. They point to OnlyMen help for now. */
     blog: {
-      findFriendsAnnouncement:
-        'https://bsky.social/about/blog/12-16-2025-find-friends',
-      initialVerificationAnnouncement: `https://bsky.social/about/blog/04-21-2025-verification`,
-      searchTipsAndTricks: 'https://bsky.social/about/blog/05-31-2024-search',
+      findFriendsAnnouncement: SUPPORT_LINKS.help,
+      initialVerificationAnnouncement: SUPPORT_LINKS.help,
+      searchTipsAndTricks: SUPPORT_LINKS.help,
     },
     support: {
-      findFriendsPrivacyPolicy:
-        'https://bsky.social/about/support/find-friends-privacy-policy',
+      findFriendsPrivacyPolicy: SUPPORT_LINKS.privacy,
     },
   },
 }
@@ -300,8 +293,8 @@ export const MOD_PROXY_SERVICE: Service = `${MOD_PROXY_DID || api.moderation.did
 export const NOTIF_SERVICE: Service = `${BLUESKY_PROXY_DID}#bsky_notif`
 
 export const webLinks = {
-  tos: `https://bsky.social/about/support/tos`,
-  privacy: `https://bsky.social/about/support/privacy-policy`,
-  community: `https://bsky.social/about/support/community-guidelines`,
-  communityDeprecated: `https://bsky.social/about/support/community-guidelines-deprecated`,
+  tos: SUPPORT_LINKS.terms,
+  privacy: SUPPORT_LINKS.privacy,
+  community: SUPPORT_LINKS.guidelines,
+  communityDeprecated: SUPPORT_LINKS.guidelines,
 }

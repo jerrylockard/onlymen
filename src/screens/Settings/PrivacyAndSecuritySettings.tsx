@@ -4,6 +4,7 @@ import {Trans} from '@lingui/react/macro'
 import {type NativeStackScreenProps} from '@react-navigation/native-stack'
 
 import {type CommonNavigatorParams} from '#/lib/routes/types'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {useNotificationDeclarationQuery} from '#/state/queries/activity-subscriptions'
 import {useAppPasswordsQuery} from '#/state/queries/app-passwords'
 import {useSession} from '#/state/session'
@@ -129,7 +130,7 @@ export function PrivacyAndSecuritySettingsScreen({}: Props) {
                       label={_(
                         msg`Learn more about what is public on OnlyMen.`,
                       )}
-                      to="https://blueskyweb.zendesk.com/hc/en-us/articles/15835264007693-Data-Privacy">
+                      to={SUPPORT_LINKS.privacy}>
                       <Trans>Learn more about what is public on OnlyMen.</Trans>
                     </InlineLinkText>
                   </Admonition.Text>

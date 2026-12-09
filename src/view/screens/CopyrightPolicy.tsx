@@ -9,6 +9,7 @@ import {
   type NativeStackScreenProps,
 } from '#/lib/routes/types'
 import {s} from '#/lib/styles'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {TextLink} from '#/view/com/util/Link'
 import {Text} from '#/view/com/util/text/Text'
 import {ScrollView} from '#/view/com/util/Views'
@@ -30,8 +31,8 @@ export const CopyrightPolicyScreen = (_props: Props) => {
               The Copyright Policy has been moved to{' '}
               <TextLink
                 style={pal.link}
-                href="https://bsky.social/about/support/copyright"
-                text="bsky.social/about/support/copyright"
+                href={SUPPORT_LINKS.copyright}
+                text={SUPPORT_LINKS.copyright.replace('https://', '')}
               />
             </Trans>
           </Text>
