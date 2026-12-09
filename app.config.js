@@ -25,14 +25,10 @@ module.exports = function (_config) {
   const IS_DEV = !IS_TESTFLIGHT && !IS_PRODUCTION
 
   const ASSOCIATED_DOMAINS = [
-    'applinks:bsky.app',
-    'applinks:staging.bsky.app',
-    'appclips:bsky.app',
-    'appclips:go.bsky.app', // Allows App Clip to work when scanning QR codes
-    // Password AutoFill offers credentials saved for either site (bsky.social
-    // is the account host). Both serve a matching apple-app-site-association.
-    'webcredentials:bsky.app',
-    'webcredentials:bsky.social',
+    'applinks:onlymen.gay',
+    'appclips:onlymen.gay',
+    // Password AutoFill offers credentials saved for this site.
+    'webcredentials:onlymen.gay',
     // When testing local services, enter an ngrok (et al) domain here. It must use a standard HTTP/HTTPS port.
     ...(IS_DEV || IS_TESTFLIGHT ? [] : []),
   ]
@@ -63,9 +59,9 @@ module.exports = function (_config) {
   return {
     expo: {
       version: VERSION,
-      name: 'Bluesky',
-      slug: 'bluesky',
-      scheme: 'bluesky',
+      name: 'OnlyMen',
+      slug: 'onlymen',
+      scheme: 'onlymen',
       owner: 'blueskysocial',
       runtimeVersion: {
         policy: 'appVersion',
@@ -75,7 +71,7 @@ module.exports = function (_config) {
       primaryColor: '#006AFF',
       ios: {
         supportsTablet: true,
-        bundleIdentifier: 'xyz.blueskyweb.app',
+        bundleIdentifier: 'gay.onlymen.app',
         appleTeamId: process.env.EXPO_APPLE_TEAM_ID,
         config: {
           usesNonExemptEncryption: false,
@@ -217,7 +213,7 @@ module.exports = function (_config) {
           backgroundColor: '#006AFF',
         },
         googleServicesFile: './google-services.json',
-        package: 'xyz.blueskyweb.app',
+        package: 'gay.onlymen.app',
         blockedPermissions: ['android.permission.ACCESS_FINE_LOCATION'],
         intentFilters: [
           {
@@ -226,7 +222,7 @@ module.exports = function (_config) {
             data: [
               {
                 scheme: 'https',
-                host: 'bsky.app',
+                host: 'onlymen.gay',
               },
               ...(IS_DEV
                 ? [
@@ -320,14 +316,14 @@ module.exports = function (_config) {
         [
           'expo-widgets',
           {
-            bundleIdentifier: 'xyz.blueskyweb.app.BlueskyWidgets',
+            bundleIdentifier: 'gay.onlymen.app.BlueskyWidgets',
             groupIdentifier: 'group.app.bsky',
             enableAndroid: true,
             widgets: [
               {
                 name: 'TrendingTopicsWidget',
                 displayName: 'Trending Topics',
-                description: 'See what people are talking about on Bluesky.',
+                description: 'See what people are talking about on OnlyMen.',
                 ios: {
                   contentMarginsDisabled: true,
                   supportedFamilies: [
@@ -583,7 +579,7 @@ module.exports = function (_config) {
           'expo-location',
           {
             locationWhenInUsePermission:
-              'Bluesky uses your approximate location via GPS to determine the content and features available in your region.',
+              'OnlyMen uses your approximate location via GPS to determine the content and features available in your region.',
             locationAlwaysAndWhenInUsePermission: false,
             locationAlwaysPermission: false,
             motionUsagePermission: false,
@@ -595,7 +591,7 @@ module.exports = function (_config) {
           'expo-contacts',
           {
             contactsPermission:
-              'I agree to allow Bluesky to use my contacts for friend discovery until I opt out.',
+              'I agree to allow OnlyMen to use my contacts for friend discovery until I opt out.',
           },
         ],
       ],
@@ -607,7 +603,7 @@ module.exports = function (_config) {
                 appExtensions: [
                   {
                     targetName: 'Share-with-Bluesky',
-                    bundleIdentifier: 'xyz.blueskyweb.app.Share-with-Bluesky',
+                    bundleIdentifier: 'gay.onlymen.app.Share-with-Bluesky',
                     entitlements: {
                       'com.apple.security.application-groups': [
                         'group.app.bsky',
@@ -616,7 +612,7 @@ module.exports = function (_config) {
                   },
                   {
                     targetName: 'BlueskyNSE',
-                    bundleIdentifier: 'xyz.blueskyweb.app.BlueskyNSE',
+                    bundleIdentifier: 'gay.onlymen.app.BlueskyNSE',
                     entitlements: {
                       'com.apple.security.application-groups': [
                         'group.app.bsky',
@@ -625,14 +621,14 @@ module.exports = function (_config) {
                   },
                   {
                     targetName: 'BlueskyClip',
-                    bundleIdentifier: 'xyz.blueskyweb.app.AppClip',
-                    parentBundleIdentifier: 'xyz.blueskyweb.app',
+                    bundleIdentifier: 'gay.onlymen.app.AppClip',
+                    parentBundleIdentifier: 'gay.onlymen.app',
                     entitlements: {
                       'com.apple.security.application-groups': [
                         'group.app.bsky',
                       ],
                       'com.apple.developer.parent-application-identifiers': [
-                        '$(AppIdentifierPrefix)xyz.blueskyweb.app',
+                        '$(AppIdentifierPrefix)gay.onlymen.app',
                       ],
                       'com.apple.developer.associated-domains':
                         ASSOCIATED_DOMAINS,

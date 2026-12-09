@@ -113,8 +113,8 @@ export function AppFollowers({
           ]}>
           <Plural
             value={profile.followersCount}
-            one="# follower on Bluesky"
-            other="# followers on Bluesky"
+            one="# follower on OnlyMen"
+            other="# followers on OnlyMen"
           />
         </Text>
       ) : undefined}
