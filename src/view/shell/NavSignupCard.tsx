@@ -7,11 +7,13 @@ import {Trans} from '@lingui/react/macro'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {useCloseAllActiveElements} from '#/state/util'
+import {Logo} from '#/view/icons/Logo'
 import {atoms as a} from '#/alf'
 import {AppLanguageDropdown} from '#/components/AppLanguageDropdown'
 import {Button, ButtonText} from '#/components/Button'
 import {Link} from '#/components/Link'
 import {Text} from '#/components/Typography'
+import {IS_WEB} from '#/env'
 
 let NavSignupCard = ({}: {}): React.ReactNode => {
   const {_} = useLingui()
@@ -32,14 +34,19 @@ let NavSignupCard = ({}: {}): React.ReactNode => {
   return (
     <View style={[{maxWidth: 245}]}>
       <Link to="/" label="OnlyMen - Home">
-        <Image
-          accessibilityLabel="OnlyMen"
-          accessibilityHint=""
-          accessibilityIgnoresInvertColors
-          source={require('../../../assets/crest.png')}
-          contentFit="contain"
-          style={{width: 105, height: 96}}
-        />
+        {/* Big crest on the web sidebar only; the phone side menu keeps the small OM */}
+        {IS_WEB ? (
+          <Image
+            accessibilityLabel="OnlyMen"
+            accessibilityHint=""
+            accessibilityIgnoresInvertColors
+            source={require('../../../assets/crest.png')}
+            contentFit="contain"
+            style={{width: 105, height: 96}}
+          />
+        ) : (
+          <Logo allowVariants={false} width={32} />
+        )}
       </Link>
 
       <View style={[a.pt_lg]}>
