@@ -178,7 +178,8 @@ func serve(cctx *cli.Context) error {
 			},
 		},
 	}
-	if cctx.Bool("feature-gate-bootstrap") {
+	// OnlyMen ships without a GrowthBook host or key, so skip the cache unless both are set.
+	if cctx.Bool("feature-gate-bootstrap") && cctx.String("growthbook-api-host") != "" && cctx.String("growthbook-client-key") != "" {
 		server.featureGates = newFeatureGateCache(cctx.String("growthbook-api-host"), cctx.String("growthbook-client-key"))
 		ctx, cancel := context.WithCancel(context.Background())
 		defer cancel()

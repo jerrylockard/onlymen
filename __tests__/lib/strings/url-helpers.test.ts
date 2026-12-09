@@ -173,6 +173,13 @@ describe('isTrustedUrl', () => {
     ['https://docs.google.com', false],
     ['https://google.com/#', false],
     ['https://blueskywebxzendesk.com', false],
+    ['https://onlymen.gay', true],
+    ['https://onlymen.gay/terms', true],
+    ['https://onlymen.gay?code=x', true],
+    ['https://onlymen.gay#top', true],
+    ['https://onlymen.gay.attacker.example', false],
+    ['https://bsky.app.attacker.example/profile', false],
+    ['https://onlymen.gayx.com', false],
   ]
 
   it.each(cases)('given input uri %p, returns %p', (str, expected) => {

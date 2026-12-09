@@ -43,7 +43,15 @@ const sdkOptions = {
   clientKey: env.GROWTHBOOK_CLIENT_KEY,
   enableDevMode: env.IS_INTERNAL,
 }
-const bootstrap = readFeatureBootstrap(sdkOptions)
+/**
+ * Feature flags only load from a GrowthBook server when both a host and a key
+ * are set. OnlyMen ships with neither, so every flag uses its built-in default
+ * and nothing is fetched from Bluesky's servers. See docs/analytics.md.
+ */
+const GROWTHBOOK_ENABLED = !!(sdkOptions.apiHost && sdkOptions.clientKey)
+const bootstrap = GROWTHBOOK_ENABLED
+  ? readFeatureBootstrap(sdkOptions)
+  : undefined
 
 /**
  * Shared SDK instance. Assumes a single active account context, with attributes
@@ -57,21 +65,24 @@ export const features = createGrowthBook(sdkOptions, bootstrap)
  * is available synchronously while this revalidates it. Without one, a slow
  * initialization may cause a flash of uncustomized content.
  */
-export const init = bootstrap
-  ? refreshGrowthBook(features, {timeout: TIMEOUT_INIT})
-  : features.init({timeout: TIMEOUT_INIT}).then(res => {
-      if (!res.success) {
-        logger.warn('GrowthBook initialization failed or timed out', {
-          source: res.source,
-          safeMessage: res.error?.toString(),
-        })
-      }
-    })
+export const init = !GROWTHBOOK_ENABLED
+  ? Promise.resolve()
+  : bootstrap
+    ? refreshGrowthBook(features, {timeout: TIMEOUT_INIT})
+    : features.init({timeout: TIMEOUT_INIT}).then(res => {
+        if (!res.success) {
+          logger.warn('GrowthBook initialization failed or timed out', {
+            source: res.source,
+            safeMessage: res.error?.toString(),
+          })
+        }
+      })
 
 /**
  * Refresh feature gates from GrowthBook.
  */
 export async function refresh({strategy}: {strategy: FeatureFetchStrategy}) {
+  if (!GROWTHBOOK_ENABLED) return
   const options = {
     timeout:
       strategy === 'prefer-low-latency'

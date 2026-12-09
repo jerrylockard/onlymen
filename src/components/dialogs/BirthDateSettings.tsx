@@ -5,6 +5,7 @@ import {Trans, useLingui} from '@lingui/react/macro'
 import {useCleanError} from '#/lib/hooks/useCleanError'
 import {isAppPassword} from '#/lib/jwt'
 import {getAge, getDateAgo} from '#/lib/strings/time'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {logger} from '#/logger'
 import {
   useBirthdateMutation,
@@ -177,7 +178,7 @@ function BirthdayInner({
           <Trans>
             You must be at least 13 years old to use OnlyMen. Read our{' '}
             <SimpleInlineLinkText
-              to="https://bsky.social/about/support/tos"
+              to={SUPPORT_LINKS.terms}
               label={l`Terms of Service`}>
               Terms of Service
             </SimpleInlineLinkText>{' '}

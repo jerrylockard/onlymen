@@ -11,6 +11,7 @@ import {useMutation} from '@tanstack/react-query'
 import {STATUS_PAGE_URL} from '#/lib/constants'
 import {purgeCompressedVideos} from '#/lib/media/video/cleanup'
 import {type CommonNavigatorParams} from '#/lib/routes/types'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {purgeTemporaryImageFiles} from '#/state/gallery'
 import * as SettingsList from '#/screens/Settings/components/SettingsList'
 import {Atom_Stroke2_Corner0_Rounded as AtomIcon} from '#/components/icons/Atom'
@@ -91,7 +92,7 @@ export function AboutSettingsScreen({}: Props) {
       <Layout.Content>
         <SettingsList.Container>
           <SettingsList.LinkItem
-            to="https://bsky.social/about/support/tos"
+            to={SUPPORT_LINKS.terms}
             label={_(msg`Terms of Service`)}>
             <SettingsList.ItemIcon icon={NewspaperIcon} />
             <SettingsList.ItemText>
@@ -99,7 +100,7 @@ export function AboutSettingsScreen({}: Props) {
             </SettingsList.ItemText>
           </SettingsList.LinkItem>
           <SettingsList.LinkItem
-            to="https://bsky.social/about/support/privacy-policy"
+            to={SUPPORT_LINKS.privacy}
             label={_(msg`Privacy Policy`)}>
             <SettingsList.ItemIcon icon={NewspaperIcon} />
             <SettingsList.ItemText>

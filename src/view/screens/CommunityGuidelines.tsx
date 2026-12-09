@@ -9,6 +9,7 @@ import {
   type NativeStackScreenProps,
 } from '#/lib/routes/types'
 import {s} from '#/lib/styles'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {TextLink} from '#/view/com/util/Link'
 import {Text} from '#/view/com/util/text/Text'
 import {ScrollView} from '#/view/com/util/Views'
@@ -33,8 +34,8 @@ export const CommunityGuidelinesScreen = (_props: Props) => {
               The Community Guidelines have been moved to{' '}
               <TextLink
                 style={pal.link}
-                href="https://bsky.social/about/support/community-guidelines"
-                text="bsky.social/about/support/community-guidelines"
+                href={SUPPORT_LINKS.guidelines}
+                text={SUPPORT_LINKS.guidelines.replace('https://', '')}
               />
             </Trans>
           </Text>

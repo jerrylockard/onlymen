@@ -9,6 +9,7 @@ import {
   type NativeStackScreenProps,
 } from '#/lib/routes/types'
 import {s} from '#/lib/styles'
+import {SUPPORT_LINKS} from '#/lib/supportLinks'
 import {TextLink} from '#/view/com/util/Link'
 import {Text} from '#/view/com/util/text/Text'
 import {ScrollView} from '#/view/com/util/Views'
@@ -30,8 +31,8 @@ export const PrivacyPolicyScreen = (_props: Props) => {
               The Privacy Policy has been moved to{' '}
               <TextLink
                 style={pal.link}
-                href="https://bsky.social/about/support/privacy-policy"
-                text="bsky.social/about/support/privacy-policy"
+                href={SUPPORT_LINKS.privacy}
+                text={SUPPORT_LINKS.privacy.replace('https://', '')}
               />
             </Trans>
           </Text>

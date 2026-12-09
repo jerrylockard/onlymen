@@ -319,7 +319,11 @@ jobs:
     name: Publish PR OTA to denis
     needs: fingerprint-native
     runs-on: ubuntu-latest
+    # OnlyMen: off unless the repository variable ENABLE_PR_OTA is "true". It
+    # uploads to Bluesky's own Amazon (AWS) storage, which this fork can't
+    # reach. See docs/github-checks.md.
     if: >-
+      vars.ENABLE_PR_OTA == 'true' &&
       github.event_name == 'pull_request' &&
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.user.type != 'Bot' &&
@@ -370,7 +374,7 @@ jobs:
       - name: 🏗️ Create Bundle
         run: >
           SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }}
-          SENTRY_RELEASE=xyz.blueskyweb.app@${{ steps.env.outputs.release-version }}
+          SENTRY_RELEASE=gay.onlymen.app@${{ steps.env.outputs.release-version }}
           SENTRY_DIST=${{ steps.env.outputs.bundle-identifier }}
           pnpm export
 
