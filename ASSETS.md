@@ -1,5 +1,7 @@
 # Asset licensing
 
+> **OnlyMen status (December 2026):** the artwork in `assets/illustrations/`, `assets/images/` (except `share_instagram.png`) and `assets/kawaii.png` / `assets/kawaii_smol.png` has been replaced with OnlyMen artwork. Dakota Alexander made it with Google Gemini's image generator. A few versions (dark and dim copies, crops, the chat backgrounds and the text on the ID card) were adapted from that artwork. See [`assets/images/README.md`](./assets/images/README.md) and [`assets/illustrations/README.md`](./assets/illustrations/README.md). The rest of this file is Bluesky's original notice and still describes their assets.
+
 The [MIT license](./LICENSE) in this repository covers our source code. It does not cover every file in the tree.
 
 Some of the images, icons, fonts, and brand assets here are licensed to Bluesky Social PBC by third parties, or are our trademarks, or are third-party trademarks. We cannot pass those rights on to you. This document identifies them and names who holds them.

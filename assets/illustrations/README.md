@@ -1,11 +1,26 @@
-**Rights holder: [Owen D. Pomery](https://owenpomery.com/work)**, represented by [Brilliant Artists Ltd](https://brilliantartists.co.uk/).
+# Welcome screen art (OnlyMen)
 
-The landing screen illustration in this directory was commissioned by Bluesky Social PBC. Copyright in the artwork remains with the artist.
+The Bluesky landing illustration has been replaced with OnlyMen photos, which
+Dakota Alexander made with Google Gemini's image generator. The master copies
+live on the laptop in `C:\OnlyMen\brand\images\welcome`.
 
-**This artwork is not covered by the [MIT license](../../LICENSE) that applies to the rest of this repository.** Our license is limited to Bluesky's own products and channels, is exclusive to us, and does not permit us to sublicense the artwork or to distribute modified versions of it.
+| File | Size | Shows up |
+| --- | --- | --- |
+| `illustration-mobile.webp` | 1414 x 1704 | Welcome screen on phones, light theme |
+| `illustration-mobile-dark.webp` | 1414 x 1704 | Welcome screen on phones, dark and dim themes |
+| `illustration-mobile-safe.webp` | 1414 x 1250 | Welcome screen on wider screens (tablets, web), light theme |
+| `illustration-mobile-dark-safe.webp` | 1414 x 1250 | Same, dark and dim themes |
 
-If you are forking this repository, replace these files. Because our license is exclusive, the artwork is not available for separate third-party licensing while that license runs. Please do not approach the artist or his agent for permission — the constraint is our agreement, not their willingness. If you have already shipped it, contact us and we will help you sort it out.
+The two "safe" files are the top 1250 pixels of the phone pictures, so faces
+stay in.
 
-Adding a file here? This directory is carved out of the MIT license, so a new file inherits that treatment. If the file is not commissioned artwork covered by this notice, put it somewhere else.
+## How to swap a picture
 
-See [`ASSETS.md`](../../ASSETS.md) for the full asset licensing picture.
+Keep the same file name, size (in pixels) and format (`.webp`), then run the
+app (`pnpm web`) and check the welcome screen. No code changes are needed. If
+you change a phone picture, make its "safe" version from it too.
+
+The logo sits near the top of the welcome screen and the sign-in buttons sit
+near the bottom, so keep faces and important details out of those areas if
+you can. The code that places the art is
+`src/view/com/auth/NativeSplashScreen.tsx`.
