@@ -66,7 +66,7 @@ module.exports = function (_config) {
       name: 'OnlyMen',
       slug: 'onlymen',
       scheme: 'onlymen',
-      owner: 'blueskysocial',
+      owner: 'jerrylockard',
       runtimeVersion: {
         policy: 'appVersion',
       },
@@ -635,7 +635,7 @@ module.exports = function (_config) {
               },
             },
           },
-          projectId: '55bd077a-d905-4184-9c7f-94789ba0f302',
+          projectId: '3f379418-b3b8-4588-8764-7bc3a99655aa',
         },
       },
       experiments: {
