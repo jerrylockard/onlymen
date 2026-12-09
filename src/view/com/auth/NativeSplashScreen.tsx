@@ -9,7 +9,6 @@ import {useLingui} from '@lingui/react'
 import {Trans} from '@lingui/react/macro'
 
 import {useHaptics} from '#/lib/haptics'
-import {Logo} from '#/view/icons/Logo'
 import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a, useBreakpoints, useTheme} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
@@ -112,7 +111,14 @@ export function NativeSplashScreen({
         style={[a.flex_1]}>
         <View
           style={[a.justify_center, a.align_center, {gap: 6, paddingTop: 46}]}>
-          <Logo width={76} fill={styles.logoFill} style={styles.logoShadow} />
+          <Image
+            accessibilityLabel="OnlyMen"
+            accessibilityHint=""
+            accessibilityIgnoresInvertColors
+            source={require('../../../../assets/crest.png')}
+            contentFit="contain"
+            style={{width: 140, height: 128}}
+          />
           <Logotype
             width={91}
             fill={styles.logoFill}
