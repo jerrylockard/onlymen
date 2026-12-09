@@ -106,7 +106,7 @@ export function InviteScannerScreen() {
               t.atoms.text_contrast_medium,
               {maxWidth: 320},
             ]}>
-            {l`Bluesky needs camera access to scan QR codes from other profiles.`}
+            {l`OnlyMen needs camera access to scan QR codes from other profiles.`}
           </Text>
           <Button
             label={l`Grant access`}
@@ -148,7 +148,7 @@ export function InviteScannerScreen() {
           marginTop: -SCAN_FRAME_SIZE / 2,
           marginLeft: -SCAN_FRAME_SIZE / 2,
           borderWidth: 2,
-          borderColor: '#006aff',
+          borderColor: '#c9a65e',
           borderRadius: SCAN_FRAME_RADIUS,
         }}
         pointerEvents="none"

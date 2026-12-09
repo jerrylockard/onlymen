@@ -34,6 +34,7 @@ import {
   useSaveMessageDraft,
 } from '#/state/messages/message-drafts'
 import {atoms as a, native, platform, tokens, useTheme, utils} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {Composer, useComposerInternalApiRef} from '#/components/Composer'
 import {useMessageReplies} from '#/components/dms/MessageReplies'
 import * as EmojiPicker from '#/components/EmojiPicker'
@@ -390,11 +391,11 @@ function SubmitButton({
         }}
       />
       {loading ? (
-        <Loader size="md" fill={t.palette.white} style={[a.mb_2xs]} />
+        <Loader size="md" fill={ON_PRIMARY_COLOR} style={[a.mb_2xs]} />
       ) : (
         <PaperPlaneIcon
           size="md"
-          fill={t.palette.white}
+          fill={ON_PRIMARY_COLOR}
           style={[a.relative, a.z_10, a.mb_2xs]}
         />
       )}

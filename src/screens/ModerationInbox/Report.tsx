@@ -70,7 +70,7 @@ export function ModerationInboxReportDetailsScreen({
           moderateProfile(labeler.creator, moderationOpts).ui('displayName'),
         )
       : moderationService && isAppLabeler(moderationService)
-        ? l`Bluesky Moderation Service`
+        ? l`OnlyMen Moderation Service`
         : moderationService
   const isLoading = !reportQuery.isError && !reportQuery.data
 

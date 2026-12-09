@@ -41,6 +41,7 @@ import {UserAvatar} from '#/view/com/util/UserAvatar'
 import {useLogoVariant} from '#/view/icons/useLogoVariant'
 import {NavSignupCard} from '#/view/shell/NavSignupCard'
 import {atoms as a, tokens, useTheme, web} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {BetaTag} from '#/components/BetaTag'
 import {Button, ButtonIcon, ButtonText} from '#/components/Button'
 import {useDialogControl} from '#/components/Dialog'
@@ -837,7 +838,7 @@ function MenuItem({
                       a.font_semi_bold,
                       {
                         fontVariant: ['tabular-nums'],
-                        color: t.palette.white,
+                        color: ON_PRIMARY_COLOR,
                       },
                     ]}
                     numberOfLines={1}>
