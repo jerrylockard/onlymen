@@ -4,7 +4,8 @@ Every Bluesky picture in this folder has been replaced with OnlyMen artwork.
 The only exception is `share_instagram.png`, which is Instagram's own logo for
 the share button. It stays as it is.
 
-The master copies live on the laptop in `C:\OnlyMen\brand\images`, sorted into
+Dakota Alexander made this artwork with Google Gemini's image generator. The
+master copies live on the laptop in `C:\OnlyMen\brand\images`, sorted into
 folders by where they show up. The table below uses those folder names.
 
 ## How to swap a picture

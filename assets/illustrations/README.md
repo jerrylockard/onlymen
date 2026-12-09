@@ -1,7 +1,8 @@
 # Welcome screen art (OnlyMen)
 
-The Bluesky landing illustration has been replaced with OnlyMen photos. The
-master copies live on the laptop in `C:\OnlyMen\brand\images\welcome`.
+The Bluesky landing illustration has been replaced with OnlyMen photos, which
+Dakota Alexander made with Google Gemini's image generator. The master copies
+live on the laptop in `C:\OnlyMen\brand\images\welcome`.
 
 | File | Size | Shows up |
 | --- | --- | --- |
