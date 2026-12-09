@@ -3,7 +3,7 @@
 import {createSinglePathSVG} from './TEMPLATE'
 
 export const Bars3_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M3 5a1 1 0 0 0 0 2h18a1 1 0 1 0 0-2H3Zm-1 7a1 1 0 0 1 1-1h18a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1Zm0 6a1 1 0 0 1 1-1h18a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1Z',
+  path: 'M20.813 12a.563.563 0 0 1-.563.563H3.75a.563.563 0 0 1 0-1.126h16.5a.563.563 0 0 1 .563.563M3.75 6.563h16.5a.563.563 0 0 0 0-1.125H3.75a.563.563 0 0 0 0 1.125m16.5 10.875H3.75a.563.563 0 0 0 0 1.125h16.5a.563.563 0 0 0 0-1.125',
   viewBox: '0 0 24 24',
   glyph: 'Bars3_Stroke2_Corner0_Rounded',
 })

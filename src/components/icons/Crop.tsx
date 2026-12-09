@@ -3,7 +3,7 @@
 import {createSinglePathSVG} from './TEMPLATE'
 
 export const Crop_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M6 2a1 1 0 0 1 1 1v2h11a1 1 0 0 1 1 1v11h2a1 1 0 1 1 0 2h-2v2a1 1 0 1 1-2 0v-2H6a1 1 0 0 1-1-1V7H3a1 1 0 0 1 0-2h2V3a1 1 0 0 1 1-1Zm1 5v10h10V7H7Z',
+  path: 'M22.313 18a.563.563 0 0 1-.563.563h-3.187v3.187a.563.563 0 0 1-1.125 0v-3.187H6A.563.563 0 0 1 5.438 18V6.563H2.25a.563.563 0 0 1 0-1.125h3.188V2.25a.563.563 0 0 1 1.125 0v15.188H21.75a.563.563 0 0 1 .563.562M9 6.563h8.438V15a.563.563 0 0 0 1.125 0V6A.563.563 0 0 0 18 5.438H9a.563.563 0 0 0 0 1.125',
   viewBox: '0 0 24 24',
   glyph: 'Crop_Stroke2_Corner0_Rounded',
 })

@@ -3,7 +3,7 @@
 import {createSinglePathSVG} from './TEMPLATE'
 
 export const Download_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M12 3a1 1 0 0 1 1 1v8.086l1.793-1.793a1 1 0 1 1 1.414 1.414l-3.5 3.5a1 1 0 0 1-1.414 0l-3.5-3.5a1 1 0 1 1 1.414-1.414L11 12.086V4a1 1 0 0 1 1-1ZM4 14a1 1 0 0 1 1 1v4h14v-4a1 1 0 1 1 2 0v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1Z',
+  path: 'M20.813 13.5v6a.563.563 0 0 1-.563.563H3.75a.563.563 0 0 1-.562-.563v-6a.563.563 0 0 1 1.124 0v5.438h15.375V13.5a.563.563 0 0 1 1.125 0m-9.21.398a.563.563 0 0 0 .795 0l3.75-3.75a.563.563 0 0 0-.795-.795l-2.79 2.789V3a.563.563 0 0 0-1.126 0v9.142l-2.79-2.79a.563.563 0 0 0-.795.796Z',
   viewBox: '0 0 24 24',
   glyph: 'Download_Stroke2_Corner0_Rounded',
 })

@@ -3,13 +3,13 @@
 import {createSinglePathSVG} from './TEMPLATE'
 
 export const PlusLarge_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M12 3a1 1 0 0 1 1 1v7h7a1 1 0 1 1 0 2h-7v7a1 1 0 1 1-2 0v-7H4a1 1 0 1 1 0-2h7V4a1 1 0 0 1 1-1Z',
+  path: 'M20.813 12a.563.563 0 0 1-.563.563h-7.687v7.687a.563.563 0 0 1-1.126 0v-7.687H3.75a.563.563 0 0 1 0-1.126h7.688V3.75a.563.563 0 0 1 1.124 0v7.688h7.688a.563.563 0 0 1 .563.562',
   viewBox: '0 0 24 24',
   glyph: 'PlusLarge_Stroke2_Corner0_Rounded',
 })
 
 export const PlusSmall_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M12 6a1 1 0 0 1 1 1v4h4a1 1 0 1 1 0 2h-4v4a1 1 0 1 1-2 0v-4H7a1 1 0 1 1 0-2h4V7a1 1 0 0 1 1-1Z',
+  path: 'M20.813 12a.563.563 0 0 1-.563.563h-7.687v7.687a.563.563 0 0 1-1.126 0v-7.687H3.75a.563.563 0 0 1 0-1.126h7.688V3.75a.563.563 0 0 1 1.124 0v7.688h7.688a.563.563 0 0 1 .563.562',
   viewBox: '0 0 24 24',
   glyph: 'PlusSmall_Stroke2_Corner0_Rounded',
 })

@@ -1,0 +1,1107 @@
+{
+  "Accessibility_Stroke2_Corner2_Rounded.svg": {
+    "icon": "person-simple-circle",
+    "weight": "light"
+  },
+  "Alien_Stroke2_Corner0_Rounded.svg": {
+    "icon": "alien",
+    "weight": "light"
+  },
+  "Apple_Stroke2_Corner0_Rounded.svg": {
+    "icon": "orange",
+    "weight": "light"
+  },
+  "ArrowBottom_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-down",
+    "weight": "light"
+  },
+  "ArrowBoxLeft_Stroke2_Corner0_Rounded.svg": {
+    "icon": "sign-out",
+    "weight": "light"
+  },
+  "ArrowBoxLeft_Stroke2_Corner2_Rounded.svg": {
+    "icon": "sign-out",
+    "weight": "light"
+  },
+  "ArrowBoxRight_Stroke2_Corner3_Rounded.svg": {
+    "icon": "sign-in",
+    "weight": "light"
+  },
+  "ArrowCornerDownRight_Stroke2_Corner2_Rounded.svg": {
+    "icon": "arrow-bend-down-right",
+    "weight": "light"
+  },
+  "ArrowCornerDownRight_Stroke2_Corner3_Rounded.svg": {
+    "icon": "arrow-bend-down-right",
+    "weight": "light"
+  },
+  "ArrowLeft_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-left",
+    "weight": "light"
+  },
+  "ArrowOutOfBoxModified_Stroke2_Corner2_Rounded.svg": {
+    "icon": "export",
+    "weight": "light"
+  },
+  "ArrowOutOfBox_Stroke2_Corner0_Rounded.svg": {
+    "icon": "export",
+    "weight": "light"
+  },
+  "ArrowPathUp_Stroke2_Corner1_Rounded.svg": {
+    "icon": "arrow-fat-up",
+    "weight": "fill"
+  },
+  "ArrowRight_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-right",
+    "weight": "light"
+  },
+  "ArrowRotateClockwise_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-clockwise",
+    "weight": "light"
+  },
+  "ArrowRotateCounterClockwise_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-counter-clockwise",
+    "weight": "light"
+  },
+  "ArrowShareRight_Stroke2_Corner2_Rounded.svg": {
+    "icon": "share-fat",
+    "weight": "light"
+  },
+  "ArrowTopCircle_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-circle-up",
+    "weight": "light"
+  },
+  "ArrowTopRight_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-up-right",
+    "weight": "light"
+  },
+  "ArrowTop_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-up",
+    "weight": "light"
+  },
+  "ArrowTriangleBottom_Stroke2_Corner1_Rounded.svg": {
+    "icon": "caret-down",
+    "weight": "fill"
+  },
+  "ArrowsDiagonalIn_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrows-in-simple",
+    "weight": "light"
+  },
+  "ArrowsDiagonalIn_Stroke2_Corner2_Rounded.svg": {
+    "icon": "arrows-in-simple",
+    "weight": "light"
+  },
+  "ArrowsDiagonalOut_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrows-out-simple",
+    "weight": "light"
+  },
+  "ArrowsDiagonalOut_Stroke2_Corner2_Rounded.svg": {
+    "icon": "arrows-out-simple",
+    "weight": "light"
+  },
+  "AspectRatio11_Stroke2_Corner0_Rounded.svg": {
+    "icon": "square",
+    "weight": "light"
+  },
+  "AspectRatio34_Stroke2_Corner0_Rounded.svg": {
+    "icon": "rectangle",
+    "weight": "light",
+    "rotate": 90
+  },
+  "AspectRatio43_Stroke2_Corner0_Rounded.svg": {
+    "icon": "rectangle",
+    "weight": "light"
+  },
+  "At_Stroke2_Corner0_Rounded.svg": {
+    "icon": "at",
+    "weight": "light"
+  },
+  "At_Stroke2_Corner2_Rounded.svg": {
+    "icon": "at",
+    "weight": "light"
+  },
+  "Atom_Stroke2_Corner0_Rounded.svg": {
+    "icon": "atom",
+    "weight": "light"
+  },
+  "Bars3_Stroke2_Corner0_Rounded.svg": {
+    "icon": "list",
+    "weight": "light"
+  },
+  "Beaker_Stroke2_Corner2_Rounded.svg": {
+    "icon": "test-tube",
+    "weight": "light"
+  },
+  "Bell2Off_Filled_Corner0_Rounded.svg": {
+    "icon": "bell-slash",
+    "weight": "fill"
+  },
+  "Bell2Off_Stroke2_Corner0_Rounded.svg": {
+    "icon": "bell-slash",
+    "weight": "light"
+  },
+  "Bell2_Filled_Corner0_Rounded.svg": {
+    "icon": "bell",
+    "weight": "fill"
+  },
+  "Bell2_Stroke2_Corner0_Rounded.svg": {
+    "icon": "bell",
+    "weight": "light"
+  },
+  "BellPlus_Stroke2_Corner0_Rounded.svg": {
+    "icon": "bell-simple-ringing",
+    "weight": "light"
+  },
+  "BellRinging_Filled_Corner0_Rounded.svg": {
+    "icon": "bell-ringing",
+    "weight": "fill"
+  },
+  "BellRinging_Stroke2_Corner0_Rounded.svg": {
+    "icon": "bell-ringing",
+    "weight": "light"
+  },
+  "Bell_Filled_Corner0_Rounded.svg": {
+    "icon": "bell",
+    "weight": "fill"
+  },
+  "Bell_Stroke2_Corner0_Rounded.svg": {
+    "icon": "bell",
+    "weight": "light"
+  },
+  "BirthdayCake_Stroke2_Corner2_Rounded.svg": {
+    "icon": "cake",
+    "weight": "light"
+  },
+  "BookmarkDelete_Stroke2_Corner0_Rounded_Large.svg": {
+    "icon": "bookmark-simple",
+    "weight": "light"
+  },
+  "Bookmark_Filled_Corner0_Rounded.svg": {
+    "icon": "bookmark-simple",
+    "weight": "fill"
+  },
+  "Bookmark_Stroke2_Corner0_Rounded.svg": {
+    "icon": "bookmark-simple",
+    "weight": "light"
+  },
+  "Bot_Filled_Corner0_Rounded.svg": {
+    "icon": "robot",
+    "weight": "fill"
+  },
+  "Bot_Stroke2_Corner0_Rounded.svg": {
+    "icon": "robot",
+    "weight": "light"
+  },
+  "BroomSparkle_Stroke2_Corner2_Rounded.svg": {
+    "icon": "broom",
+    "weight": "light"
+  },
+  "BubbleInfo_Stroke2_Corner2_Rounded.svg": {
+    "icon": "chat-centered-text",
+    "weight": "light"
+  },
+  "BubbleQuestion_Stroke2_Corner0_Rounded.svg": {
+    "icon": "chat-centered-dots",
+    "weight": "light"
+  },
+  "BubbleSmile_Stroke2_Corner2_Rounded_Large.svg": {
+    "icon": "smiley",
+    "weight": "light"
+  },
+  "Bubble_Filled_Stroke2_Corner2_Rounded.svg": {
+    "icon": "chat",
+    "weight": "fill"
+  },
+  "Bubble_Stroke2_Corner2_Rounded.svg": {
+    "icon": "chat",
+    "weight": "light"
+  },
+  "Bubble_Stroke2_Corner3_Rounded.svg": {
+    "icon": "chat",
+    "weight": "light"
+  },
+  "Bubbles_Stroke2_Corner2_Rounded.svg": {
+    "icon": "chats",
+    "weight": "light"
+  },
+  "BulletList_Filled_Corner0_Rounded.svg": {
+    "icon": "list-bullets",
+    "weight": "fill"
+  },
+  "BulletList_Stroke1_Corner0_Rounded.svg": {
+    "icon": "list-bullets",
+    "weight": "light"
+  },
+  "BulletList_Stroke2_Corner0_Rounded.svg": {
+    "icon": "list-bullets",
+    "weight": "light"
+  },
+  "CC_Filled_Corner0_Rounded.svg": {
+    "icon": "closed-captioning",
+    "weight": "fill"
+  },
+  "CC_Stroke2_Corner0_Rounded.svg": {
+    "icon": "closed-captioning",
+    "weight": "light"
+  },
+  "CalendarClock_Stroke2_Corner0_Rounded.svg": {
+    "icon": "calendar-dots",
+    "weight": "light"
+  },
+  "CalendarDays_Stroke2_Corner0_Rounded.svg": {
+    "icon": "calendar-dots",
+    "weight": "light"
+  },
+  "Calendar_Stroke2_Corner0_Rounded.svg": {
+    "icon": "calendar-blank",
+    "weight": "light"
+  },
+  "Camera_Filled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "camera",
+    "weight": "fill"
+  },
+  "Camera_Stroke2_Corner0_Rounded.svg": {
+    "icon": "camera",
+    "weight": "light"
+  },
+  "Car_Stroke2_Corner2_Rounded.svg": {
+    "icon": "car",
+    "weight": "light"
+  },
+  "Celebrate_Stroke2_Corner0_Rounded.svg": {
+    "icon": "confetti",
+    "weight": "light"
+  },
+  "ChainLinkBroken_Stroke2_Corner0_Rounded.svg": {
+    "icon": "link-break",
+    "weight": "light"
+  },
+  "ChainLink_Stroke2_Corner0_Rounded.svg": {
+    "icon": "link",
+    "weight": "light"
+  },
+  "CheckThick_Stroke2_Corner0_Rounded.svg": {
+    "icon": "check-fat",
+    "weight": "fill"
+  },
+  "Check_Stroke2_Corner0_Rounded.svg": {
+    "icon": "check",
+    "weight": "light"
+  },
+  "ChevronBottom_Stroke2_Corner0_Rounded.svg": {
+    "icon": "caret-down",
+    "weight": "light"
+  },
+  "ChevronLeft_Stroke2_Corner0_Rounded.svg": {
+    "icon": "caret-left",
+    "weight": "light"
+  },
+  "ChevronRight_Stroke2_Corner0_Rounded.svg": {
+    "icon": "caret-right",
+    "weight": "light"
+  },
+  "ChevronTopBottom_Stroke2_Corner0_Rounded.svg": {
+    "icon": "caret-up-down",
+    "weight": "light"
+  },
+  "ChevronTop_Stroke2_Corner0_Rounded.svg": {
+    "icon": "caret-up",
+    "weight": "light"
+  },
+  "CircleAndSquare_Stroke1_Corner0_Rounded_Filled.svg": {
+    "icon": "shapes",
+    "weight": "light"
+  },
+  "CircleBanSign_Stroke2_Corner0_Rounded.svg": {
+    "icon": "prohibit",
+    "weight": "light"
+  },
+  "CircleCheck_Stroke2_Corner0_Rounded.svg": {
+    "icon": "check-circle",
+    "weight": "light"
+  },
+  "CircleInfo_Stroke2_Corner0_Rounded.svg": {
+    "icon": "info",
+    "weight": "light"
+  },
+  "CirclePlus_Stroke2_Corner0_Rounded.svg": {
+    "icon": "plus-circle",
+    "weight": "light"
+  },
+  "CircleQuestion_Stroke2_Corner2_Rounded.svg": {
+    "icon": "question",
+    "weight": "light"
+  },
+  "CircleX_Stroke2_Corner0_Rounded.svg": {
+    "icon": "x-circle",
+    "weight": "light"
+  },
+  "Circle_Stroke2_Corner0_Rounded.svg": {
+    "icon": "circle",
+    "weight": "light"
+  },
+  "Clipboard_Stroke2_Corner2_Rounded.svg": {
+    "icon": "clipboard",
+    "weight": "light"
+  },
+  "Clock_Stroke2_Corner0_Rounded.svg": {
+    "icon": "clock",
+    "weight": "light"
+  },
+  "CloseQuote_Filled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "quotes",
+    "weight": "fill"
+  },
+  "CloseQuote_Stroke2_Corner0_Rounded.svg": {
+    "icon": "quotes",
+    "weight": "light"
+  },
+  "CloseQuote_Stroke2_Corner1_Rounded.svg": {
+    "icon": "quotes",
+    "weight": "light"
+  },
+  "CodeBrackets_Stroke2_Corner0_Rounded.svg": {
+    "icon": "code",
+    "weight": "light"
+  },
+  "CodeBrackets_Stroke2_Corner2_Rounded.svg": {
+    "icon": "code",
+    "weight": "light"
+  },
+  "CodeLines_Stroke2_Corner2_Rounded.svg": {
+    "icon": "text-align-left",
+    "weight": "light"
+  },
+  "ColorPalette_Stroke2_Corner0_Rounded.svg": {
+    "icon": "palette",
+    "weight": "light"
+  },
+  "Contacts_Filled_Corner2_Rounded.svg": {
+    "icon": "address-book",
+    "weight": "fill"
+  },
+  "Contacts_Stroke2_Corner2_Rounded.svg": {
+    "icon": "address-book",
+    "weight": "light"
+  },
+  "Crop_Stroke2_Corner0_Rounded.svg": {
+    "icon": "crop",
+    "weight": "light"
+  },
+  "DotGrid2x3_Stroke2_Corner0_Rounded.svg": {
+    "icon": "dots-six-vertical",
+    "weight": "light"
+  },
+  "DotGrid3x1_Stroke2_Corner0_Rounded.svg": {
+    "icon": "dots-three",
+    "weight": "light"
+  },
+  "Download_Stroke2_Corner0_Rounded.svg": {
+    "icon": "download-simple",
+    "weight": "light"
+  },
+  "Earth_Stroke2_Corner0_Rounded.svg": {
+    "icon": "globe-hemisphere-west",
+    "weight": "light"
+  },
+  "Earth_Stroke2_Corner2_Rounded.svg": {
+    "icon": "globe-hemisphere-west",
+    "weight": "light"
+  },
+  "EditBig_Stroke1_Corner0_Rounded.svg": {
+    "icon": "note-pencil",
+    "weight": "light"
+  },
+  "EditBig_Stroke2_Corner0_Rounded.svg": {
+    "icon": "note-pencil",
+    "weight": "light"
+  },
+  "EditBig_Stroke2_Corner2_Rounded.svg": {
+    "icon": "note-pencil",
+    "weight": "light"
+  },
+  "EmojiArc_Stroke2_Corner0_Rounded.svg": {
+    "icon": "smiley-meh",
+    "weight": "light"
+  },
+  "EmojiHeartEyes_Stroke2_Corner0_Rounded.svg": {
+    "icon": "smiley-wink",
+    "weight": "light"
+  },
+  "EmojiSad_Stroke2_Corner0_Rounded.svg": {
+    "icon": "smiley-sad",
+    "weight": "light"
+  },
+  "EmojiSmile_Stroke2_Corner0_Rounded.svg": {
+    "icon": "smiley",
+    "weight": "light"
+  },
+  "EnvelopeOpen_Stroke2_Corner0_Rounded.svg": {
+    "icon": "envelope-open",
+    "weight": "light"
+  },
+  "Envelope_Filled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "envelope-simple",
+    "weight": "fill"
+  },
+  "Envelope_Stroke2_Corner0_Rounded.svg": {
+    "icon": "envelope-simple",
+    "weight": "light"
+  },
+  "Envelope_Stroke2_Corner2_Rounded.svg": {
+    "icon": "envelope-simple",
+    "weight": "light"
+  },
+  "ExclamationCircle_Stroke2_Corner0_Rounded.svg": {
+    "icon": "warning-circle",
+    "weight": "light"
+  },
+  "Explosion_Stroke2_Corner0_Rounded.svg": {
+    "icon": "seal",
+    "weight": "light"
+  },
+  "EyeSlash_Stroke2_Corner0_Rounded.svg": {
+    "icon": "eye-slash",
+    "weight": "light"
+  },
+  "Eye_Stroke2_Corner0_Rounded.svg": {
+    "icon": "eye",
+    "weight": "light"
+  },
+  "Eye_Stroke2_Corner2_Rounded.svg": {
+    "icon": "eye",
+    "weight": "light"
+  },
+  "FilterTimeline_Stroke2_Corner0_Rounded.svg": {
+    "icon": "sort-descending",
+    "weight": "light"
+  },
+  "Filter_Stroke2_Corner0_Rounded.svg": {
+    "icon": "funnel",
+    "weight": "light"
+  },
+  "Flag_Stroke2_Corner0_Rounded.svg": {
+    "icon": "flag",
+    "weight": "light"
+  },
+  "Flame_Stroke2_Corner1_Rounded.svg": {
+    "icon": "fire",
+    "weight": "light"
+  },
+  "FlipHorizontal_Stroke2_Corner0_Rounded.svg": {
+    "icon": "flip-horizontal",
+    "weight": "light"
+  },
+  "FlipVertical_Stroke2_Corner0_Rounded.svg": {
+    "icon": "flip-vertical",
+    "weight": "light"
+  },
+  "FloppyDisk_Stroke2_Corner0_Rounded.svg": {
+    "icon": "floppy-disk",
+    "weight": "light"
+  },
+  "Freeze_Stroke2_Corner2_Rounded.svg": {
+    "icon": "snowflake",
+    "weight": "light"
+  },
+  "GameController_Stroke2_Corner0_Rounded.svg": {
+    "icon": "game-controller",
+    "weight": "light"
+  },
+  "GifSquare_Stroke2_Corner2_Rounded.svg": {
+    "icon": "gif",
+    "weight": "light"
+  },
+  "Gif_Stroke2_Corner0_Rounded.svg": {
+    "icon": "gif",
+    "weight": "light"
+  },
+  "Gift1_Filled_Corner0_Rounded.svg": {
+    "icon": "gift",
+    "weight": "fill"
+  },
+  "Gift1_Stroke2_Corner0_Rounded.svg": {
+    "icon": "gift",
+    "weight": "light"
+  },
+  "Globe_Stroke2_Corner0_Rounded.svg": {
+    "icon": "globe",
+    "weight": "light"
+  },
+  "Group3_Stroke2_Corner0_Rounded.svg": {
+    "icon": "users-three",
+    "weight": "light"
+  },
+  "Growth_Stroke2_Corner0_Rounded.svg": {
+    "icon": "plant",
+    "weight": "light"
+  },
+  "Haptic_Stroke2_Corner2_Rounded.svg": {
+    "icon": "vibrate",
+    "weight": "light"
+  },
+  "HashtagWide_Stroke1_Corner0_Rounded.svg": {
+    "icon": "hash",
+    "weight": "light"
+  },
+  "Hashtag_Filled_Corner0_Rounded.svg": {
+    "icon": "hash",
+    "weight": "fill"
+  },
+  "Hashtag_Stroke2_Corner0_Rounded.svg": {
+    "icon": "hash",
+    "weight": "light"
+  },
+  "Heart2_Filled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "heart",
+    "weight": "fill"
+  },
+  "Heart2_Stroke1_Corner0_Rounded.svg": {
+    "icon": "heart",
+    "weight": "light"
+  },
+  "Heart2_Stroke2_Corner0_Rounded.svg": {
+    "icon": "heart",
+    "weight": "light"
+  },
+  "HomeOpen_Filled_Corner0_Rounded.svg": {
+    "icon": "house",
+    "weight": "fill"
+  },
+  "HomeOpen_Stroke2_Corner0_Rounded.svg": {
+    "icon": "house",
+    "weight": "light"
+  },
+  "Home_Filled_Corner0_Rounded.svg": {
+    "icon": "house-simple",
+    "weight": "fill"
+  },
+  "Home_Stroke2_Corner0_Rounded.svg": {
+    "icon": "house-simple",
+    "weight": "light"
+  },
+  "Home_Stroke2_Corner2_Rounded.svg": {
+    "icon": "house-simple",
+    "weight": "light"
+  },
+  "Image_Stroke1_Corner0_Rounded.svg": {
+    "icon": "image",
+    "weight": "light"
+  },
+  "Image_Stroke2_Corner2_Rounded.svg": {
+    "icon": "image",
+    "weight": "light"
+  },
+  "Inbox_Stroke2_Corner2_Rounded.svg": {
+    "icon": "tray",
+    "weight": "light"
+  },
+  "Inbox_Stroke2_Corner2_Rounded_Large.svg": {
+    "icon": "tray",
+    "weight": "light"
+  },
+  "Key_Stroke2_Corner2_Rounded.svg": {
+    "icon": "key",
+    "weight": "light"
+  },
+  "Lab_Stroke2_Corner0_Rounded.svg": {
+    "icon": "flask",
+    "weight": "light"
+  },
+  "Language_Stroke2_Corner2_Rounded.svg": {
+    "icon": "translate",
+    "weight": "light"
+  },
+  "Leaf_Stroke2_Corner0_Rounded.svg": {
+    "icon": "leaf",
+    "weight": "light"
+  },
+  "LikeRepost_Stroke2_Corner2_Rounded.svg": {
+    "icon": "repeat",
+    "weight": "light"
+  },
+  "ListMagnifyingGlass_Stroke2_Corner0_Rounded.svg": {
+    "icon": "list-magnifying-glass",
+    "weight": "light"
+  },
+  "ListPlus_Stroke2_Corner0_Rounded.svg": {
+    "icon": "list-plus",
+    "weight": "light"
+  },
+  "ListSparkle_Stroke2_Corner0_Rounded.svg": {
+    "icon": "list-star",
+    "weight": "light"
+  },
+  "Live_Stroke2_Corner0_Rounded.svg": {
+    "icon": "broadcast",
+    "weight": "light"
+  },
+  "Loader_Stroke2_Corner0_Rounded.svg": {
+    "icon": "circle-notch",
+    "weight": "light"
+  },
+  "Lock_Stroke2_Corner0_Rounded.svg": {
+    "icon": "lock-simple",
+    "weight": "light"
+  },
+  "Lock_Stroke2_Corner2_Rounded.svg": {
+    "icon": "lock-simple",
+    "weight": "light"
+  },
+  "Macintosh_Stroke2_Corner2_Rounded.svg": {
+    "icon": "desktop",
+    "weight": "light"
+  },
+  "MagnifyingGlassX_Stroke2_Corner0_Rounded.svg": {
+    "icon": "magnifying-glass-minus",
+    "weight": "light"
+  },
+  "MagnifyingGlassX_Stroke2_Corner0_Rounded_Large.svg": {
+    "icon": "magnifying-glass-minus",
+    "weight": "light"
+  },
+  "MagnifyingGlass_Filled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "magnifying-glass",
+    "weight": "fill"
+  },
+  "MagnifyingGlass_Stroke2_Corner0_Rounded.svg": {
+    "icon": "magnifying-glass",
+    "weight": "light"
+  },
+  "Megaphone_Filled_Corner0_Rounded.svg": {
+    "icon": "megaphone",
+    "weight": "fill"
+  },
+  "Menu_Stroke2_Corner0_Rounded.svg": {
+    "icon": "list",
+    "weight": "light"
+  },
+  "MessagePlus_Stroke2_Corner0_Rounded.svg": {
+    "icon": "chat-circle-text",
+    "weight": "light"
+  },
+  "Message_Stroke1_Corner0_Rounded_Filled.svg": {
+    "icon": "chat-circle",
+    "weight": "light"
+  },
+  "Message_Stroke2_Corner0_Rounded.svg": {
+    "icon": "chat-circle",
+    "weight": "light"
+  },
+  "Message_Stroke2_Corner0_Rounded_Filled.svg": {
+    "icon": "chat-circle",
+    "weight": "fill"
+  },
+  "Moon_Stroke2_Corner0_Rounded.svg": {
+    "icon": "moon",
+    "weight": "light"
+  },
+  "MusicNote_Stroke2_Corner0_Rounded.svg": {
+    "icon": "music-note",
+    "weight": "light"
+  },
+  "Mute_Stroke2_Corner0_Rounded.svg": {
+    "icon": "speaker-slash",
+    "weight": "light"
+  },
+  "News2_Stroke2_Corner0_Rounded.svg": {
+    "icon": "book-open",
+    "weight": "light"
+  },
+  "Newspaper_Stroke2_Corner2_Rounded.svg": {
+    "icon": "newspaper",
+    "weight": "light"
+  },
+  "NotificationActivitySmall_Filled_Corner0_Rounded.svg": {
+    "icon": "bell-simple-ringing",
+    "weight": "fill"
+  },
+  "NotificationFollowSmall_Filled_Corner0_Rounded.svg": {
+    "icon": "user-plus",
+    "weight": "fill"
+  },
+  "NotificationLikeSmall_Filled_Corner0_Rounded.svg": {
+    "icon": "heart",
+    "weight": "fill"
+  },
+  "NotificationMentionSmall_Filled_Corner0_Rounded.svg": {
+    "icon": "at",
+    "weight": "fill"
+  },
+  "NotificationQuoteSmall_Filled_Corner0_Rounded.svg": {
+    "icon": "quotes",
+    "weight": "fill"
+  },
+  "NotificationReplySmall_Filled_Corner0_Rounded.svg": {
+    "icon": "chat",
+    "weight": "fill"
+  },
+  "NotificationRepostSmall_Filled_Corner0_Rounded.svg": {
+    "icon": "repeat",
+    "weight": "fill"
+  },
+  "NotificationStarterPackSmall_Filled_Corner0_Rounded.svg": {
+    "icon": "cards",
+    "weight": "fill"
+  },
+  "NotificationVerifiedSmall_Filled_Corner0_Rounded.svg": {
+    "icon": "seal-check",
+    "weight": "fill"
+  },
+  "OpenQuote_Filled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "quotes",
+    "weight": "fill"
+  },
+  "OpenQuote_Stroke2_Corner0_Rounded.svg": {
+    "icon": "quotes",
+    "weight": "light"
+  },
+  "PageText_Stroke2_Corner0_Rounded.svg": {
+    "icon": "file-text",
+    "weight": "light"
+  },
+  "PageX_Stroke2_Corner0_Rounded_Large.svg": {
+    "icon": "file-x",
+    "weight": "light"
+  },
+  "PaintRoller_Stroke2_Corner2_Rounded.svg": {
+    "icon": "paint-roller",
+    "weight": "light"
+  },
+  "PaperPlaneVertical_Filled_Stroke2_Corner1_Rounded.svg": {
+    "icon": "paper-plane",
+    "weight": "fill"
+  },
+  "PaperPlane_Stroke2_Corner0_Rounded.svg": {
+    "icon": "paper-plane-right",
+    "weight": "light"
+  },
+  "Pause_Filled_Corner0_Rounded.svg": {
+    "icon": "pause",
+    "weight": "fill"
+  },
+  "Pause_Filled_Corner2_Rounded.svg": {
+    "icon": "pause",
+    "weight": "fill"
+  },
+  "Pause_Stroke2_Corner0_Rounded.svg": {
+    "icon": "pause",
+    "weight": "light"
+  },
+  "Pause_Stroke2_Corner2_Rounded.svg": {
+    "icon": "pause",
+    "weight": "light"
+  },
+  "PencilLine_Stroke2_Corner0_Rounded.svg": {
+    "icon": "pencil-line",
+    "weight": "light"
+  },
+  "PencilLine_Stroke2_Corner2_Rounded.svg": {
+    "icon": "pencil-line",
+    "weight": "light"
+  },
+  "Pencil_Stroke2_Corner0_Rounded.svg": {
+    "icon": "pencil-simple",
+    "weight": "light"
+  },
+  "Pencil_Stroke2_Corner2_Rounded.svg": {
+    "icon": "pencil-simple",
+    "weight": "light"
+  },
+  "PeopleRemove2_Stroke1_Corner0_Rounded.svg": {
+    "icon": "user-minus",
+    "weight": "light"
+  },
+  "PeopleRemove2_Stroke2_Corner0_Rounded.svg": {
+    "icon": "user-minus",
+    "weight": "light"
+  },
+  "PersonCheck_Stroke2_Corner0_Rounded.svg": {
+    "icon": "user-check",
+    "weight": "light"
+  },
+  "PersonGroup_Stroke2_Corner2_Rounded.svg": {
+    "icon": "users",
+    "weight": "light"
+  },
+  "PersonPlus_Filled_Corner2_Rounded.svg": {
+    "icon": "user-plus",
+    "weight": "fill"
+  },
+  "PersonPlus_Filled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "user-plus",
+    "weight": "fill"
+  },
+  "PersonPlus_Stroke2_Corner0_Rounded.svg": {
+    "icon": "user-plus",
+    "weight": "light"
+  },
+  "PersonPlus_Stroke2_Corner2_Rounded.svg": {
+    "icon": "user-plus",
+    "weight": "light"
+  },
+  "PersonX_Stroke2_Corner0_Rounded.svg": {
+    "icon": "user-minus",
+    "weight": "light"
+  },
+  "PersonX_Stroke2_Corner0_Rounded_Large.svg": {
+    "icon": "user-minus",
+    "weight": "light"
+  },
+  "Person_Filled_Corner2_Rounded.svg": {
+    "icon": "user",
+    "weight": "fill"
+  },
+  "Person_Stroke2_Corner0_Rounded.svg": {
+    "icon": "user",
+    "weight": "light"
+  },
+  "Person_Stroke2_Corner2_Rounded.svg": {
+    "icon": "user",
+    "weight": "light"
+  },
+  "PhoneHaptic_Stroke2_Corner2_Rounded.svg": {
+    "icon": "vibrate",
+    "weight": "light"
+  },
+  "Phone_Stroke2_Corner0_Rounded.svg": {
+    "icon": "device-mobile",
+    "weight": "light"
+  },
+  "PinLocationFilled_Stroke2_Corner0_Rounded.svg": {
+    "icon": "map-pin",
+    "weight": "fill"
+  },
+  "PinLocation_Stroke2_Corner0_Rounded.svg": {
+    "icon": "map-pin",
+    "weight": "light"
+  },
+  "Pin_Filled_Corner0_Rounded.svg": {
+    "icon": "push-pin",
+    "weight": "fill"
+  },
+  "Pin_Stroke2_Corner0_Rounded.svg": {
+    "icon": "push-pin",
+    "weight": "light"
+  },
+  "Pizza_Stroke2_Corner0_Rounded.svg": {
+    "icon": "pizza",
+    "weight": "light"
+  },
+  "Play_Filled_Corner0_Rounded.svg": {
+    "icon": "play",
+    "weight": "fill"
+  },
+  "Play_Filled_Corner2_Rounded.svg": {
+    "icon": "play",
+    "weight": "fill"
+  },
+  "Play_Stroke2_Corner0_Rounded.svg": {
+    "icon": "play",
+    "weight": "light"
+  },
+  "Play_Stroke2_Corner2_Rounded.svg": {
+    "icon": "play",
+    "weight": "light"
+  },
+  "PlusLarge_Stroke2_Corner0_Rounded.svg": {
+    "icon": "plus",
+    "weight": "light"
+  },
+  "PlusSmall_Stroke2_Corner0_Rounded.svg": {
+    "icon": "plus",
+    "weight": "light"
+  },
+  "QrCode_Stroke2_Corner0_Rounded.svg": {
+    "icon": "qr-code",
+    "weight": "light"
+  },
+  "RaisingHand4Finger_Stroke2_Corner0_Rounded.svg": {
+    "icon": "hand-palm",
+    "weight": "light"
+  },
+  "RaisingHand4Finger_Stroke2_Corner2_Rounded.svg": {
+    "icon": "hand-palm",
+    "weight": "light"
+  },
+  "Reply_Stroke2_Corner0_Rounded.svg": {
+    "icon": "chat",
+    "weight": "light"
+  },
+  "RepostRepost_Stroke2_Corner2_Rounded.svg": {
+    "icon": "repeat",
+    "weight": "light"
+  },
+  "RepostStrike_Stroke2_Corner0_Rounded.svg": {
+    "icon": "prohibit",
+    "weight": "light"
+  },
+  "Repost_Stroke2_Corner0_Rounded.svg": {
+    "icon": "repeat",
+    "weight": "light"
+  },
+  "Repost_Stroke2_Corner2_Rounded.svg": {
+    "icon": "repeat",
+    "weight": "light"
+  },
+  "Repost_Stroke2_Corner3_Rounded.svg": {
+    "icon": "repeat",
+    "weight": "light"
+  },
+  "Rose_Stroke2_Corner0_Rounded.svg": {
+    "icon": "flower-tulip",
+    "weight": "light"
+  },
+  "SettingsGear2_Filled_Corner0_Rounded.svg": {
+    "icon": "gear-six",
+    "weight": "fill"
+  },
+  "SettingsGear2_Stroke2_Corner0_Rounded.svg": {
+    "icon": "gear-six",
+    "weight": "light"
+  },
+  "SettingsSliderVertical_Stroke2_Corner0_Rounded.svg": {
+    "icon": "sliders",
+    "weight": "light"
+  },
+  "Shaka_Stroke2_Corner0_Rounded.svg": {
+    "icon": "hand-waving",
+    "weight": "light"
+  },
+  "Shapes_Stroke2_Corner0_Rounded.svg": {
+    "icon": "shapes",
+    "weight": "light"
+  },
+  "ShieldCheck_Stroke2_Corner0_Rounded.svg": {
+    "icon": "shield-check",
+    "weight": "light"
+  },
+  "Shield_Stroke2_Corner0_Rounded.svg": {
+    "icon": "shield",
+    "weight": "light"
+  },
+  "Sparkle_Stroke2_Corner0_Rounded.svg": {
+    "icon": "sparkle",
+    "weight": "light"
+  },
+  "Sparkle_Stroke2_Corner0_Rounded_Filled.svg": {
+    "icon": "sparkle",
+    "weight": "fill"
+  },
+  "SpeakerVolumeFull_Stroke2_Corner0_Rounded.svg": {
+    "icon": "speaker-high",
+    "weight": "light"
+  },
+  "SquareArrowTopRight_Stroke2_Corner0_Rounded.svg": {
+    "icon": "arrow-square-out",
+    "weight": "light"
+  },
+  "SquareBehindSquare4_Stroke2_Corner0_Rounded.svg": {
+    "icon": "copy-simple",
+    "weight": "light"
+  },
+  "SquareBehindSquare_Stroke2_Corner2_Rounded.svg": {
+    "icon": "copy",
+    "weight": "light"
+  },
+  "Star_Filled_Corner0_Rounded.svg": {
+    "icon": "star",
+    "weight": "fill"
+  },
+  "Star_Stroke2_Corner0_Rounded.svg": {
+    "icon": "star",
+    "weight": "light"
+  },
+  "StreamingLive_Stroke2_Corner0_Rounded.svg": {
+    "icon": "monitor-play",
+    "weight": "light"
+  },
+  "TextSize_Stroke2_Corner0_Rounded.svg": {
+    "icon": "text-t",
+    "weight": "light"
+  },
+  "Ticket_Stroke2_Corner0_Rounded.svg": {
+    "icon": "ticket",
+    "weight": "light"
+  },
+  "TimesLarge_Stroke2_Corner0_Rounded.svg": {
+    "icon": "x",
+    "weight": "light"
+  },
+  "TinyChevronBottom_Stroke2_Corner0_Rounded.svg": {
+    "icon": "caret-down",
+    "weight": "fill"
+  },
+  "TitleCase_Stroke2_Corner0_Rounded.svg": {
+    "icon": "text-aa",
+    "weight": "light"
+  },
+  "Trash_Stroke2_Corner0_Rounded.svg": {
+    "icon": "trash",
+    "weight": "light"
+  },
+  "Trash_Stroke2_Corner2_Rounded.svg": {
+    "icon": "trash",
+    "weight": "light"
+  },
+  "Tree_Stroke2_Corner0_Rounded.svg": {
+    "icon": "tree-structure",
+    "weight": "light"
+  },
+  "Trending2_Stroke2_Corner2_Rounded.svg": {
+    "icon": "pulse",
+    "weight": "light"
+  },
+  "Trending3_Stroke2_Corner1_Rounded.svg": {
+    "icon": "trend-up",
+    "weight": "light"
+  },
+  "TriangleExclamation_Stroke2_Corner2_Rounded.svg": {
+    "icon": "warning",
+    "weight": "light"
+  },
+  "UFO_Stroke2_Corner0_Rounded.svg": {
+    "icon": "flying-saucer",
+    "weight": "light"
+  },
+  "Unlock_Stroke2_Corner2_Rounded.svg": {
+    "icon": "lock-simple-open",
+    "weight": "light"
+  },
+  "UserCircle_Filled_Corner0_Rounded.svg": {
+    "icon": "user-circle",
+    "weight": "fill"
+  },
+  "UserCircle_Stroke2_Corner0_Rounded.svg": {
+    "icon": "user-circle",
+    "weight": "light"
+  },
+  "Verified_Stroke2_Corner2_Rounded.svg": {
+    "icon": "seal-check",
+    "weight": "light"
+  },
+  "VideoClip_Stroke1_Corner0_Rounded.svg": {
+    "icon": "film-strip",
+    "weight": "light"
+  },
+  "VideoClip_Stroke2_Corner0_Rounded.svg": {
+    "icon": "film-strip",
+    "weight": "light"
+  },
+  "Warning_Stroke2_Corner0_Rounded.svg": {
+    "icon": "warning",
+    "weight": "light"
+  },
+  "Window_Stroke2_Corner2_Rounded.svg": {
+    "icon": "app-window",
+    "weight": "light"
+  },
+  "Wrench_Stroke2_Corner2_Rounded.svg": {
+    "icon": "wrench",
+    "weight": "light"
+  },
+  "Zap_Stroke2_Corner0_Rounded.svg": {
+    "icon": "lightning",
+    "weight": "light"
+  }
+}

@@ -110,6 +110,7 @@
     "open-analyzer": "npx expo-atlas .expo/atlas.jsonl",
     "icons:apply": "node ./scripts/icons/onlymen.mts",
     "icons:generate": "node ./scripts/icons/generate.mts",
+    "icons:phosphor": "node ./scripts/icons/phosphor.mts",
     "icons:check": "node ./scripts/icons/generate.mts --check",
     "icons:test": "node --test ./scripts/icons/lib.test.mts",
     "prettier": "prettier --check ."
