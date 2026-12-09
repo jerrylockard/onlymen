@@ -21,7 +21,7 @@ and keep the same file name. The app picks it up without any code change.
 
 | File | Size now | What it is | Shows up |
 | --- | --- | --- | --- |
-| `assets/crest.png` | 700 x 640 | Crest, see-through background | Welcome screen (web and phone), phone loading screen |
+| `assets/crest.png` | 700 x 640 | Crest, see-through background | Welcome screen (web and phone), phone loading screen, "Join the conversation" card in the web side menu (phones keep the small OM there) |
 | `public/crest.png` | 700 x 640 | Same crest, a second copy | Web loading screen (the first thing the browser shows) |
 | `assets/om.png` | 516 x 612 | Crowned OM, see-through background | Everywhere the small logo appears |
 | `assets/favicon.png` | 192 x 192 | Wine tile, see-through corners | Browser tab icon |
