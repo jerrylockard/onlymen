@@ -1,12 +1,13 @@
 // Learn more https://docs.expo.io/guides/customizing-metro
+import {existsSync} from 'node:fs'
+import {createRequire} from 'node:module'
+import path from 'node:path'
+
 import {withNanoIcons} from 'react-native-nano-icons/metro'
 import {getBundleModeMetroConfig} from 'react-native-worklets/bundleMode/index.js'
 import {type CacheStore} from '@expo/metro/metro-cache'
 import {type CustomResolver} from '@expo/metro/metro-resolver'
 import {getDefaultConfig} from '@expo/metro-config'
-import {existsSync} from 'node:fs'
-import {createRequire} from 'node:module'
-import path from 'node:path'
 import {getSentryExpoConfig} from '@sentry/react-native/metro.js'
 
 const WORKLET_FILE_PREFIX = 'react-native-worklets/.worklets/'
@@ -70,7 +71,12 @@ function withWorkletFileCheck<T extends CachedTransform>(
 let config = getSentryExpoConfig(import.meta.dirname, {
   // TODO: confirm this doesn't break anything when we switch to metro web
   includeWebReplay: false,
-  includeWebFeedback: false,
+  /*
+   * Sentry's feedback stub matches '@sentry/browser' with forward slashes,
+   * so on Windows it stubs half the feedback code and the web app crashes
+   * on load. Keep feedback in the bundle on Windows to avoid that.
+   */
+  includeWebFeedback: process.platform === 'win32',
   annotateReactComponents: {
     textComponentNames: ['Text', 'ButtonText'],
   },
@@ -138,10 +144,15 @@ let config = getSentryExpoConfig(import.meta.dirname, {
         },
       })
 
-    return config as unknown as Record<string, unknown>
+    return config
   },
 })
 
+/*
+ * worklets ships bundleMode/index.d.ts as an ambient `declare module` file, so
+ * importing the explicit index.js path (needed for Node ESM) has no types.
+ */
+// oxlint-disable-next-line typescript/no-unsafe-call
 config = getBundleModeMetroConfig(config)
 
 if (!Array.isArray(config.cacheStores)) {
