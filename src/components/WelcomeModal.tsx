@@ -1,12 +1,11 @@
 import {useEffect, useEffectEvent, useState} from 'react'
 import {Pressable, View} from 'react-native'
-import {ImageBackground} from 'expo-image'
+import {Image, ImageBackground} from 'expo-image'
 import {Trans, useLingui} from '@lingui/react/macro'
 import * as FocusGuards from '@radix-ui/react-focus-guards'
 import * as FocusScope from '@radix-ui/react-focus-scope'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
-import {Logo} from '#/view/icons/Logo'
 import {atoms as a, flatten, useBreakpoints, web} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
 import {type WelcomeModalControl} from '#/components/hooks/useWelcomeModal.shared'
@@ -105,8 +104,15 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                   a.w_full,
                   a.p_0,
                 ]}>
-                <View style={[a.flex_row, a.align_center, a.gap_xs]}>
-                  <Logo allowVariants={false} width={26} />
+                <View style={[a.align_center, a.gap_sm]}>
+                  <Image
+                    accessibilityLabel="OnlyMen"
+                    accessibilityHint=""
+                    accessibilityIgnoresInvertColors
+                    source={require('../../assets/crest.png')}
+                    contentFit="contain"
+                    style={{width: 105, height: 96}}
+                  />
                   <Text
                     style={[
                       a.text_2xl,

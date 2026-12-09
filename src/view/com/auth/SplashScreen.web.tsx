@@ -1,5 +1,6 @@
 import {useEffect, useState} from 'react'
 import {Pressable, View} from 'react-native'
+import {Image} from 'expo-image'
 import {msg} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
 import {Trans} from '@lingui/react/macro'
@@ -82,10 +83,21 @@ export const SplashScreen = ({
           ]}>
           <ErrorBoundary>
             <View style={[a.justify_center, a.align_center]}>
-              <Logo width={kawaii ? 300 : 92} fill="sky" />
+              {kawaii ? (
+                <Logo width={300} />
+              ) : (
+                <Image
+                  accessibilityLabel="OnlyMen"
+                  accessibilityHint=""
+                  accessibilityIgnoresInvertColors
+                  source={require('../../../../assets/crest.png')}
+                  contentFit="contain"
+                  style={{width: 175, height: 160}}
+                />
+              )}
 
               {!kawaii && (
-                <View style={[a.pb_sm, a.pt_5xl]}>
+                <View style={[a.pb_sm, a.pt_xl]}>
                   <Logotype width={161} fill={t.atoms.text.color} />
                 </View>
               )}
