@@ -1,12 +1,12 @@
 import {memo, useCallback} from 'react'
 import {View} from 'react-native'
+import {Image} from 'expo-image'
 import {msg} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
 import {Trans} from '@lingui/react/macro'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {useCloseAllActiveElements} from '#/state/util'
-import {Logo} from '#/view/icons/Logo'
 import {atoms as a} from '#/alf'
 import {AppLanguageDropdown} from '#/components/AppLanguageDropdown'
 import {Button, ButtonText} from '#/components/Button'
@@ -32,7 +32,14 @@ let NavSignupCard = ({}: {}): React.ReactNode => {
   return (
     <View style={[{maxWidth: 245}]}>
       <Link to="/" label="OnlyMen - Home">
-        <Logo allowVariants={false} width={32} />
+        <Image
+          accessibilityLabel="OnlyMen"
+          accessibilityHint=""
+          accessibilityIgnoresInvertColors
+          source={require('../../../assets/crest.png')}
+          contentFit="contain"
+          style={{width: 105, height: 96}}
+        />
       </Link>
 
       <View style={[a.pt_lg]}>
