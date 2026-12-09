@@ -21,5 +21,10 @@ The script copies both layers into `assets/icons/` and then runs
    wrong name or more than one shape, it says which and changes nothing.
    Use `pnpm icons:apply --from <folder>` to import from another folder.
 
+The verified badges (`VerifiedCheck.svg`, `VerifierCheck.svg`) are marks, not
+UI icons, so they may have more than one shape, for example a badge with a
+check on top. In those files black means "use the app's color" and white
+stays white.
+
 To go back to the base icon, delete the file from both `C:\OnlyMen\brand\icons`
 and `branding/icons/custom/`, then run `pnpm icons:apply` again.

@@ -59,26 +59,30 @@ async function knownNames() {
   return names
 }
 
-async function sameContent(a: string, b: string) {
-  if (!existsSync(b)) return false
-  const [left, right] = await Promise.all([fs.readFile(a), fs.readFile(b)])
-  return left.equals(right)
-}
-
 function suggestions(name: string, names: Map<string, string>) {
   const stem = name.replace(/\.svg$/i, '').split('_')[0].toLowerCase()
   return [...names.keys()].filter(known => known.toLowerCase().startsWith(stem)).slice(0, 6)
 }
 
 /**
+ * Marks (`brands/`, e.g. VerifiedCheck) keep their colors, so black there is
+ * read as "use the app's color" (currentColor) and white stays white. UI
+ * icons are always drawn in the app's color, so they need no change.
+ */
+function prepareDesign(source: string, lane: string) {
+  if (lane !== 'brands') return source
+  return source.replace(/\b(fill|stroke)=(["'])(?:black|#000|#000000)\2/gi, '$1=$2currentColor$2')
+}
+
+/**
  * Runs the codegen's own checks on one design, so a bad file is caught
  * before it reaches the app. Returns an error message, or undefined.
  */
-async function checkDesign(file: string, lane: string, name: string) {
+async function checkDesign(content: string, lane: string, name: string) {
   const scratch = await fs.mkdtemp(path.join(os.tmpdir(), 'onlymen-icon-'))
   try {
     await fs.mkdir(path.join(scratch, lane))
-    await fs.copyFile(file, path.join(scratch, lane, name))
+    await fs.writeFile(path.join(scratch, lane, name), content)
     await readIconSource(scratch, `${lane}/${name}`)
     return undefined
   } catch (error) {
@@ -101,23 +105,28 @@ async function importCustom(fromDir: string, names: Map<string, string>) {
       problems.push(`- ${name}: no icon has this name.${close.length ? ` Did you mean: ${close.join(', ')}` : ''}`)
       continue
     }
-    const error = await checkDesign(path.join(fromDir, name), lane, name)
+    const content = prepareDesign(await fs.readFile(path.join(fromDir, name), 'utf8'), lane)
+    const error = await checkDesign(content, lane, name)
     if (error) {
-      problems.push(`- ${name}: ${error}. In Figma, make it one shape (Object > Outline stroke, then Object > Flatten) on a 24 x 24 frame.`)
+      const hint =
+        lane === 'ui'
+          ? 'In Figma, make it one shape (Object > Outline stroke, then Object > Flatten) on a 24 x 24 frame.'
+          : 'Use only paths, circles and rectangles on a 24 x 24 frame.'
+      problems.push(`- ${name}: ${error}. ${hint}`)
       continue
     }
-    plan.push({name, lane})
+    plan.push({name, lane, content})
   }
   if (problems.length > 0) {
     throw new Error(`Some files in ${fromDir} were not imported, and nothing was changed:\n${problems.join('\n')}`)
   }
 
   let changed = 0
-  for (const {name, lane} of plan) {
+  for (const {name, lane, content} of plan) {
     const target = path.join(customRoot, lane, name)
-    if (await sameContent(path.join(fromDir, name), target)) continue
+    if (existsSync(target) && (await fs.readFile(target, 'utf8')) === content) continue
     await fs.mkdir(path.dirname(target), {recursive: true})
-    await fs.copyFile(path.join(fromDir, name), target)
+    await fs.writeFile(target, content)
     console.log(`imported ${lane}/${name}`)
     changed++
   }
