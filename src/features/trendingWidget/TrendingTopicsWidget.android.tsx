@@ -67,7 +67,7 @@ function TrendingTopicsWidget(
           modifiers={[fillMaxWidth(), padding(0, 0, 0, 6)]}>
           <Image
             source={{uri: 'notification_icon'}}
-            tint="#0085FF"
+            tint="#C9A65E"
             modifiers={[size(16, 16)]}
           />
           <Spacer modifiers={[width(6)]} />
@@ -138,11 +138,11 @@ function TrendingTopicsWidget(
                 <Row
                   modifiers={[
                     cornerRadius(16),
-                    background('#0085FF'),
+                    background('#C9A65E'),
                     padding(14, 7, 14, 7),
                   ]}>
                   <Text
-                    color="#FFFFFF"
+                    color="#090908"
                     maxLines={1}
                     style={{fontSize: 13, fontWeight: 'bold'}}>
                     Open Bluesky

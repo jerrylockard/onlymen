@@ -75,11 +75,17 @@ a[role='link'][data-no-underline='1']:hover {
   pointer-events: none;
 }
 .ProseMirror .mention {
-  color: #0085ff;
+  color: #c9a65e;
 }
 .ProseMirror a,
 .ProseMirror .autolink {
-  color: #0085ff;
+  color: #c9a65e;
+}
+/* Gold 500 is too light to read on white, so light mode uses a deeper gold */
+html.theme--light .ProseMirror .mention,
+html.theme--light .ProseMirror a,
+html.theme--light .ProseMirror .autolink {
+  color: #916f2b;
 }
 /* OLLIE: TODO -- this is not accessible */
 /* Remove focus state on inputs */

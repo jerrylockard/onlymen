@@ -9,7 +9,7 @@ import {useCreateGroupChat} from '#/state/queries/messages/create-group-chat'
 import {useGetConvoForMembers} from '#/state/queries/messages/get-convo-for-members'
 import {useChatActorStatusQuery} from '#/state/queries/messages/get-status'
 import {FAB} from '#/view/com/util/fab/FAB'
-import {useTheme} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import * as Dialog from '#/components/Dialog'
 import {SearchablePeopleList} from '#/components/dialogs/SearchablePeopleList'
 import {InitiateChatFlow} from '#/components/dms/InitiateChatFlow'
@@ -29,7 +29,6 @@ export function NewChat({
   startInGroupChat?: boolean
   onClose?: () => void
 }) {
-  const t = useTheme()
   const {t: l} = useLingui()
   const ax = useAnalytics()
   const requireEmailVerification = useRequireEmailVerification()
@@ -157,7 +156,7 @@ export function NewChat({
         <FAB
           testID="newChatFAB"
           onPress={wrappedOnPress}
-          icon={<NewChatIcon size="lg" fill={t.palette.white} />}
+          icon={<NewChatIcon size="lg" fill={ON_PRIMARY_COLOR} />}
           accessibilityRole="button"
           accessibilityLabel={l`New chat`}
           accessibilityHint=""
