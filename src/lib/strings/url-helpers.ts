@@ -20,12 +20,14 @@ const BSKY_TRUSTED_HOSTS = [
 
 /*
  * This will allow any BSKY_TRUSTED_HOSTS value by itself or with a subdomain.
- * It will also allow relative paths like /profile as well as #.
+ * It will also allow relative paths like /profile as well as #. The host must
+ * end the URL or be followed by a port, path, query or fragment, so lookalikes
+ * such as `trusted.host.attacker.example` don't match.
  */
 const TRUSTED_REGEX = new RegExp(
   `^(http(s)?://(([\\w-]+\\.)?${BSKY_TRUSTED_HOSTS.join(
     '|([\\w-]+\\.)?',
-  )})|/|#)`,
+  )})(?=$|[:/?#])|/|#)`,
 )
 
 export function canParseUrl(url: string | URL, base?: string | URL): boolean {

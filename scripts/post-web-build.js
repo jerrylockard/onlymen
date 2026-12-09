@@ -170,14 +170,16 @@ copyDir(path.join(distDir, 'assets'), path.join(bskywebStatic, 'assets'))
 // Upload source maps to Sentry
 if (
   process.env.SENTRY_AUTH_TOKEN &&
-  process.env.SENTRY_AUTH_TOKEN != 'unknown'
+  process.env.SENTRY_AUTH_TOKEN != 'unknown' &&
+  process.env.SENTRY_ORG &&
+  process.env.SENTRY_PROJECT
 ) {
-  const releasePackage = 'xyz.blueskyweb.app'
+  const releasePackage = 'gay.onlymen.app'
   const release =
     process.env.SENTRY_RELEASE ||
     `${releasePackage}@${require(path.join(projectRoot, 'package.json')).version}`
   /*
-   * The runtime reports `xyz.blueskyweb.app@` + (EXPO_PUBLIC_RELEASE_VERSION
+   * The runtime reports `gay.onlymen.app@` + (EXPO_PUBLIC_RELEASE_VERSION
    * || package.json version) (SENTRY_RELEASE in src/env/common.ts), so maps
    * uploaded under a bogus release never match incoming events. "null" and
    * "undefined" catch `jq -r '.version'` stringifying a missing package.json
@@ -201,9 +203,9 @@ if (
     'sourcemaps',
     'upload',
     '--org',
-    'blueskyweb',
+    process.env.SENTRY_ORG,
     '--project',
-    'app',
+    process.env.SENTRY_PROJECT,
     '--release',
     release,
     ...(dist ? ['--dist', dist] : []),
@@ -217,5 +219,7 @@ if (
     process.exit(1)
   }
 } else {
-  console.log('Skipping Sentry source map upload (SENTRY_AUTH_TOKEN not set)')
+  console.log(
+    'Skipping Sentry source map upload (SENTRY_AUTH_TOKEN, SENTRY_ORG or SENTRY_PROJECT not set)',
+  )
 }

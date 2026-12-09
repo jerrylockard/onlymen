@@ -59,6 +59,17 @@
       "count": 1
     }
   },
+  "scripts/post-web-build.js": {
+    "import/no-nodejs-modules": {
+      "count": 3
+    },
+    "typescript/no-unsafe-call": {
+      "count": 2
+    },
+    "typescript/no-unsafe-member-access": {
+      "count": 3
+    }
+  },
   "src/Splash.android.tsx": {
     "typescript/no-floating-promises": {
       "count": 1

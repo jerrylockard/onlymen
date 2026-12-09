@@ -48,7 +48,7 @@ export function Content({state}: {state: PolicyUpdateState}) {
     },
     blog: {
       overridePresentation: false,
-      to: SUPPORT_LINKS.terms,
+      to: SUPPORT_LINKS.help,
       label: _(msg`Our blog post`),
     },
   }

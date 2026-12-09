@@ -23,9 +23,8 @@ address on it. We erased Bluesky's address and left the slot blank.
   its built-in setting (`src/analytics/features/index.ts`). The web server
   (`bskyweb`) also skips it unless both settings are filled in.
 - **Sentry:** it only starts when a DSN is set (`src/logger/sentry/setup/`).
-  The "upload source maps" step during phone builds also needs
-  `SENTRY_AUTH_TOKEN`, `SENTRY_ORG` and `SENTRY_PROJECT`, so it is skipped
-  too. Web builds skip it when `SENTRY_AUTH_TOKEN` isn't set.
+  The "upload source maps" step during builds also needs `SENTRY_AUTH_TOKEN`,
+  `SENTRY_ORG` and `SENTRY_PROJECT`, so it is skipped too.
 
 The defaults live in `src/env/common.ts`.
 
@@ -39,11 +38,7 @@ You put these settings in a file called `.env` in the app folder (copy
   billed yearly). Make a project, then set `EXPO_PUBLIC_SENTRY_DSN`. For
   readable crash reports from built apps, also set `SENTRY_AUTH_TOKEN`,
   `SENTRY_ORG` and `SENTRY_PROJECT` where you build. Prices checked December
-  2026 at sentry.io/pricing. One more step for web builds:
-  `scripts/post-web-build.js` still names Bluesky's Sentry account
-  (`blueskyweb`, `app`) and release (`xyz.blueskyweb.app`). Change those to
-  yours and to `gay.onlymen.app` first. That file was left alone for now
-  because it has older code-style problems that block saving changes to it.
+  2026 at sentry.io/pricing.
 - **GrowthBook (feature flags):** the free cloud Starter plan allows 3 users,
   or you can self-host it for free. Pro costs $40 per person a month. Set the
   host and the client key. Prices checked December 2026 at growthbook.io/pricing.
