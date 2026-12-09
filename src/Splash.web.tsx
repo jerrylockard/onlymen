@@ -9,11 +9,16 @@ import {useEffect, useRef, useState} from 'react'
 import {atoms as a, flattenToCSS} from '#/alf'
 
 /**
- * Same crest file and size as the static splash in `public/index.html`, so the
- * swap between the two is invisible. See `docs/logo.md`.
+ * Same crest file, size and background as the static splash in
+ * `public/index.html`, so the swap between the two is invisible. See
+ * `docs/logo.md`.
  */
-const width = 175
-const height = 160
+const width = 220
+const height = 201
+/** Website shown small at the bottom, like the phone loading screen. */
+const SITE = 'onlymen.gay'
+const background =
+  'radial-gradient(ellipse 60% 50% at 50% 50%, #3a1015 0%, #1c080b 45%, #090908 100%)'
 
 export function Splash({
   isReady,
@@ -81,16 +86,41 @@ export function Splash({
             a.flex,
             a.align_center,
             a.justify_center,
-            // to compensate for the `top: -50px` below
-            {transformOrigin: 'center calc(50% - 50px)'},
+            {
+              zIndex: 10000,
+              backgroundColor: '#090908',
+              backgroundImage: background,
+            },
           ])}>
           <img
             src="/crest.png"
             alt="OnlyMen"
             width={width}
             height={height}
-            style={flattenToCSS([a.relative, {width, height, top: -50}])}
+            style={{
+              width,
+              height,
+              filter: 'drop-shadow(0 0 28px rgba(201, 166, 94, 0.28))',
+            }}
           />
+          <div
+            style={flattenToCSS([
+              a.absolute,
+              a.text_center,
+              a.font_semi_bold,
+              {
+                bottom: 40,
+                left: 0,
+                right: 0,
+                color: '#C9A65E',
+                fontSize: 12,
+                letterSpacing: '0.3em',
+                textTransform: 'uppercase',
+                opacity: 0.8,
+              },
+            ])}>
+            {SITE}
+          </div>
         </div>
       )}
     </>
