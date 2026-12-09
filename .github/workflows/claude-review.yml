@@ -16,7 +16,10 @@ jobs:
   # rebase onto the base branch, gets no new review. Anything that fails here
   # falls back to reviewing.
   diff-changed:
-    if: ${{ !github.event.pull_request.draft }}
+    # OnlyMen: off unless the repository variable ENABLE_CLAUDE_REVIEW is
+    # "true". It needs an Anthropic key or Claude Code token secret. See
+    # docs/github-checks.md.
+    if: ${{ vars.ENABLE_CLAUDE_REVIEW == 'true' && !github.event.pull_request.draft }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
