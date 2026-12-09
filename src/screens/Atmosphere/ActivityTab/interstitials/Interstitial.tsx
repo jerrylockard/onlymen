@@ -1,6 +1,7 @@
 import {View} from 'react-native'
 
 import {atoms as a, useTheme} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {Button} from '#/components/Button'
 import * as Gallery from '#/components/Gallery'
 import {ArrowRight_Stroke2_Corner0_Rounded as ArrowRightIcon} from '#/components/icons/Arrow'
@@ -158,7 +159,7 @@ export function InterstitialViewMoreCard({
                   : t.palette.primary_500,
               },
             ]}>
-            <ArrowRightIcon size="md" fill={t.palette.white} />
+            <ArrowRightIcon size="md" fill={ON_PRIMARY_COLOR} />
           </View>
         </View>
       )}

@@ -31,7 +31,7 @@ import {ErrorScreen} from '#/view/com/util/error/ErrorScreen'
 import {FAB} from '#/view/com/util/fab/FAB'
 import {type ListRef} from '#/view/com/util/List'
 import {LoadLatestBtn} from '#/view/com/util/load-latest/LoadLatestBtn'
-import {useTheme} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {EditBig_Stroke2_Corner2_Rounded as EditBigIcon} from '#/components/icons/EditBig'
 import {HashtagWide_Stroke1_Corner0_Rounded as HashtagWideIcon} from '#/components/icons/Hashtag'
 import * as Layout from '#/components/Layout'
@@ -134,7 +134,6 @@ export function CustomFeedScreenInner({
   const {hasSession} = useSession()
   const {openComposer} = useOpenComposer()
   const isScreenFocused = useIsFocused()
-  const t = useTheme()
 
   useSetTitle(feedInfo?.displayName)
 
@@ -213,7 +212,7 @@ export function CustomFeedScreenInner({
         <FAB
           testID="composeFAB"
           onPress={() => openComposer({logContext: 'Fab'})}
-          icon={<EditBigIcon size="lg" fill={t.palette.white} />}
+          icon={<EditBigIcon size="lg" fill={ON_PRIMARY_COLOR} />}
           accessibilityRole="button"
           accessibilityLabel={l`New post`}
           accessibilityHint=""

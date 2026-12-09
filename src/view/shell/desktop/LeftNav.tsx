@@ -52,6 +52,7 @@ import {
   useTheme,
   web,
 } from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {BetaTag} from '#/components/BetaTag'
 import {Button, ButtonIcon, ButtonText} from '#/components/Button'
 import {type DialogControlProps} from '#/components/Dialog'
@@ -562,7 +563,7 @@ function NavItem({
                   top: '-10%',
                   left: count.length === 1 ? 12 : 8,
                   backgroundColor: t.palette.primary_500,
-                  color: t.palette.white,
+                  color: ON_PRIMARY_COLOR,
                   lineHeight: a.text_sm.fontSize,
                   paddingHorizontal: 4,
                   paddingVertical: 1,

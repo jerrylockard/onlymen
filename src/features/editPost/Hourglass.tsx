@@ -22,7 +22,7 @@ export function Hourglass({size = 80}: {size?: number}) {
           <Stop stopColor={isLight ? '#D9DFE8' : t.palette.contrast_200} />
           <Stop
             offset="1"
-            stopColor={isLight ? '#A8CCFF' : t.palette.primary_300}
+            stopColor={isLight ? '#E5D3AE' : t.palette.primary_300}
           />
         </LinearGradient>
         <LinearGradient
@@ -32,8 +32,8 @@ export function Hourglass({size = 80}: {size?: number}) {
           x2="26.6897"
           y2="75.4024"
           gradientUnits="userSpaceOnUse">
-          <Stop stopColor="#4291FF" />
-          <Stop offset="1" stopColor="#006AFF" />
+          <Stop stopColor="#D1B275" />
+          <Stop offset="1" stopColor="#C9A65E" />
         </LinearGradient>
       </Defs>
       <Path

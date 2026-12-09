@@ -155,7 +155,7 @@ function TrendingTopicsWidget(
         {/* from the extension's asset catalog, see plugins/withTrendingWidget.js */}
         <Image
           assetName="BlueskyButterfly"
-          color="#0085FF"
+          color="#C9A65E"
           modifiers={[
             resizable(),
             frame({width: leadingWidth, height: leadingWidth}),
@@ -205,9 +205,9 @@ function TrendingTopicsWidget(
             <Text
               modifiers={[
                 font({size: 13, weight: 'semibold'}),
-                foregroundStyle('#FFFFFF'),
+                foregroundStyle('#090908'),
                 padding({horizontal: 14, vertical: 7}),
-                background('#0085FF'),
+                background('#C9A65E'),
                 clipShape('capsule'),
                 padding({top: 6}),
               ]}>

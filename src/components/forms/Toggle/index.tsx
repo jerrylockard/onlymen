@@ -18,6 +18,7 @@ import {
   useTheme,
   type ViewStyleProp,
 } from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {useInteractionState} from '#/components/hooks/useInteractionState'
 import {CheckThick_Stroke2_Corner0_Rounded as Checkmark} from '#/components/icons/Check'
 import {Text} from '#/components/Typography'
@@ -401,7 +402,7 @@ export function Checkbox() {
         baseStyles,
         hovered ? baseHoverStyles : {},
       ]}>
-      {selected && <Checkmark width={14} fill={t.palette.white} />}
+      {selected && <Checkmark width={14} fill={ON_PRIMARY_COLOR} />}
     </View>
   )
 }
@@ -567,7 +568,7 @@ export function BaseRadio({
             a.absolute,
             a.rounded_full,
             {height: 12, width: 12},
-            {backgroundColor: t.palette.white},
+            {backgroundColor: ON_PRIMARY_COLOR},
             indicatorStyles,
           ]}
         />

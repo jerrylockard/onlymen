@@ -4,6 +4,7 @@ import {moderateProfile} from '@bsky/sdk/moderation'
 import {useModerationOpts} from '#/state/preferences/moderation-opts'
 import {PreviewableUserAvatar} from '#/view/com/util/UserAvatar'
 import {atoms as a, useTheme} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {BellRinging_Filled_Corner0_Rounded as BellRingingIcon} from '#/components/icons/BellRinging'
 import {type Props as SVGIconProps, sizes} from '#/components/icons/common'
 import {Heart2_Filled_Stroke2_Corner0_Rounded as HeartIcon} from '#/components/icons/Heart2'
@@ -145,7 +146,10 @@ export function Avatar({
                 backgroundColor: badgeColor,
               },
             ]}>
-            <Icon size="xs" fill={t.palette.white} />
+            <Icon
+              size="xs"
+              fill={tone === 'follow' ? ON_PRIMARY_COLOR : t.palette.white}
+            />
           </View>
         </View>
       )}

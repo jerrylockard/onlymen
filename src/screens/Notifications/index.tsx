@@ -51,6 +51,7 @@ import {
   nextSeenAt,
 } from '#/screens/Notifications/unread'
 import {atoms as a, useBreakpoints, useTheme, utils} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {ButtonIcon} from '#/components/Button'
 import {useHeaderOffset} from '#/components/hooks/useHeaderOffset'
 import {EditBig_Stroke2_Corner2_Rounded as EditBigIcon} from '#/components/icons/EditBig'
@@ -68,7 +69,6 @@ type Props = NativeStackScreenProps<
 
 export function NotificationsScreen({}: Props) {
   const {t: l} = useLingui()
-  const t = useTheme()
   const {openComposer} = useOpenComposer()
 
   return (
@@ -79,7 +79,7 @@ export function NotificationsScreen({}: Props) {
       <FAB
         testID="composeFAB"
         onPress={() => openComposer({logContext: 'Fab'})}
-        icon={<EditBigIcon size="lg" fill={t.palette.white} />}
+        icon={<EditBigIcon size="lg" fill={ON_PRIMARY_COLOR} />}
         accessibilityRole="button"
         accessibilityLabel={l({message: 'New post', context: 'action'})}
         accessibilityHint=""

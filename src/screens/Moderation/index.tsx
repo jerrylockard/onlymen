@@ -22,6 +22,7 @@ import {
 } from '#/state/queries/preferences'
 import {isNonConfigurableModerationAuthority} from '#/state/session/additional-moderation-authorities'
 import {atoms as a, useBreakpoints, useTheme, type ViewStyleProp} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import * as Admonition from '#/components/Admonition'
 import {AgeAssuranceAdmonition} from '#/components/ageAssurance/AgeAssuranceAdmonition'
 import {useAgeAssuranceCopy} from '#/components/ageAssurance/useAgeAssuranceCopy'
@@ -167,7 +168,7 @@ function SubItem({
               style={[
                 a.text_xs,
                 a.font_semi_bold,
-                {color: t.palette.white, fontVariant: ['tabular-nums']},
+                {color: ON_PRIMARY_COLOR, fontVariant: ['tabular-nums']},
               ]}>
               {badge >= UNREAD_NOTIFICATION_CAP
                 ? l({
