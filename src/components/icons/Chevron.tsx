@@ -4,31 +4,31 @@ import {createSinglePathSVG} from './TEMPLATE'
 import {TinyChevronBottom_Stroke2_Corner0_Rounded as CanonicalTinyChevronBottom_Stroke2_Corner0_Rounded} from './TinyChevronBottom'
 
 export const ChevronBottom_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M3.293 8.293a1 1 0 0 1 1.414 0L12 15.586l7.293-7.293a1 1 0 1 1 1.414 1.414l-8 8a1 1 0 0 1-1.414 0l-8-8a1 1 0 0 1 0-1.414Z',
+  path: 'm19.898 9.397-7.5 7.5a.563.563 0 0 1-.795 0l-7.5-7.5a.563.563 0 0 1 .795-.794L12 15.704l7.103-7.102a.563.563 0 0 1 .794.795',
   viewBox: '0 0 24 24',
   glyph: 'ChevronBottom_Stroke2_Corner0_Rounded',
 })
 
 export const ChevronLeft_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M15.707 3.293a1 1 0 0 1 0 1.414L8.414 12l7.293 7.293a1 1 0 0 1-1.414 1.414l-8-8a1 1 0 0 1 0-1.414l8-8a1 1 0 0 1 1.414 0Z',
+  path: 'M15.398 19.103a.563.563 0 1 1-.795.794l-7.5-7.5a.563.563 0 0 1 0-.794l7.5-7.5a.563.563 0 0 1 .795.795L8.296 12Z',
   viewBox: '0 0 24 24',
   glyph: 'ChevronLeft_Stroke2_Corner0_Rounded',
 })
 
 export const ChevronRight_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M8.293 3.293a1 1 0 0 1 1.414 0l8 8a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414-1.414L15.586 12 8.293 4.707a1 1 0 0 1 0-1.414Z',
+  path: 'm16.898 12.398-7.5 7.5a.563.563 0 0 1-.795-.795L15.704 12 8.603 4.898a.563.563 0 0 1 .795-.795l7.5 7.5a.563.563 0 0 1 0 .795',
   viewBox: '0 0 24 24',
   glyph: 'ChevronRight_Stroke2_Corner0_Rounded',
 })
 
 export const ChevronTop_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M12 6a1 1 0 0 1 .707.293l8 8a1 1 0 0 1-1.414 1.414L12 8.414l-7.293 7.293a1 1 0 0 1-1.414-1.414l8-8A1 1 0 0 1 12 6Z',
+  path: 'M19.898 15.398a.563.563 0 0 1-.795 0L12 8.296l-7.102 7.102a.563.563 0 0 1-.795-.795l7.5-7.5a.563.563 0 0 1 .794 0l7.5 7.5a.563.563 0 0 1 0 .795',
   viewBox: '0 0 24 24',
   glyph: 'ChevronTop_Stroke2_Corner0_Rounded',
 })
 
 export const ChevronTopBottom_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M11.293 4.293a1 1 0 0 1 1.414 0l4 4a1 1 0 0 1-1.414 1.414L12 6.414 8.707 9.707a1 1 0 0 1-1.414-1.414l4-4Zm-4 10a1 1 0 0 1 1.414 0L12 17.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-4 4a1 1 0 0 1-1.414 0l-4-4a1 1 0 0 1 0-1.414Z',
+  path: 'M16.898 16.103a.563.563 0 0 1 0 .794l-4.5 4.5a.563.563 0 0 1-.795 0l-4.5-4.5a.563.563 0 0 1 .795-.794L12 20.204l4.103-4.102a.563.563 0 0 1 .794 0m-9-8.206L12 3.796l4.103 4.102a.563.563 0 0 0 .794-.795l-4.5-4.5a.563.563 0 0 0-.794 0l-4.5 4.5a.563.563 0 0 0 .795.795',
   viewBox: '0 0 24 24',
   glyph: 'ChevronTopBottom_Stroke2_Corner0_Rounded',
 })

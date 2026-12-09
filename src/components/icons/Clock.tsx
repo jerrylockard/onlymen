@@ -3,7 +3,7 @@
 import {createSinglePathSVG} from './TEMPLATE'
 
 export const Clock_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M4 12a8 8 0 1 1 16 0 8 8 0 0 1-16 0Zm8-10C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2Zm1 6a1 1 0 1 0-2 0v4a1 1 0 0 0 .293.707l2.5 2.5a1 1 0 0 0 1.414-1.414L13 11.586V8Z',
+  path: 'M12 2.438A9.563 9.563 0 1 0 21.563 12 9.574 9.574 0 0 0 12 2.438m0 18A8.438 8.438 0 1 1 20.438 12 8.447 8.447 0 0 1 12 20.438M17.813 12a.563.563 0 0 1-.563.563H12a.563.563 0 0 1-.562-.563V6.75a.563.563 0 0 1 1.124 0v4.688h4.688a.563.563 0 0 1 .563.562',
   viewBox: '0 0 24 24',
   glyph: 'Clock_Stroke2_Corner0_Rounded',
 })
