@@ -1,5 +1,6 @@
 import {type JSX} from 'react'
 import {View} from 'react-native'
+import {Image} from 'expo-image'
 import {msg} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
 
@@ -51,7 +52,22 @@ function HomeHeaderLayoutDesktopAndTablet({
             style={[a.flex_row, a.align_center, gutters, a.pt_md, t.atoms.bg]}>
             <View style={{width: 34}} />
             <View style={[a.flex_1, a.align_center, a.justify_center]}>
-              <Logo width={logoVariant === 'kawaii' ? 60 : 28} />
+              {logoVariant === 'kawaii' ? (
+                <Logo width={60} />
+              ) : (
+                /*
+                 * Dakota's wine tile (`assets/onlymen-tile.png`), 48 x 48. To
+                 * change its size, change both numbers. See `docs/logo.md`.
+                 */
+                <Image
+                  source={require('../../../../assets/onlymen-tile.png')}
+                  accessibilityLabel="OnlyMen"
+                  accessibilityHint=""
+                  accessibilityIgnoresInvertColors
+                  contentFit="contain"
+                  style={{width: 48, height: 48}}
+                />
+              )}
             </View>
             <Link
               to="/feeds"
