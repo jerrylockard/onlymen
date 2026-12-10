@@ -277,7 +277,7 @@ function Inner({
               </Text>
               {isPending ? (
                 <View style={styles.saveBtn}>
-                  <ActivityIndicator />
+                  <ActivityIndicator color={t.palette.primary_500} />
                 </View>
               ) : (
                 <Button

@@ -105,6 +105,7 @@ type FlatlistSlice =
     }
 
 export function FeedsScreen(_props: Props) {
+  const t = useTheme()
   const pal = usePalette('default')
   const {openComposer} = useOpenComposer()
   const {isMobile} = useWebMediaQueries()
@@ -408,7 +409,7 @@ export function FeedsScreen(_props: Props) {
       } else if (item.type === 'popularFeedsLoadingMore') {
         return (
           <View style={s.p10}>
-            <ActivityIndicator size="large" />
+            <ActivityIndicator size="large" color={t.palette.primary_500} />
           </View>
         )
       } else if (item.type === 'savedFeedsHeader') {
@@ -487,6 +488,7 @@ export function FeedsScreen(_props: Props) {
       _,
       pal.border,
       pal.textLight,
+      t.palette.primary_500,
       query,
       onChangeQuery,
       onPressCancelSearch,
