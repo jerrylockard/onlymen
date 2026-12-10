@@ -25,6 +25,7 @@ import {DateField} from '#/components/forms/DateField'
 import {SimpleInlineLinkText} from '#/components/Link'
 import {Loader} from '#/components/Loader'
 import {Span, Text} from '#/components/Typography'
+import {MIN_ACCESS_AGE} from '#/ageAssurance/const'
 import {IS_IOS, IS_WEB} from '#/env'
 
 export function BirthDateSettingsDialog({
@@ -138,8 +139,7 @@ function BirthdayInner({
   }, [error, cleanError])
 
   const age = getAge(new Date(date))
-  const isUnder13 = age < 13
-  const isUnder18 = age >= 13 && age < 18
+  const isUnderMinAge = age < MIN_ACCESS_AGE
 
   const onSave = useCallback(async () => {
     try {
@@ -165,18 +165,11 @@ function BirthdayInner({
           accessibilityHint={l`Enter your birthdate`}
         />
       </View>
-      {isUnder18 && hasChanged && (
-        <Admonition type="info">
-          <Trans>
-            The birthdate you've entered means you are under 18 years old.
-            Certain content and features may be unavailable to you.
-          </Trans>
-        </Admonition>
-      )}
-      {isUnder13 && (
+      {isUnderMinAge && (
         <Admonition type="error">
           <Trans>
-            You must be at least 13 years old to use OnlyMen. Read our{' '}
+            You must be at least {MIN_ACCESS_AGE} years old to use OnlyMen. Read
+            our{' '}
             <SimpleInlineLinkText
               to={SUPPORT_LINKS.terms}
               label={l`Terms of Service`}>
@@ -196,7 +189,7 @@ function BirthdayInner({
           onPress={() => void onSave()}
           variant="solid"
           color="primary"
-          disabled={isUnder13}>
+          disabled={isUnderMinAge}>
           <ButtonText>
             {hasChanged ? <Trans>Save</Trans> : <Trans>Done</Trans>}
           </ButtonText>

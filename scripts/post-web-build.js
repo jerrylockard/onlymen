@@ -167,6 +167,22 @@ copyDir(path.join(distDir, '_expo'), path.join(bskywebStatic, '_expo'))
 // Copy assets (fonts, images, icons, etc.) referenced as /static/assets/... by the bundle.
 copyDir(path.join(distDir, 'assets'), path.join(bskywebStatic, 'assets'))
 
+/*
+ * Copy the files in public/ (crest for the loading screen, app manifest,
+ * home-screen icons) so bskyweb serves them under /static/. index.html is
+ * skipped because bskyweb uses its own templates instead.
+ */
+const publicDir = path.join(projectRoot, 'public')
+for (const entry of fs.readdirSync(publicDir, {withFileTypes: true})) {
+  if (entry.isFile() && entry.name !== 'index.html') {
+    fs.copyFileSync(
+      path.join(publicDir, entry.name),
+      path.join(bskywebStatic, entry.name),
+    )
+    console.log(`Copied public/${entry.name} to ${bskywebStatic}`)
+  }
+}
+
 // Upload source maps to Sentry
 if (
   process.env.SENTRY_AUTH_TOKEN &&

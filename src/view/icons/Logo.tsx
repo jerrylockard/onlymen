@@ -4,14 +4,14 @@ import {Image} from 'expo-image'
 import {useLogoVariant} from '#/view/icons/useLogoVariant'
 
 /**
- * The crowned OM image (`assets/om.png`) is 516 x 612. It is drawn so its
- * height matches the size callers ask for.
+ * The wine tile (`assets/onlymen-tile.png`) is square, so it is drawn as a
+ * square of the size callers ask for.
  */
-const ratio = 516 / 612
+const ratio = 1
 
 /**
- * The OnlyMen crowned OM logo. Swap the art by replacing `assets/om.png` (see
- * `docs/logo.md`).
+ * The OnlyMen logo: Dakota's wine tile with the crowned OM. Swap the art by
+ * replacing `assets/onlymen-tile.png` (see `docs/logo.md`).
  */
 export function Logo({
   allowVariants = true,
@@ -51,7 +51,7 @@ export function Logo({
 
   return (
     <Image
-      source={require('../../../assets/om.png')}
+      source={require('../../../assets/onlymen-tile.png')}
       accessibilityLabel="OnlyMen"
       accessibilityHint=""
       accessibilityIgnoresInvertColors

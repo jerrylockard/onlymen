@@ -4,17 +4,24 @@ export default {
   darkMode: ['variant', ['&:is(.dark *):not(:is(.dark .light *))']],
   theme: {
     extend: {
+      /*
+       * OnlyMen colors, copied by hand from the app palette in
+       * src/alf/themes.ts. brandText is the darker gold that stays readable
+       * on white, brandOn is the text color on solid gold.
+       */
       colors: {
-        brand: 'rgb(0,106,255)',
-        brandHover: 'rgb(245,249,255)',
-        brandHoverDark: 'rgb(17,24,34)',
-        brandLighten: 'rgb(32,139,254)',
-        textLight: 'rgb(63,82,104)',
-        textDimmed: 'rgb(164,179,197)',
-        textNeutral: 'rgb(102,123,153)',
-        dimmedBgLighten: 'rgb(30,41,54)',
-        dimmedBg: 'rgb(22,30,39)',
-        dimmedBgDarken: 'rgb(18,25,32)',
+        brand: '#C9A65E',
+        brandText: '#916F2B',
+        brandOn: '#090908',
+        brandHover: '#FCF9F3',
+        brandHoverDark: '#1B1818',
+        brandLighten: '#D1B275',
+        textLight: '#4C4543',
+        textDimmed: '#B2AAA9',
+        textNeutral: '#847875',
+        dimmedBgLighten: '#2F2527',
+        dimmedBg: '#1E1819',
+        dimmedBgDarken: '#171314',
       },
     },
   },

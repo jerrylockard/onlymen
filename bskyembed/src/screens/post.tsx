@@ -83,8 +83,8 @@ function PwiOptOut({post}: {post: app.bsky.feed.defs.PostView}) {
         </p>
         <Link
           href={href}
-          className="max-w-80 rounded-lg bg-brand text-white text-center py-1 px-4 w-full mx-auto">
-          View on Bluesky
+          className="max-w-80 rounded-lg bg-brand text-brandOn text-center py-1 px-4 w-full mx-auto">
+          View on OnlyMen
         </Link>
       </div>
     </Container>

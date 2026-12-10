@@ -1,13 +1,14 @@
 # Logos (OnlyMen)
 
-OnlyMen uses three marks. They were cut from the original sticker photo, not
-redrawn.
+OnlyMen uses three marks. The crest and the phone app icon were cut from the
+original sticker photo, not redrawn. The small logo inside the app is Dakota's
+own leather wine tile (`onlymen-tile.png`).
 
 | Mark | Looks like | Used for |
 | --- | --- | --- |
 | Crest | Shield with lions, crown and ribbon | Loading screen, welcome screen |
-| Crowned OM | Gold "OM" with a crown | Small logo inside the app (top bar, side menu, sign-in, etc.) |
-| Wine tile | Crowned OM on a wine square | Phone app icon, browser tab icon |
+| Leather wine tile | Gold crowned OM on a wine leather square with a gold edge | Small logo inside the app (top of the home feed, side menu, sign-in, etc.) |
+| Wine tile (from the sticker photo) | Crowned OM on a wine square | Phone app icon, browser tab icon |
 
 The word "OnlyMen" next to the logo is typed text, not a picture (see
 [The "OnlyMen" word](#the-onlymen-word)).
@@ -23,7 +24,8 @@ and keep the same file name. The app picks it up without any code change.
 | --- | --- | --- | --- |
 | `assets/crest.png` | 700 x 640 | Crest, see-through background | Welcome screen (web and phone), phone loading screen, "Join the conversation" card in the web side menu (phones keep the small OM there) |
 | `public/crest.png` | 700 x 640 | Same crest, a second copy | Web loading screen (the first thing the browser shows) |
-| `assets/om.png` | 516 x 612 | Crowned OM, see-through background | Everywhere the small logo appears |
+| `assets/onlymen-tile.png` | 256 x 256 | Leather wine tile, see-through corners. A smaller copy of Dakota's 1024 original so pages load fast | Everywhere the small logo appears |
+| `assets/om.png` | 516 x 612 | Crowned OM, see-through background | Not used in the app any more (kept for now) |
 | `assets/favicon.png` | 192 x 192 | Wine tile, see-through corners | Browser tab icon |
 | `assets/logo.png` | 500 x 500 | Wine tile | Middle of the QR codes for starter packs |
 | `assets/default-avatar.png` | 400 x 400 | Wine app icon | Spare default picture |
@@ -77,8 +79,16 @@ the App Store icon). When you have sharper files:
    numbers in the code:
    - Crest: `width`/`height` in `src/Splash.web.tsx`, `public/index.html`
      (`#splash img`), and the `640 / 700` in `src/Splash.tsx`.
-   - Crowned OM: `516 / 612` in `src/view/icons/Logo.tsx`.
+   - Small in-app logo: `ratio` in `src/view/icons/Logo.tsx` (width divided
+     by height; the square tile is `1`).
 4. Check it on your laptop (below).
+
+## Change the size of the logo at the top of the home feed
+
+On a computer screen it is 48 x 48. Change the `48` in
+`src/view/com/home/HomeHeaderLayout.web.tsx` (the `60` next to it is for a
+hidden fun mode, leave it). On phones and narrow browser windows the size is
+the `30` in `src/view/com/home/HomeHeaderLayoutMobile.tsx`.
 
 ## The "OnlyMen" word
 
@@ -89,7 +99,7 @@ The word is typed in the app's font (Inter Bold). It lives in
   `fontFamily`. A brand-new font has to be added to the app first (ask for help
   with that step).
 - **Use drawn word art instead:** save it as a PNG in `assets` and make
-  `Logotype.tsx` show that picture, like `Logo.tsx` does for `om.png`.
+  `Logotype.tsx` show that picture, like `Logo.tsx` does for `onlymen-tile.png`.
 
 ## Loading screen and welcome popup (web)
 

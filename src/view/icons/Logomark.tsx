@@ -3,7 +3,7 @@ import {type ImageStyle, type StyleProp} from 'react-native'
 import {Logo} from '#/view/icons/Logo'
 
 /**
- * The OnlyMen crowned OM, without the fun variants. Same art as `Logo`.
+ * The OnlyMen wine tile, without the fun variants. Same art as `Logo`.
  */
 export function Logomark({
   width = 32,

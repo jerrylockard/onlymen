@@ -86,7 +86,7 @@ function LandingPage() {
               atUri = `at://${did}/app.bsky.feed.post/${rkey}`
             } catch (err) {
               console.log(err)
-              throw new Error('Invalid Bluesky URL', {cause: err})
+              throw new Error('Invalid OnlyMen URL', {cause: err})
             }
           }
         }
@@ -111,7 +111,7 @@ function LandingPage() {
         setPost(post)
       } catch (err) {
         console.error(err)
-        setError(err instanceof Error ? err.message : 'Invalid Bluesky URL')
+        setError(err instanceof Error ? err.message : 'Invalid OnlyMen URL')
       } finally {
         setLoading(false)
       }
@@ -126,7 +126,7 @@ function LandingPage() {
         <img src={logo} className="h-10" />
       </Link>
 
-      <h1 className="text-4xl font-bold text-center">Embed a Bluesky Post</h1>
+      <h1 className="text-4xl font-bold text-center">Embed an OnlyMen Post</h1>
 
       <div className="flex flex-col w-full max-w-[600px] gap-6">
         <input
@@ -275,7 +275,7 @@ function Snippet({
         }}
       />
       <button
-        className="rounded-lg bg-brand text-white py-3 px-4 whitespace-nowrap min-w-28"
+        className="rounded-lg bg-brand text-brandOn py-3 px-4 whitespace-nowrap min-w-28"
         onClick={() => {
           ref.current?.focus()
           ref.current?.select()
