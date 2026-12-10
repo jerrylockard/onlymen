@@ -85,7 +85,7 @@ export function Post({post}: Props) {
               <span className="text-textNeutral shrink-0">·</span>
               <Link
                 href={`/profile/${post.author.did}`}
-                className="text-brand hover:underline shrink-0">
+                className="text-brandText dark:text-brand hover:underline shrink-0">
                 Follow
               </Link>
             </div>
@@ -157,7 +157,7 @@ function PostContent({record}: {record: app.bsky.feed.post.Main | null}) {
         <Link
           key={counter}
           href={segment.link.uri}
-          className="text-brand hover:underline"
+          className="text-brandText dark:text-brand hover:underline"
           disableTracking={
             !segment.link.uri.startsWith('https://bsky.app') &&
             !segment.link.uri.startsWith('https://go.bsky.app')
@@ -170,7 +170,7 @@ function PostContent({record}: {record: app.bsky.feed.post.Main | null}) {
         <Link
           key={counter}
           href={`/profile/${segment.mention.did}`}
-          className="text-brand hover:underline">
+          className="text-brandText dark:text-brand hover:underline">
           {segment.text}
         </Link>,
       )
@@ -179,7 +179,7 @@ function PostContent({record}: {record: app.bsky.feed.post.Main | null}) {
         <Link
           key={counter}
           href={`/hashtag/${segment.tag.tag}`}
-          className="text-brand hover:underline">
+          className="text-brandText dark:text-brand hover:underline">
           {segment.text}
         </Link>,
       )
