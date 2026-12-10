@@ -1,6 +1,6 @@
 import {useEffect, useRef, useState} from 'react'
 import {type TextInput, View} from 'react-native'
-import {Plural, Trans, useLingui} from '@lingui/react/macro'
+import {Trans, useLingui} from '@lingui/react/macro'
 import * as EmailValidator from 'email-validator'
 import type tldts from 'tldts'
 
@@ -95,6 +95,12 @@ export function StepInfo({
   const isOverAppMinAccessAge = state.dateOfBirth
     ? !isUnderAge(state.dateOfBirth.toISOString(), MIN_ACCESS_AGE)
     : true
+  /*
+   * OnlyMen is 18+ only, so both the region's minimum and the app's own
+   * minimum (MIN_ACCESS_AGE) must be met before sign-up can continue.
+   */
+  const isOverMinAccessAge = isOverRegionMinAccessAge && isOverAppMinAccessAge
+  const minAccessAge = Math.max(aaRegionConfig.minAccessAge, MIN_ACCESS_AGE)
   const isOverMinAdultAge = state.dateOfBirth
     ? !isUnderAge(state.dateOfBirth.toISOString(), 18)
     : true
@@ -115,7 +121,7 @@ export function StepInfo({
     const {inviteCode, email, password} = state
     const emailChanged = prevEmailValueRef.current !== email
 
-    if (!isOverRegionMinAccessAge) {
+    if (!isOverMinAccessAge) {
       return
     }
 
@@ -320,16 +326,15 @@ export function StepInfo({
             <View style={[a.gap_sm]}>
               <Policies serviceDescription={state.serviceDescription} />
 
-              {!isOverRegionMinAccessAge || !isOverAppMinAccessAge ? (
+              {!isOverMinAccessAge ? (
                 <Admonition.Outer type="error">
                   <Admonition.Row>
                     <Admonition.Icon />
                     <Admonition.Content>
                       <Admonition.Text>
-                        <Plural
-                          value={aaRegionConfig.minAccessAge}
-                          other="You must be # years of age or older to create an account in your region."
-                        />
+                        <Trans>
+                          You must be {minAccessAge} or older to join OnlyMen.
+                        </Trans>
                       </Admonition.Text>
                       {IS_NATIVE &&
                         !isDeviceGeolocationGranted &&
@@ -379,7 +384,7 @@ export function StepInfo({
         ) : undefined}
       </View>
       <BackNextButtons
-        hideNext={!isOverRegionMinAccessAge}
+        hideNext={!isOverMinAccessAge}
         showRetry={isServerError}
         isLoading={state.isLoading}
         onBackPress={onPressBack}

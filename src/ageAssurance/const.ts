@@ -9,9 +9,10 @@ import {
 import {app} from '#/lexicons'
 
 /**
- * Minimum age required to access the app at all.
+ * Minimum age required to access the app at all. OnlyMen is 18+ only, so this
+ * is 18 everywhere, even where a region's own minimum is lower.
  */
-export const MIN_ACCESS_AGE = 13
+export const MIN_ACCESS_AGE = 18
 
 /**
  * The identifier for the current platform, matching the `knownValues` of the
