@@ -105,21 +105,62 @@
         --background: #1E1819;
         --backgroundLight: #392D2F;
       }
+      /*
+       * OnlyMen loading screen: always noir with a soft wine glow, whatever
+       * the theme. Keep in sync with src/Splash.web.tsx. See docs/logo.md.
+       */
       #splash {
         display: flex;
+        flex-direction: column;
         position: fixed;
         top: 0;
         bottom: 0;
         left: 0;
         right: 0;
+        z-index: 10000;
         align-items: center;
         justify-content: center;
+        background-color: #090908;
+        background-image: radial-gradient(
+          ellipse 60% 50% at 50% 50%,
+          #3a1015 0%,
+          #1c080b 45%,
+          #090908 100%
+        );
       }
       #splash img {
-        position: relative;
-        top: -50px;
-        width: 175px;
-        height: 160px;
+        width: 220px;
+        height: 201px;
+        filter: drop-shadow(0 0 28px rgba(201, 166, 94, 0.28));
+        animation: splash-in 600ms cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+      }
+      #splash .splash-site {
+        position: absolute;
+        bottom: 40px;
+        left: 0;
+        right: 0;
+        text-align: center;
+        color: #c9a65e;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        opacity: 0.8;
+      }
+      @keyframes splash-in {
+        from {
+          opacity: 0;
+          transform: scale(0.94);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #splash img {
+          animation: none;
+        }
       }
       /**
        * We need these styles to prevent shifting due to scrollbar show/hide on
@@ -197,7 +238,8 @@
     <!-- The root element for your Expo app. -->
     <div id="splash">
       <!-- OnlyMen crest (public/crest.png), see docs/logo.md -->
-      <img src="/crest.png" alt="OnlyMen" width="175" height="160" />
+      <img src="/crest.png" alt="OnlyMen" width="220" height="201" />
+      <div class="splash-site">onlymen.gay</div>
     </div>
     <div id="root">
     </div>

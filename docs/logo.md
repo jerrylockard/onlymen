@@ -91,6 +91,41 @@ The word is typed in the app's font (Inter Bold). It lives in
 - **Use drawn word art instead:** save it as a PNG in `assets` and make
   `Logotype.tsx` show that picture, like `Logo.tsx` does for `om.png`.
 
+## Loading screen and welcome popup (web)
+
+Both are always noir and gold, even when someone uses the light theme.
+
+**Loading screen** (the first thing the browser shows). It lives in two places
+that must match, like two copies of the same poster:
+
+- `public/index.html`, in the `#splash` styles and the `<div id="splash">` at
+  the bottom
+- `src/Splash.web.tsx`
+
+What you can change in both:
+
+| What | Where |
+| --- | --- |
+| Background | `#090908` (noir) with a wine glow in the middle: the `radial-gradient(...)` line |
+| Crest size | `220` x `201` (keep the same shape: height = width x 640 / 700) |
+| Gold glow around the crest | `drop-shadow(0 0 28px rgba(201, 166, 94, 0.28))`. The last number is how strong it is |
+| Small website line at the bottom | `onlymen.gay` (in `Splash.web.tsx` it is `SITE`) |
+
+**Welcome popup** (`src/components/WelcomeModal.tsx`). Shows on the home page
+for signed-out visitors on the web.
+
+- Background picture: `assets/images/welcome-modal-bg.jpg`. A dark fade on top
+  keeps the text readable.
+- Colors are at the top of the file: `GOLD`, `GOLD_LIGHT`, `CREAM`,
+  `SOFT_TEXT`.
+- The three big lines are the `<Trans>` lines under the crest.
+- It only shows **once per browser**. To see it again, open the app in a
+  private (InPrivate / Incognito) window.
+
+**The crest was straightened.** The original photo had it tilted about 10
+degrees. `assets/crest.png` and `public/crest.png` are now level, same size
+(700 x 640), so nothing else needed to change.
+
 ## Check your change
 
 In PowerShell:
@@ -103,7 +138,7 @@ pnpm web
 Open the address it prints (usually http://localhost:8081). Look at:
 
 - the loading screen (reload the page)
-- the welcome screen (when signed out)
+- the welcome popup (when signed out, in a private window)
 - the logo at the bottom or top of the page
 - the browser tab icon (the browser may need a hard refresh: Ctrl + Shift + R)
 

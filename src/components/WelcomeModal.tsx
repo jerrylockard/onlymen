@@ -7,6 +7,7 @@ import * as FocusScope from '@radix-ui/react-focus-scope'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {atoms as a, flatten, useBreakpoints, web} from '#/alf'
+import {ON_PRIMARY_COLOR} from '#/alf/themes'
 import {Button, ButtonText} from '#/components/Button'
 import {type WelcomeModalControl} from '#/components/hooks/useWelcomeModal.shared'
 import {TimesLarge_Stroke2_Corner0_Rounded as XIcon} from '#/components/icons/Times'
@@ -14,6 +15,16 @@ import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
 
 const welcomeModalBg = require('../../assets/images/welcome-modal-bg.jpg')
+
+/**
+ * Colors for the noir and gold welcome card. They are fixed, not theme colors,
+ * because the card always sits on the dark welcome picture. See
+ * `docs/logo.md`.
+ */
+const GOLD = '#C9A65E'
+const GOLD_LIGHT = '#E5D3AE'
+const CREAM = '#F0E4CC'
+const SOFT_TEXT = 'rgba(240, 228, 204, 0.75)'
 
 interface WelcomeModalProps {
   control: WelcomeModalControl
@@ -73,7 +84,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
         a.inset_0,
         a.justify_center,
         a.align_center,
-        {zIndex: 9999, backgroundColor: 'rgba(0,0,0,0.2)'},
+        {zIndex: 9999, backgroundColor: 'rgba(9,9,8,0.6)'},
         web({backdropFilter: 'blur(15px)'}),
         isExiting ? a.fade_out : a.fade_in,
       ]}>
@@ -85,7 +96,9 @@ export function WelcomeModal({control}: WelcomeModalProps) {
               maxHeight: 600,
               width: '90%',
               height: '90%',
-              backgroundColor: '#F0E4CC',
+              backgroundColor: '#090908',
+              borderWidth: 1,
+              borderColor: 'rgba(201, 166, 94, 0.35)',
             },
             a.rounded_lg,
             a.overflow_hidden,
@@ -95,79 +108,71 @@ export function WelcomeModal({control}: WelcomeModalProps) {
             source={welcomeModalBg}
             style={[a.flex_1, a.justify_center]}
             contentFit="cover">
-            <View style={[a.gap_2xl, a.align_center, a.p_4xl]}>
-              <View
+            {/* Darkens the top of the picture so the gold text stays readable */}
+            <View
+              style={[
+                a.absolute,
+                a.inset_0,
+                web({
+                  backgroundImage:
+                    'linear-gradient(180deg, rgba(9,9,8,0.55) 0%, rgba(9,9,8,0.25) 55%, rgba(9,9,8,0.55) 100%)',
+                }),
+              ]}
+            />
+            <View
+              style={[
+                a.align_center,
+                a.justify_center,
+                gtMobile ? a.gap_2xl : a.gap_xl,
+                gtMobile ? a.p_4xl : a.p_2xl,
+              ]}>
+              <Image
+                accessibilityLabel="OnlyMen"
+                accessibilityHint=""
+                accessibilityIgnoresInvertColors
+                source={require('../../assets/crest.png')}
+                contentFit="contain"
                 style={[
-                  a.flex_row,
-                  a.align_center,
-                  a.justify_center,
-                  a.w_full,
-                  a.p_0,
-                ]}>
-                <View style={[a.align_center, a.gap_sm]}>
-                  <Image
-                    accessibilityLabel="OnlyMen"
-                    accessibilityHint=""
-                    accessibilityIgnoresInvertColors
-                    source={require('../../assets/crest.png')}
-                    contentFit="contain"
-                    style={{width: 105, height: 96}}
-                  />
-                  <Text
-                    style={[
-                      a.text_2xl,
-                      a.font_semi_bold,
-                      a.user_select_none,
-                      {color: '#354358', letterSpacing: -0.5},
-                    ]}>
-                    OnlyMen
-                  </Text>
-                </View>
-              </View>
-              <View
+                  gtMobile
+                    ? {width: 175, height: 160}
+                    : {width: 140, height: 128},
+                  web({filter: 'drop-shadow(0 0 24px rgba(201,166,94,0.3))'}),
+                ]}
+              />
+              <Text
                 style={[
-                  a.gap_sm,
-                  a.align_center,
-                  a.pt_5xl,
-                  a.pb_3xl,
-                  a.mt_2xl,
+                  gtMobile ? a.text_4xl : a.text_3xl,
+                  a.font_semi_bold,
+                  a.text_center,
+                  {color: CREAM},
+                  web({
+                    backgroundImage: `linear-gradient(180deg, ${CREAM} 0%, ${GOLD_LIGHT} 45%, ${GOLD} 100%)`,
+                    backgroundClip: 'text',
+                    WebkitBackgroundClip: 'text',
+                    WebkitTextFillColor: 'transparent',
+                    color: 'transparent',
+                    lineHeight: 1.2,
+                    letterSpacing: -0.5,
+                  }),
                 ]}>
-                <Text
-                  style={[
-                    gtMobile ? a.text_4xl : a.text_3xl,
-                    a.font_semi_bold,
-                    a.text_center,
-                    {color: '#354358'},
-                    web({
-                      backgroundImage:
-                        'linear-gradient(180deg, #313F54 0%, #667B99 83.65%, rgba(102, 123, 153, 0.50) 100%)',
-                      backgroundClip: 'text',
-                      WebkitBackgroundClip: 'text',
-                      WebkitTextFillColor: 'transparent',
-                      color: 'transparent',
-                      lineHeight: 1.2,
-                      letterSpacing: -0.5,
-                    }),
-                  ]}>
-                  <Trans>Real people.</Trans>
-                  {'\n'}
-                  <Trans>Real conversations.</Trans>
-                  {'\n'}
-                  <Trans>Social media you control.</Trans>
-                </Text>
-              </View>
-              <View style={[a.gap_md, a.align_center]}>
-                <View>
+                <Trans>Real men.</Trans>
+                {'\n'}
+                <Trans>Real conversations.</Trans>
+                {'\n'}
+                <Trans>A space that’s ours.</Trans>
+              </Text>
+              <View style={[a.gap_md, a.align_center, a.pt_sm]}>
+                <View style={[a.gap_xs]}>
                   <Button
                     onPress={onPressCreateAccount}
                     label={l`Create account`}
                     size="large"
                     color="primary"
                     style={{
-                      width: 200,
-                      backgroundColor: '#C9A65E',
+                      width: 220,
+                      backgroundColor: GOLD,
                     }}>
-                    <ButtonText>
+                    <ButtonText style={{color: ON_PRIMARY_COLOR}}>
                       <Trans>Create account</Trans>
                     </ButtonText>
                   </Button>
@@ -177,11 +182,11 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     size="large"
                     color="primary"
                     variant="ghost"
-                    style={[a.bg_transparent, {width: 200}]}
+                    style={[a.bg_transparent, {width: 220}]}
                     hoverStyle={[a.bg_transparent]}>
                     {({hovered}) => (
                       <ButtonText
-                        style={[hovered && [a.underline], {color: '#916F2B'}]}>
+                        style={[hovered && [a.underline], {color: GOLD_LIGHT}]}>
                         <Trans>Explore the app</Trans>
                       </ButtonText>
                     )}
@@ -192,7 +197,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     style={[
                       a.text_md,
                       a.text_center,
-                      {color: '#4C4543', lineHeight: 24},
+                      {color: SOFT_TEXT, lineHeight: 24},
                     ]}>
                     <Trans>Already have an account?</Trans>{' '}
                     <Pressable
@@ -204,9 +209,9 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                       accessibilityHint="">
                       <Text
                         style={[
-                          a.font_medium,
+                          a.font_semi_bold,
                           {
-                            color: '#916F2B',
+                            color: GOLD,
                             fontSize: undefined,
                           },
                           signInLinkHovered && a.underline,
@@ -241,7 +246,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                 <XIcon
                   size="md"
                   style={{
-                    color: '#354358',
+                    color: CREAM,
                     opacity: hovered || pressed || focused ? 1 : 0.7,
                   }}
                 />
