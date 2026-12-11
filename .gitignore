@@ -134,6 +134,11 @@ bskyweb/static/media/*.webp
 bskyweb/static/media/*.jpg
 bskyweb/static/media/*.png
 bskyweb/static/media/*.svg
+# copied from public/ by scripts/post-web-build.js (public/ is the real copy)
+bskyweb/static/crest.png
+bskyweb/static/manifest.json
+bskyweb/static/logo192.png
+bskyweb/static/logo512.png
 
 # superpowers plugin plans/specs — local-only workspace
 docs/superpowers/

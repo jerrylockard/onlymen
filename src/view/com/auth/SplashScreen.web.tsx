@@ -106,9 +106,12 @@ export const SplashScreen = ({
                 style={[
                   a.text_md,
                   a.font_semi_bold,
+                  a.text_center,
                   t.atoms.text_contrast_medium,
                 ]}>
-                <Trans>What's up?</Trans>
+                <Trans>
+                  Real men. Real conversations. A space that’s ours.
+                </Trans>
               </Text>
             </View>
 

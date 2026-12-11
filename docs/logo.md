@@ -7,8 +7,8 @@ own leather wine tile (`onlymen-tile.png`).
 | Mark | Looks like | Used for |
 | --- | --- | --- |
 | Crest | Shield with lions, crown and ribbon | Loading screen, welcome screen |
-| Leather wine tile | Gold crowned OM on a wine leather square with a gold edge | Small logo inside the app (top of the home feed, side menu, sign-in, etc.) |
-| Wine tile (from the sticker photo) | Crowned OM on a wine square | Phone app icon, browser tab icon |
+| Leather wine tile | Gold crowned OM on a wine leather square with a gold edge | Small logo inside the app (top of the home feed, side menu, sign-in, etc.), browser tab icon, home-screen icon for the installable web app |
+| Wine tile (from the sticker photo) | Crowned OM on a wine square | Phone app icon |
 
 The word "OnlyMen" next to the logo is typed text, not a picture (see
 [The "OnlyMen" word](#the-onlymen-word)).
@@ -26,7 +26,7 @@ and keep the same file name. The app picks it up without any code change.
 | `public/crest.png` | 700 x 640 | Same crest, a second copy | Web loading screen (the first thing the browser shows) |
 | `assets/onlymen-tile.png` | 256 x 256 | Leather wine tile, see-through corners. A smaller copy of Dakota's 1024 original so pages load fast | Everywhere the small logo appears |
 | `assets/om.png` | 516 x 612 | Crowned OM, see-through background | Not used in the app any more (kept for now) |
-| `assets/favicon.png` | 192 x 192 | Wine tile, see-through corners | Browser tab icon |
+| `assets/favicon.png` | 192 x 192 | Leather wine tile (from Dakota's sharp 1024 file), see-through corners | Browser tab icon when you run `pnpm web` |
 | `assets/logo.png` | 500 x 500 | Wine tile | Middle of the QR codes for starter packs |
 | `assets/default-avatar.png` | 400 x 400 | Wine app icon | Spare default picture |
 
@@ -159,5 +159,5 @@ Phone icons and phone loading screens only change in a new phone build.
 - `assets/kawaii.png` and `kawaii_smol.png` (Bluesky fan art for a hidden
   "kawaii" mode) are still there. They'll be handled with the other
   Bluesky-only artwork.
-- The website server (`bskyweb`) and post embeds (`bskyembed`) have their own
-  icons. Those get swapped when we host the app.
+- Home-screen icons, website server icons and share pictures are covered in
+  [pwa.md](./pwa.md).
