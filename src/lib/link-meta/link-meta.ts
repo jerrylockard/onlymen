@@ -91,7 +91,8 @@ export async function getLinkMeta(
   const isExternalUrl =
     (urlp.protocol === 'https:' || urlp.protocol === 'http:') &&
     urlp.hostname !== 'bsky.app' &&
-    !urlp.hostname.endsWith('.bsky.app')
+    !urlp.hostname.endsWith('.bsky.app') &&
+    urlp.hostname !== 'onlymen.gay'
   const controller = new AbortController()
   const to = setTimeout(() => controller.abort(), timeout || 5e3)
 

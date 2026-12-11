@@ -156,8 +156,17 @@ Phone icons and phone loading screens only change in a new phone build.
 
 ## Not done yet
 
-- `assets/kawaii.png` and `kawaii_smol.png` (Bluesky fan art for a hidden
-  "kawaii" mode) are still there. They'll be handled with the other
-  Bluesky-only artwork.
+- The hidden "kawaii" mode art (`assets/kawaii.png`, `kawaii_smol.png`) is
+  now Dakota's own art (see `ASSETS.md`), so the old "Logo by
+  @sawaratsuki" credit was taken out of the side menus.
 - The website server (`bskyweb`) and post embeds (`bskyembed`) have their own
   icons. Those get swapped when we host the app.
+
+## Other places the OnlyMen mark shows up
+
+| Place | What it uses |
+| --- | --- |
+| Age-check block screen | The small tile plus the "OnlyMen" word (`LogomarkWithType`) |
+| Little logo behind the share button on post pages (iPhone) | The small tile (`Logo`) |
+| iPhone Trending widget | `modules/TrendingTopicsWidget/ios/WidgetAssets.xcassets/OnlyMenMark.imageset`: a white crowned-OM silhouette made from `assets/icon-android-monochrome.png`, tinted gold by the widget |
+| Instagram Stories share card | The small tile, with a wine sky and gold links |
