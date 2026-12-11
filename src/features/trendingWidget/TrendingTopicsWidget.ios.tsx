@@ -62,7 +62,7 @@ function TrendingTopicsWidget(
    * Explore, tagged for `trendingWidget:explore:click` (see links.ts). Small
    * widgets can't contain links, so this is their only tap target.
    */
-  const rootDestination = `https://bsky.app/search?ref_src=widget&ref_size=${environment.widgetFamily}`
+  const rootDestination = `https://onlymen.gay/search?ref_src=widget&ref_size=${environment.widgetFamily}`
 
   function TopicRow({
     topic,
@@ -154,7 +154,7 @@ function TrendingTopicsWidget(
         modifiers={[padding({bottom: isSmall ? 2 : 4})]}>
         {/* from the extension's asset catalog, see plugins/withTrendingWidget.js */}
         <Image
-          assetName="BlueskyButterfly"
+          assetName="OnlyMenMark"
           color="#C9A65E"
           modifiers={[
             resizable(),

@@ -7,7 +7,18 @@ import {isInvalidHandle} from '#/lib/strings/handles'
 import {startUriToStarterPackUri} from '#/lib/strings/starter-pack'
 import {logger} from '#/logger'
 
-export const BSKY_APP_HOST = 'https://bsky.app'
+/**
+ * OnlyMen's public web address. Share links, invite links and QR codes are
+ * built with it. (The name is left over from Bluesky.)
+ */
+export const BSKY_APP_HOST = 'https://onlymen.gay'
+/**
+ * Bluesky's web address. Links to it are still opened inside the app, so old
+ * links people paste keep working, but new links are never built with it.
+ */
+export const LEGACY_BSKY_APP_HOST = 'https://bsky.app'
+/** Hostnames whose links open inside the app instead of in a browser. */
+export const APP_WEB_HOSTNAMES = ['onlymen.gay', 'bsky.app']
 export const BSKY_HOSTING_ENDSWITH = '.host.bsky.network'
 const BSKY_TRUSTED_HOSTS = [
   'bsky\\.app',
@@ -93,7 +104,7 @@ export function toShortUrl(url: string): string {
 
 export function toShareUrl(url: string): string {
   if (!url.startsWith('https')) {
-    const urlp = new URL('https://bsky.app')
+    const urlp = new URL(BSKY_APP_HOST)
     urlp.pathname = url
     url = urlp.toString()
   }
@@ -134,7 +145,15 @@ export function isBlueskyHostedUrl(url: string): boolean {
 }
 
 export function isBskyAppUrl(url: string): boolean {
-  return url.startsWith('https://bsky.app/')
+  return (
+    url.startsWith(`${BSKY_APP_HOST}/`) ||
+    url.startsWith(`${LEGACY_BSKY_APP_HOST}/`)
+  )
+}
+
+/** Whether a hostname is OnlyMen's (or Bluesky's) own web address. */
+export function isAppWebHostname(hostname: string): boolean {
+  return APP_WEB_HOSTNAMES.includes(hostname)
 }
 
 export function isRelativeUrl(url: string): boolean {
@@ -142,10 +161,7 @@ export function isRelativeUrl(url: string): boolean {
 }
 
 export function isBskyRSSUrl(url: string): boolean {
-  return (
-    (url.startsWith('https://bsky.app/') || isRelativeUrl(url)) &&
-    /\/rss\/?$/.test(url)
-  )
+  return (isBskyAppUrl(url) || isRelativeUrl(url)) && /\/rss\/?$/.test(url)
 }
 
 export function isExternalUrl(url: string): boolean {
