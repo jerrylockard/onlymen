@@ -208,7 +208,7 @@ msgstr ""
 #. placeholder {0}: numUnreadNotifications ?? 0
 #: src/view/shell/bottom-bar/BottomBar.tsx:255
 #: src/view/shell/bottom-bar/BottomBar.tsx:287
-#: src/view/shell/Drawer.tsx:626
+#: src/view/shell/Drawer.tsx:625
 msgid "{0, plural, one {# unread item} other {# unread items}}"
 msgstr ""
 
@@ -502,7 +502,7 @@ msgstr "{0}/{imageCount}"
 #: src/screens/Messages/components/InboxRequests.tsx:55
 #: src/screens/Settings/components/SettingsList.tsx:329
 #: src/view/shell/desktop/LeftNav.tsx:699
-#: src/view/shell/Drawer.tsx:758
+#: src/view/shell/Drawer.tsx:757
 msgid "{0}+"
 msgstr "{0}+"
 
@@ -844,7 +844,7 @@ msgid "{knownCount, plural, one {{0} you follow} other {{1} you follow}}"
 msgstr "{knownCount, plural, one {{0} you follow} other {{1} you follow}}"
 
 #: src/view/shell/desktop/LeftNav.tsx:455
-#: src/view/shell/Drawer.tsx:796
+#: src/view/shell/Drawer.tsx:795
 msgid "{label}, Beta"
 msgstr "{label}, Beta"
 
@@ -1136,7 +1136,7 @@ msgid "{title}. {description}"
 msgstr "{title}. {description}"
 
 #: src/screens/Settings/Settings.tsx:205
-#: src/view/shell/Drawer.tsx:773
+#: src/view/shell/Drawer.tsx:772
 msgid "{unreadCount, plural, one {# unread update} other {# unread updates}}"
 msgstr "{unreadCount, plural, one {# unread update} other {# unread updates}}"
 
@@ -1298,13 +1298,13 @@ msgstr "<0>{0}, </0><1>{1}, </1>and {2, plural, one {# other} other {# others}} 
 
 #. placeholder {0}: formatCount(i18n, profile?.followersCount ?? 0)
 #. placeholder {1}: profile?.followersCount || 0
-#: src/view/shell/Drawer.tsx:184
+#: src/view/shell/Drawer.tsx:183
 msgid "<0>{0}</0> {1, plural, one {follower} other {followers}}"
 msgstr ""
 
 #. placeholder {0}: formatCount(i18n, profile?.followsCount ?? 0)
 #. placeholder {1}: profile?.followsCount || 0
-#: src/view/shell/Drawer.tsx:195
+#: src/view/shell/Drawer.tsx:194
 msgid "<0>{0}</0> {1, plural, one {following} other {following}}"
 msgstr ""
 
@@ -2014,8 +2014,8 @@ msgid "Adult Content"
 msgstr ""
 
 #: src/screens/Moderation/index.tsx:466
-msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
-msgstr ""
+msgid "Adult content can only be enabled via the Web at <0>onlymen.gay</0>."
+msgstr "Adult content can only be enabled via the Web at <0>onlymen.gay</0>."
 
 #: src/components/moderation/LabelPreference.tsx:252
 msgid "Adult content is disabled."
@@ -2730,7 +2730,7 @@ msgstr "AT Protocol FAQ"
 #: src/Navigation.tsx:202
 #: src/screens/Atmosphere/index.tsx:87
 #: src/view/shell/desktop/LeftNav.tsx:775
-#: src/view/shell/Drawer.tsx:651
+#: src/view/shell/Drawer.tsx:650
 msgid "Atmosphere"
 msgstr "Atmosphere"
 
@@ -3043,7 +3043,7 @@ msgid "Block user and/or leave this conversation"
 msgstr "Block user and/or leave this conversation"
 
 #: src/components/Post/Embed/index.tsx:282
-#: src/features/postImage/components/StoryImage.tsx:1193
+#: src/features/postImage/components/StoryImage.tsx:1194
 msgid "Blocked"
 msgstr ""
 
@@ -3264,7 +3264,7 @@ msgstr ""
 msgid "Camera"
 msgstr ""
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:100
+#: src/features/inviteFriends/InviteScannerScreen.tsx:101
 msgid "Camera access needed"
 msgstr "Camera access needed"
 
@@ -3515,7 +3515,7 @@ msgstr "Channel"
 #: src/Navigation.tsx:589
 #: src/view/shell/bottom-bar/BottomBar.tsx:246
 #: src/view/shell/desktop/LeftNav.tsx:762
-#: src/view/shell/Drawer.tsx:595
+#: src/view/shell/Drawer.tsx:594
 msgid "Chat"
 msgstr ""
 
@@ -3941,7 +3941,7 @@ msgstr "Close poll"
 msgid "Close poll?"
 msgstr "Close poll?"
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:171
+#: src/features/inviteFriends/InviteScannerScreen.tsx:172
 msgid "Close scanner"
 msgstr "Close scanner"
 
@@ -4947,7 +4947,7 @@ msgid "Delete this post?"
 msgstr ""
 
 #: src/components/Post/Embed/index.tsx:275
-#: src/features/postImage/components/StoryImage.tsx:1191
+#: src/features/postImage/components/StoryImage.tsx:1192
 msgid "Deleted"
 msgstr ""
 
@@ -5188,7 +5188,7 @@ msgstr ""
 msgid "Dismiss this suggestion"
 msgstr ""
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:172
+#: src/features/inviteFriends/InviteScannerScreen.tsx:173
 msgid "Dismisses the QR scanner"
 msgstr "Dismisses the QR scanner"
 
@@ -5997,7 +5997,7 @@ msgstr ""
 #: src/Navigation.tsx:964
 #: src/screens/Search/Shell.tsx:573
 #: src/view/shell/desktop/LeftNav.tsx:742
-#: src/view/shell/Drawer.tsx:543
+#: src/view/shell/Drawer.tsx:542
 msgid "Explore"
 msgstr ""
 
@@ -6473,9 +6473,9 @@ msgstr ""
 msgid "Feed unavailable"
 msgstr ""
 
-#: src/view/shell/desktop/RightNav.tsx:110
-#: src/view/shell/desktop/RightNav.tsx:111
-#: src/view/shell/Drawer.tsx:496
+#: src/view/shell/desktop/RightNav.tsx:107
+#: src/view/shell/desktop/RightNav.tsx:108
+#: src/view/shell/Drawer.tsx:495
 msgid "Feedback"
 msgstr ""
 
@@ -6496,7 +6496,7 @@ msgstr ""
 #: src/view/screens/Feeds.tsx:507
 #: src/view/screens/Profile.tsx:274
 #: src/view/shell/desktop/LeftNav.tsx:789
-#: src/view/shell/Drawer.tsx:677
+#: src/view/shell/Drawer.tsx:676
 msgid "Feeds"
 msgstr ""
 
@@ -7033,7 +7033,7 @@ msgstr ""
 msgid "Get early access to experimental features we’re testing."
 msgstr "Get early access to experimental features we’re testing."
 
-#: src/view/shell/Drawer.tsx:500
+#: src/view/shell/Drawer.tsx:499
 msgid "Get help"
 msgstr ""
 
@@ -7130,7 +7130,7 @@ msgstr ""
 
 #: src/components/MediaPreview.tsx:188
 #: src/components/Post/Embed/VideoEmbed/GifPresentationControls.tsx:93
-#: src/features/postImage/components/StoryImage.tsx:904
+#: src/features/postImage/components/StoryImage.tsx:905
 msgid "GIF"
 msgstr ""
 
@@ -7275,8 +7275,8 @@ msgstr ""
 msgid "Got it"
 msgstr ""
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:112
-#: src/features/inviteFriends/InviteScannerScreen.tsx:117
+#: src/features/inviteFriends/InviteScannerScreen.tsx:113
+#: src/features/inviteFriends/InviteScannerScreen.tsx:118
 msgid "Grant access"
 msgstr "Grant access"
 
@@ -7462,9 +7462,9 @@ msgstr "Held by OnlyMen for 7 days to prevent abuse, then deleted"
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
+#: src/view/shell/desktop/RightNav.tsx:128
 #: src/view/shell/desktop/RightNav.tsx:131
-#: src/view/shell/desktop/RightNav.tsx:134
-#: src/view/shell/Drawer.tsx:509
+#: src/view/shell/Drawer.tsx:508
 msgid "Help"
 msgstr ""
 
@@ -7645,7 +7645,7 @@ msgstr ""
 #: src/Navigation.tsx:980
 #: src/view/shell/bottom-bar/BottomBar.tsx:200
 #: src/view/shell/desktop/LeftNav.tsx:730
-#: src/view/shell/Drawer.tsx:569
+#: src/view/shell/Drawer.tsx:568
 msgid "Home"
 msgstr ""
 
@@ -8091,7 +8091,7 @@ msgstr ""
 
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:346
 #: src/screens/Profile/Header/ProfileHeaderStandard.tsx:373
-#: src/view/shell/Drawer.tsx:152
+#: src/view/shell/Drawer.tsx:151
 msgid "Invite friends"
 msgstr "Invite friends"
 
@@ -8746,7 +8746,7 @@ msgstr ""
 #: src/view/screens/Profile.tsx:268
 #: src/view/screens/Profile.tsx:276
 #: src/view/shell/desktop/LeftNav.tsx:797
-#: src/view/shell/Drawer.tsx:692
+#: src/view/shell/Drawer.tsx:691
 msgid "Lists"
 msgstr ""
 
@@ -8927,15 +8927,6 @@ msgstr ""
 
 #: src/components/AccountList.tsx:183
 msgid "Logged out"
-msgstr ""
-
-#: src/view/shell/desktop/RightNav.tsx:143
-msgid "Logo by @sawaratsuki.bsky.social"
-msgstr ""
-
-#: src/view/shell/desktop/RightNav.tsx:140
-#: src/view/shell/Drawer.tsx:892
-msgid "Logo by <0>@sawaratsuki.bsky.social</0>"
 msgstr ""
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
@@ -9530,7 +9521,7 @@ msgstr "Navigate to Starter Pack"
 msgid "Navigates to the next screen"
 msgstr ""
 
-#: src/view/shell/Drawer.tsx:123
+#: src/view/shell/Drawer.tsx:122
 msgid "Navigates to your profile"
 msgstr ""
 
@@ -10170,7 +10161,7 @@ msgstr ""
 #: src/screens/Settings/Settings.tsx:222
 #: src/view/shell/bottom-bar/BottomBar.tsx:283
 #: src/view/shell/desktop/LeftNav.tsx:753
-#: src/view/shell/Drawer.tsx:622
+#: src/view/shell/Drawer.tsx:621
 msgid "Notifications"
 msgstr ""
 
@@ -10424,7 +10415,7 @@ msgstr "OnlyMen is more fun with friends. Do you want to invite some of yours? <
 msgid "OnlyMen Moderation Service"
 msgstr "OnlyMen Moderation Service"
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:109
+#: src/features/inviteFriends/InviteScannerScreen.tsx:110
 msgid "OnlyMen needs camera access to scan QR codes from other profiles."
 msgstr "OnlyMen needs camera access to scan QR codes from other profiles."
 
@@ -10452,7 +10443,7 @@ msgstr "OnlyMen will proactively verify notable and authentic accounts."
 msgid "Oops, something went wrong!"
 msgstr ""
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:222
+#: src/features/inviteFriends/InviteScannerScreen.tsx:223
 msgid "Oops, this profile doesn't exist. Try scanning another one."
 msgstr "Oops, this profile doesn't exist. Try scanning another one."
 
@@ -10794,7 +10785,7 @@ msgstr "Opens the find and invite friends settings"
 msgid "Opens the GIF picker dialog"
 msgstr "Opens the GIF picker dialog"
 
-#: src/view/shell/Drawer.tsx:153
+#: src/view/shell/Drawer.tsx:152
 msgid "Opens the invite friends sheet to share your profile"
 msgstr "Opens the invite friends sheet to share your profile"
 
@@ -11655,8 +11646,8 @@ msgid "Primary language"
 msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:192
-#: src/view/shell/desktop/RightNav.tsx:119
-#: src/view/shell/desktop/RightNav.tsx:120
+#: src/view/shell/desktop/RightNav.tsx:116
+#: src/view/shell/desktop/RightNav.tsx:117
 msgid "Privacy"
 msgstr ""
 
@@ -11683,8 +11674,8 @@ msgstr ""
 #: src/screens/Settings/AboutSettings.tsx:104
 #: src/screens/Settings/AboutSettings.tsx:107
 #: src/view/screens/PrivacyPolicy.tsx:26
-#: src/view/shell/Drawer.tsx:887
-#: src/view/shell/Drawer.tsx:888
+#: src/view/shell/Drawer.tsx:884
+#: src/view/shell/Drawer.tsx:885
 msgid "Privacy Policy"
 msgstr ""
 
@@ -11714,8 +11705,8 @@ msgstr ""
 
 #: src/view/shell/bottom-bar/BottomBar.tsx:326
 #: src/view/shell/desktop/LeftNav.tsx:813
-#: src/view/shell/Drawer.tsx:122
-#: src/view/shell/Drawer.tsx:743
+#: src/view/shell/Drawer.tsx:121
+#: src/view/shell/Drawer.tsx:742
 msgid "Profile"
 msgstr ""
 
@@ -11727,7 +11718,7 @@ msgstr "Profile banner placeholder"
 msgid "Profile link copied"
 msgstr "Profile link copied"
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:214
+#: src/features/inviteFriends/InviteScannerScreen.tsx:215
 #: src/lib/strings/errors.ts:78
 msgid "Profile not found"
 msgstr ""
@@ -12295,7 +12286,7 @@ msgid "Remove your verification for this account?"
 msgstr ""
 
 #: src/components/Post/Embed/index.tsx:310
-#: src/features/postImage/components/StoryImage.tsx:1195
+#: src/features/postImage/components/StoryImage.tsx:1196
 msgid "Removed by author"
 msgstr ""
 
@@ -13070,7 +13061,7 @@ msgid "Saved"
 msgstr "Saved"
 
 #: src/view/shell/desktop/LeftNav.tsx:805
-#: src/view/shell/Drawer.tsx:718
+#: src/view/shell/Drawer.tsx:717
 msgctxt "link to bookmarks screen"
 msgid "Saved"
 msgstr ""
@@ -13114,7 +13105,7 @@ msgstr ""
 msgid "Scan"
 msgstr "Scan"
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:86
+#: src/features/inviteFriends/InviteScannerScreen.tsx:87
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
 #: src/Navigation.tsx:398
 msgid "Scan QR code"
@@ -13549,7 +13540,7 @@ msgstr ""
 msgid "Send error report"
 msgstr "Send error report"
 
-#: src/view/shell/Drawer.tsx:489
+#: src/view/shell/Drawer.tsx:488
 msgid "Send feedback"
 msgstr ""
 
@@ -13649,7 +13640,7 @@ msgstr ""
 #: src/Navigation.tsx:273
 #: src/screens/Settings/Settings.tsx:111
 #: src/view/shell/desktop/LeftNav.tsx:821
-#: src/view/shell/Drawer.tsx:769
+#: src/view/shell/Drawer.tsx:768
 msgid "Settings"
 msgstr ""
 
@@ -14929,8 +14920,8 @@ msgid "Temporarily deactivate your account"
 msgstr "Temporarily deactivate your account"
 
 #: src/view/com/auth/SplashScreen.web.tsx:187
-#: src/view/shell/desktop/RightNav.tsx:126
-#: src/view/shell/desktop/RightNav.tsx:127
+#: src/view/shell/desktop/RightNav.tsx:123
+#: src/view/shell/desktop/RightNav.tsx:124
 msgid "Terms"
 msgstr ""
 
@@ -14941,8 +14932,8 @@ msgstr ""
 #: src/screens/Settings/AboutSettings.tsx:96
 #: src/screens/Settings/AboutSettings.tsx:99
 #: src/view/screens/TermsOfService.tsx:26
-#: src/view/shell/Drawer.tsx:880
-#: src/view/shell/Drawer.tsx:882
+#: src/view/shell/Drawer.tsx:877
+#: src/view/shell/Drawer.tsx:879
 msgid "Terms of Service"
 msgstr ""
 
@@ -16038,8 +16029,8 @@ msgstr "Try a different search term or remove some filters."
 msgid "Try a different search term."
 msgstr "Try a different search term."
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:225
-#: src/features/inviteFriends/InviteScannerScreen.tsx:230
+#: src/features/inviteFriends/InviteScannerScreen.tsx:226
+#: src/features/inviteFriends/InviteScannerScreen.tsx:231
 msgid "Try again"
 msgstr "Try again"
 
