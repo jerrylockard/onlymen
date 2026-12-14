@@ -182,6 +182,7 @@ it.each([true, false])(
 it.each([
   'https://bsky.app/profile/esb.lol',
   'https://bsky.app',
+  'https://onlymen.gay/profile/esb.lol',
   'mailto:hello@example.com',
 ])('does not attempt an app handoff for %s', async destination => {
   const openLink = renderOpenLink(true)

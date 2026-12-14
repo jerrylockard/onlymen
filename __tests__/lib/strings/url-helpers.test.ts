@@ -193,6 +193,7 @@ describe('getChatInviteCodeFromUrl', () => {
 
   const cases: Case[] = [
     ['https://bsky.app/chat/abcdefg', 'abcdefg'],
+    ['https://onlymen.gay/chat/abcdefg', 'abcdefg'],
     ['https://bsky.app/chat/abcdefghij', 'abcdefghij'],
     // http is not recognized as a bsky.app url
     ['http://bsky.app/chat/abcdefg', undefined],

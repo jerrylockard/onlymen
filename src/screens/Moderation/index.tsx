@@ -470,10 +470,10 @@ export function ModerationScreenInner({
                         to=""
                         onPress={evt => {
                           evt.preventDefault()
-                          void Linking.openURL('https://bsky.app/')
+                          void Linking.openURL('https://onlymen.gay/moderation')
                           return false
                         }}>
-                        bsky.app
+                        onlymen.gay
                       </InlineLinkText>
                       .
                     </Trans>

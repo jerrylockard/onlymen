@@ -66,9 +66,9 @@ const DAY_CARD = {
   text: '#232E3E',
   muted: '#8492A6',
   hairline: '#EBEEF2',
-  /** Links, mentions and hashtags in the post's text. */
-  link: '#0560FF',
-  /** Edge around the card. The white card needs none on the blue sky. */
+  /** Links, mentions and hashtags in the post's text (the app's link gold). */
+  link: '#916F2B',
+  /** Edge around the card. The white card needs none on the wine sky. */
   outline: 'transparent',
 }
 
@@ -92,7 +92,8 @@ function useCardColors(sky: StorySky): CardColors {
     outline: 'rgba(255,255,255,0.16)',
   }
 }
-const BLUE = '#0560FF'
+/** OnlyMen gold, the app's `primary_500`. */
+const GOLD = '#C9A65E'
 
 /*
  * Areas Instagram's story UI covers, kept clear of the card and logo: the
@@ -139,9 +140,9 @@ const SKIES: Record<
   }
 > = {
   day: {
-    gradient: ['#0560FF', '#75AFFF'],
+    gradient: ['#50141A', '#8C2F39'],
     clouds: [0.7, 1, 1],
-    glow: {color: '#0560FF', opacity: 0.3},
+    glow: {color: '#50141A', opacity: 0.3},
   },
   night: {
     gradient: ['#020A26', '#0E3378'],
@@ -494,7 +495,7 @@ function StoryCard({
          */
         boxShadow: '0 4px 16px rgba(0, 40, 120, 0.1)',
       }}>
-      <Butterfly />
+      <CornerMark />
       <View
         style={[
           a.flex_row,
@@ -1267,11 +1268,11 @@ function StoryQuote({
   )
 }
 
-/** The blue butterfly in the card's top right. */
-function Butterfly() {
+/** The small OnlyMen tile in the card's top right. */
+function CornerMark() {
   return (
     <View style={[a.absolute, {top: 18, right: 18, zIndex: 2}]}>
-      <Logomark width={64 / 3} fill={BLUE} />
+      <Logomark width={64 / 3} fill={GOLD} />
     </View>
   )
 }

@@ -46,9 +46,10 @@ export function InviteScannerScreen() {
       const url = result.data?.trim()
       if (!url) return
 
-      // Match bsky.app/profile/{handle} URLs (with or without https://).
+      // Match onlymen.gay/profile/{handle} URLs (with or without https://).
+      // Old bsky.app QR codes still work too.
       const profileMatch = url.match(
-        /^(?:https?:\/\/)?bsky\.app\/profile\/([^/?#]+)/i,
+        /^(?:https?:\/\/)?(?:onlymen\.gay|bsky\.app)\/profile\/([^/?#]+)/i,
       )
       if (!profileMatch) {
         ax.metric('invite:scanner:scanned', {result: 'invalidQr'})
