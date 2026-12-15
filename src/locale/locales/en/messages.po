@@ -1528,7 +1528,7 @@ msgstr "A space that’s ours."
 #: src/screens/Settings/AboutSettings.tsx:87
 #: src/screens/Settings/Settings.tsx:285
 #: src/screens/Settings/Settings.tsx:288
-#: src/view/com/auth/SplashScreen.web.tsx:182
+#: src/view/com/auth/SplashScreen.web.tsx:185
 msgid "About"
 msgstr ""
 
@@ -4644,7 +4644,7 @@ msgstr "Create a Starter Pack for me"
 #: src/screens/Messages/JoinRequest.tsx:314
 #: src/screens/Signup/index.tsx:139
 #: src/view/com/auth/NativeSplashScreen.tsx:164
-#: src/view/com/auth/SplashScreen.web.tsx:129
+#: src/view/com/auth/SplashScreen.web.tsx:132
 #: src/view/shell/bottom-bar/BottomBar.tsx:355
 #: src/view/shell/bottom-bar/BottomBar.tsx:359
 #: src/view/shell/bottom-bar/BottomBarWeb.tsx:248
@@ -4698,7 +4698,7 @@ msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:308
 #: src/view/com/auth/NativeSplashScreen.tsx:145
-#: src/view/com/auth/SplashScreen.web.tsx:121
+#: src/view/com/auth/SplashScreen.web.tsx:124
 msgid "Create new account"
 msgstr ""
 
@@ -8362,7 +8362,7 @@ msgctxt "english-only-resource"
 msgid "Learn more about importing contacts"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:180
+#: src/view/com/auth/SplashScreen.web.tsx:183
 msgid "Learn more about OnlyMen"
 msgstr "Learn more about OnlyMen"
 
@@ -10737,13 +10737,13 @@ msgstr "Opens device gallery to select up to {MAX_GALLERY_IMAGES, plural, other 
 
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:147
-#: src/view/com/auth/SplashScreen.web.tsx:123
+#: src/view/com/auth/SplashScreen.web.tsx:126
 msgid "Opens flow to create a new OnlyMen account"
 msgstr "Opens flow to create a new OnlyMen account"
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:176
-#: src/view/com/auth/SplashScreen.web.tsx:137
+#: src/view/com/auth/SplashScreen.web.tsx:140
 msgid "Opens flow to sign in to your existing OnlyMen account"
 msgstr "Opens flow to sign in to your existing OnlyMen account"
 
@@ -11645,7 +11645,7 @@ msgstr ""
 msgid "Primary language"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:192
+#: src/view/com/auth/SplashScreen.web.tsx:195
 #: src/view/shell/desktop/RightNav.tsx:116
 #: src/view/shell/desktop/RightNav.tsx:117
 msgid "Privacy"
@@ -11947,11 +11947,11 @@ msgstr "Read the OnlyMen Privacy Policy"
 msgid "Read the OnlyMen Terms of Service"
 msgstr "Read the OnlyMen Terms of Service"
 
-#: src/view/com/auth/SplashScreen.web.tsx:190
+#: src/view/com/auth/SplashScreen.web.tsx:193
 msgid "Read the Privacy Policy"
 msgstr "Read the Privacy Policy"
 
-#: src/view/com/auth/SplashScreen.web.tsx:185
+#: src/view/com/auth/SplashScreen.web.tsx:188
 msgid "Read the Terms of Service"
 msgstr "Read the Terms of Service"
 
@@ -11962,6 +11962,10 @@ msgstr ""
 #: src/components/WelcomeModal.tsx:158
 msgid "Real men."
 msgstr "Real men."
+
+#: src/view/com/auth/SplashScreen.web.tsx:112
+msgid "Real men. Real conversations. A space that’s ours."
+msgstr "Real men. Real conversations. A space that’s ours."
 
 #: src/screens/ModerationInbox/Notice.tsx:497
 #: src/screens/ModerationInbox/Notice.tsx:515
@@ -14073,8 +14077,8 @@ msgstr ""
 #: src/screens/Search/SearchResults.tsx:400
 #: src/view/com/auth/NativeSplashScreen.tsx:174
 #: src/view/com/auth/NativeSplashScreen.tsx:200
-#: src/view/com/auth/SplashScreen.web.tsx:135
-#: src/view/com/auth/SplashScreen.web.tsx:143
+#: src/view/com/auth/SplashScreen.web.tsx:138
+#: src/view/com/auth/SplashScreen.web.tsx:146
 #: src/view/shell/bottom-bar/BottomBar.tsx:364
 #: src/view/shell/bottom-bar/BottomBar.tsx:368
 #: src/view/shell/bottom-bar/BottomBarWeb.tsx:258
@@ -14919,7 +14923,7 @@ msgstr "Tell us why you believe this decision was a mistake. We will review your
 msgid "Temporarily deactivate your account"
 msgstr "Temporarily deactivate your account"
 
-#: src/view/com/auth/SplashScreen.web.tsx:187
+#: src/view/com/auth/SplashScreen.web.tsx:190
 #: src/view/shell/desktop/RightNav.tsx:123
 #: src/view/shell/desktop/RightNav.tsx:124
 msgid "Terms"
@@ -17519,7 +17523,6 @@ msgid "what’s up"
 msgstr "what’s up"
 
 #: src/features/editPost/EditPostComposer.tsx:319
-#: src/view/com/auth/SplashScreen.web.tsx:111
 #: src/view/com/composer/Composer.tsx:1682
 #: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
