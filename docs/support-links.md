@@ -17,7 +17,7 @@ can sign up.
 | `privacy` | onlymen.gay/privacy | Privacy policy | Settings, menus, web footer, find-friends screen |
 | `copyright` | onlymen.gay/copyright | Copyright policy and takedown requests | Report dialog |
 | `guidelines` | onlymen.gay/guidelines | Community guidelines (house rules) | Moderation notices |
-| `help` | onlymen.gay/help | Help center and FAQ | "Help" in menus and settings, plus links that used to go to Bluesky blog posts (verification, search tips, find friends) |
+| `help` | onlymen.gay/help | Help center and FAQ | "Help" in menus and settings, plus links that used to go to Bluesky blog posts (verification, search tips, find friends, custom handles, data export) |
 | `support` | onlymen.gay/support | Contact form for support and feedback | "Feedback" links, report dialog, age-check problems (adds `?code=...`) |
 | `reportNcii` | onlymen.gay/report | Form to report intimate images shared without consent | Report dialog. Important for an adult community. |
 | `status` | onlymen.gay/status | Service status (is the app up?) | About settings |
