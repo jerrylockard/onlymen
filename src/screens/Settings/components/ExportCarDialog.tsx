@@ -2,6 +2,7 @@ import {useCallback, useState} from 'react'
 import {View} from 'react-native'
 import {Trans, useLingui} from '@lingui/react/macro'
 
+import {HELP_DESK_URL} from '#/lib/constants'
 import {saveBytesToDisk} from '#/lib/media/manip'
 import {logger} from '#/logger'
 import {useChatClient, usePdsClient, useSession} from '#/state/session'
@@ -169,12 +170,12 @@ export function ExportCarDialog({
             ]}>
             <Trans>
               This feature is in beta. You can read more about repository
-              exports in{' '}
+              exports in the{' '}
               <InlineLinkText
-                label={l`View blogpost for more details`}
-                to="https://docs.bsky.app/blog/repo-export"
+                label={l`Open the OnlyMen help center`}
+                to={HELP_DESK_URL}
                 style={[a.text_sm]}>
-                this blogpost
+                OnlyMen help center
               </InlineLinkText>
               .
             </Trans>
