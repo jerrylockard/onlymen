@@ -7,76 +7,83 @@ import {
 } from '@bsky.app/alf'
 
 /*
- * OnlyMen noir and gold palette. Gold and the near-black background were
- * sampled from the crest logo. The neutral (contrast) scale is a warm gray so
- * it sits well next to gold. Positive, negative, pink and yellow are left as
- * the library defaults.
+ * OnlyMen wine-noir palette.
+ * Darks (dark theme): ink #070405, night #0F0809, surfaces #170D0F and
+ * #231316, border #3B2427. Text: ivory #F4EAD7, muted #B3A493.
+ * Golds: primary #D4AF6A, light #F3DCA0, deep #96702F.
+ * Wine accents #4A0614 and #2B070E are used by the "dim" theme.
+ *
+ * ALF palettes are written light-first: contrast_0 is the light-mode
+ * background and contrast_1000 is light-mode text. The dark theme flips the
+ * scale, so contrast_1000 becomes its background and contrast_0 its text.
+ * Positive, negative, pink and yellow are left as the library defaults.
  */
 const GOLD = {
-  primary_25: '#FCF9F3',
-  primary_50: '#F8F1E3',
-  primary_100: '#F0E4CC',
-  primary_200: '#E5D3AE',
-  primary_300: '#DAC190',
-  primary_400: '#D1B275',
-  primary_500: '#C9A65E',
-  primary_600: '#916F2B',
-  primary_700: '#775B22',
-  primary_800: '#5D4619',
-  primary_900: '#453411',
-  primary_950: '#32250C',
-  primary_975: '#211907',
+  primary_25: '#FDF9F0',
+  primary_50: '#FAF1DD',
+  primary_100: '#F8E9C4',
+  primary_200: '#F5E2B2',
+  primary_300: '#F3DCA0', // light gold
+  primary_400: '#E3C584',
+  primary_500: '#D4AF6A', // gold (primary)
+  primary_600: '#B58F4C',
+  primary_700: '#96702F', // deep gold
+  primary_800: '#765724',
+  primary_900: '#563F1A',
+  primary_950: '#3D2C12',
+  primary_975: '#24190A',
 }
 
 export const ONLYMEN_PALETTE: Palette = {
   ...DEFAULT_PALETTE,
-  contrast_0: '#FFFFFF',
-  contrast_25: '#FAFAFA',
-  contrast_50: '#F1EFEF',
-  contrast_100: '#E2DFDF',
-  contrast_200: '#CAC5C4',
-  contrast_300: '#B2AAA9',
-  contrast_400: '#9A908D',
-  contrast_500: '#847875',
-  contrast_600: '#645B59',
-  contrast_700: '#4C4543',
-  contrast_800: '#363130',
-  contrast_900: '#262222',
-  contrast_950: '#1B1818',
-  contrast_975: '#121010',
-  contrast_1000: '#090908',
+  contrast_0: '#F4EAD7', // ivory
+  contrast_25: '#F0E6D2',
+  contrast_50: '#ECE1CC',
+  contrast_100: '#E2D6C0',
+  contrast_200: '#CFC2AD',
+  contrast_300: '#B3A493', // muted
+  contrast_400: '#8D7D6E',
+  contrast_500: '#85746A',
+  contrast_600: '#7D6B64',
+  contrast_700: '#574543',
+  contrast_800: '#3B2427', // border
+  contrast_900: '#231316', // surface 2
+  contrast_950: '#170D0F', // surface 1
+  contrast_975: '#0F0809', // night
+  contrast_1000: '#070405', // ink
   ...GOLD,
 }
 
 /**
- * Used for the "dim" theme: a wine-tinted charcoal instead of pure black.
+ * Used for the "dim" theme: the same scale, but the darks lean into the
+ * wine accents (#2B070E and #4A0614) instead of near-black.
  */
 export const ONLYMEN_SUBDUED_PALETTE: Palette = {
   ...DEFAULT_SUBDUED_PALETTE,
-  contrast_0: '#FFFFFF',
-  contrast_25: '#FBF9FA',
-  contrast_50: '#F4F1F1',
-  contrast_100: '#E6E0E1',
-  contrast_200: '#D2C6C8',
-  contrast_300: '#BCA9AD',
-  contrast_400: '#A38A8F',
-  contrast_500: '#8C6E74',
-  contrast_600: '#725A5F',
-  contrast_700: '#5B484C',
-  contrast_800: '#47383B',
-  contrast_900: '#392D2F',
-  contrast_950: '#2F2527',
-  contrast_975: '#271E20',
-  contrast_1000: '#1E1819',
+  contrast_0: '#F4EAD7',
+  contrast_25: '#F0E6D2',
+  contrast_50: '#ECE1CC',
+  contrast_100: '#E2D6C0',
+  contrast_200: '#CFC2AD',
+  contrast_300: '#B3A493',
+  contrast_400: '#9C8A80',
+  contrast_500: '#8C7670',
+  contrast_600: '#86716B',
+  contrast_700: '#6A4A4F',
+  contrast_800: '#5A2A31',
+  contrast_900: '#4A0614', // wine
+  contrast_950: '#3A0A14',
+  contrast_975: '#2B070E', // deep wine
+  contrast_1000: '#1D0A0E',
   ...GOLD,
 }
 
 /**
  * Text and icon color for anything drawn on top of a solid gold
  * (`primary_500`) background. White on gold is too hard to read, so we use
- * near-black in every theme.
+ * ink in every theme.
  */
-export const ON_PRIMARY_COLOR = '#090908'
+export const ON_PRIMARY_COLOR = '#070405'
 
 const BASE_THEMES = createThemes({
   defaultPalette: ONLYMEN_PALETTE,
@@ -84,16 +91,15 @@ const BASE_THEMES = createThemes({
 })
 
 /*
- * Gold 500 is too light to read as link text on a white background, so the
- * light theme uses a deeper gold for links. The gold scale also drops steeply
- * after 500 so that outline and subtle buttons, which use 600 for their text,
- * stay readable in light mode.
+ * Gold 500 and even deep gold (700) are too light to read as link text on the
+ * ivory light-mode background, so the light theme uses gold 800 for links
+ * (about 5.6 to 1 contrast).
  */
 const LIGHT_THEME: Theme = {
   ...BASE_THEMES.light,
   atoms: {
     ...BASE_THEMES.light.atoms,
-    text_link: {color: GOLD.primary_600},
+    text_link: {color: GOLD.primary_800},
   },
 }
 

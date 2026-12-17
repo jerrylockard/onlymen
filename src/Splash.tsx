@@ -191,7 +191,7 @@ export function Splash(props: React.PropsWithChildren<Props>) {
             a.absolute,
             a.inset_0,
             // The splash PNGs contain partially transparent pixels.
-            {backgroundColor: '#090908'},
+            {backgroundColor: '#070405'},
             splashAnimation,
           ]}>
           <Image

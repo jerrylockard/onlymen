@@ -77,20 +77,20 @@ export const INVITE_THEMES: Record<InviteThemeKey, InviteTheme> = {
   },
   day: {
     key: 'day',
-    swatch: '#c9a65e',
+    swatch: '#d4af6a',
     light: {
       qrPrimary: '#735821',
-      gradientFrom: '#c9a65e',
+      gradientFrom: '#d4af6a',
       gradientTo: '#e5d3ae',
-      shadowColor: '#c9a65e',
-      handleColor: '#090908',
+      shadowColor: '#d4af6a',
+      handleColor: '#070405',
     },
     dark: {
       qrPrimary: '#735821',
-      gradientFrom: '#c9a65e',
+      gradientFrom: '#d4af6a',
       gradientTo: '#e5d3ae',
-      shadowColor: '#c9a65e',
-      handleColor: '#090908',
+      shadowColor: '#d4af6a',
+      handleColor: '#070405',
     },
   },
   dusk: {

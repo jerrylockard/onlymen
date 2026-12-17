@@ -18,7 +18,7 @@ const height = 201
 /** Website shown small at the bottom, like the phone loading screen. */
 const SITE = 'onlymen.gay'
 const background =
-  'radial-gradient(ellipse 60% 50% at 50% 50%, #3a1015 0%, #1c080b 45%, #090908 100%)'
+  'radial-gradient(ellipse 60% 50% at 50% 50%, #3a1015 0%, #1c080b 45%, #070405 100%)'
 
 export function Splash({
   isReady,
@@ -88,7 +88,7 @@ export function Splash({
             a.justify_center,
             {
               zIndex: 10000,
-              backgroundColor: '#090908',
+              backgroundColor: '#070405',
               backgroundImage: background,
             },
           ])}>
@@ -112,7 +112,7 @@ export function Splash({
                 bottom: 40,
                 left: 0,
                 right: 0,
-                color: '#C9A65E',
+                color: '#D4AF6A',
                 fontSize: 12,
                 letterSpacing: '0.3em',
                 textTransform: 'uppercase',

@@ -149,7 +149,7 @@ export function InviteScannerScreen() {
           marginTop: -SCAN_FRAME_SIZE / 2,
           marginLeft: -SCAN_FRAME_SIZE / 2,
           borderWidth: 2,
-          borderColor: '#c9a65e',
+          borderColor: '#d4af6a',
           borderRadius: SCAN_FRAME_RADIUS,
         }}
         pointerEvents="none"

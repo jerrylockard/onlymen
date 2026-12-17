@@ -21,7 +21,7 @@ const welcomeModalBg = require('../../assets/images/welcome-modal-bg.jpg')
  * because the card always sits on the dark welcome picture. See
  * `docs/logo.md`.
  */
-const GOLD = '#C9A65E'
+const GOLD = '#D4AF6A'
 const GOLD_LIGHT = '#E5D3AE'
 const CREAM = '#F0E4CC'
 const SOFT_TEXT = 'rgba(240, 228, 204, 0.75)'
@@ -96,7 +96,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
               maxHeight: 600,
               width: '90%',
               height: '90%',
-              backgroundColor: '#090908',
+              backgroundColor: '#070405',
               borderWidth: 1,
               borderColor: 'rgba(201, 166, 94, 0.35)',
             },

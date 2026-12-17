@@ -72,7 +72,7 @@ module.exports = function (_config) {
       },
       icon: './assets/app-icons/ios_icon_default_next.png',
       userInterfaceStyle: 'automatic',
-      primaryColor: '#C9A65E',
+      primaryColor: '#D4AF6A',
       ios: {
         supportsTablet: true,
         bundleIdentifier: 'gay.onlymen.app',
@@ -482,22 +482,22 @@ module.exports = function (_config) {
           {
             ios: {
               enableFullScreenImage_legacy: true, // iOS only
-              backgroundColor: '#090908', // noir (contrast_1000)
+              backgroundColor: '#070405', // noir (contrast_1000)
               image: './assets/splash/splash.png',
               resizeMode: 'cover',
               dark: {
                 enableFullScreenImage_legacy: true, // iOS only
-                backgroundColor: '#090908', // noir (contrast_1000)
+                backgroundColor: '#070405', // noir (contrast_1000)
                 image: './assets/splash/splash-dark.png',
                 resizeMode: 'cover',
               },
             },
             android: {
-              backgroundColor: '#090908', // noir (contrast_1000)
+              backgroundColor: '#070405', // noir (contrast_1000)
               image: './assets/splash/android-splash-logo-white.png',
               imageWidth: 102, // even division of 306px
               dark: {
-                backgroundColor: '#090908', // noir (contrast_1000)
+                backgroundColor: '#070405', // noir (contrast_1000)
                 image: './assets/splash/android-splash-logo-white.png',
                 imageWidth: 102,
               },

@@ -10,26 +10,26 @@ export const color = {
 export const gradients = {
   primary: {
     values: [
-      [0, '#5D4619'],
-      [0.4, '#916F2B'],
-      [0.6, '#916F2B'],
-      [1, '#C9A65E'],
+      [0, '#765724'],
+      [0.4, '#96702F'],
+      [0.6, '#96702F'],
+      [1, '#D4AF6A'],
     ],
-    hover_value: '#916F2B',
+    hover_value: '#96702F',
   },
   sky: {
     values: [
-      [0, '#916F2B'],
-      [1, '#C9A65E'],
+      [0, '#96702F'],
+      [1, '#D4AF6A'],
     ],
-    hover_value: '#916F2B',
+    hover_value: '#96702F',
   },
   midnight: {
     values: [
-      [0, '#1E1819'],
-      [1, '#5B484C'],
+      [0, '#2B070E'],
+      [1, '#4A0614'],
     ],
-    hover_value: '#1E1819',
+    hover_value: '#2B070E',
   },
   sunrise: {
     values: [
