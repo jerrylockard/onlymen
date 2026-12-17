@@ -31,15 +31,15 @@ msgstr "“{0}”"
 #. placeholder {0}: info.displayName
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:430
-msgid "“{0}” feed by @{1} on Bluesky"
-msgstr "@{1} kullanıcısının Bluesky'daki “{0}” akışı"
+msgid "“{0}” feed by @{1} on OnlyMen"
+msgstr "@{1} kullanıcısının OnlyMen'deki “{0}” akışı"
 
 #. Prefilled subject line when sharing a list to email or Reddit
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:388
-msgid "“{0}” list by @{1} on Bluesky"
-msgstr "@{1} kullanıcısının Bluesky'daki \"{0}\" listesi"
+msgid "“{0}” list by @{1} on OnlyMen"
+msgstr "@{1} kullanıcısının OnlyMen'deki \"{0}\" listesi"
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
 #: src/components/InterestTabs.tsx:333
@@ -119,7 +119,7 @@ msgstr "{0, plural, other {# gün}}"
 
 #. placeholder {0}: profile.followersCount
 #: src/screens/Atmosphere/components/AppCard/AppCardParts.tsx:114
-msgid "{0, plural, one {# follower on Bluesky} other {# followers on Bluesky}}"
+msgid "{0, plural, one {# follower on OnlyMen} other {# followers on OnlyMen}}"
 msgstr ""
 
 #. placeholder {0}: knownFollowers.count
@@ -276,8 +276,8 @@ msgstr "{0, plural, one {İhlal edilen kural:} other {İhlal edilen kurallar:}}"
 #. Number of users (always at least 25) who have joined Bluesky using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
-msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
-msgstr "{0, plural, other {# kişi}} Bluesky'a bu başlangıç paketini kullanarak katıldı!"
+msgid "{0, plural, other {# people have}} joined OnlyMen via this Starter Pack!"
+msgstr "{0, plural, other {# kişi}} OnlyMen'e bu başlangıç paketini kullanarak katıldı!"
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
@@ -1028,20 +1028,20 @@ msgid "{position}/{total}"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "{profileName} Bluesky'a {timeAgoString} önce katılmış"
+msgid "{profileName} joined OnlyMen {timeAgoString} ago"
+msgstr "{profileName} OnlyMen'e {timeAgoString} önce katılmış"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
-msgid "{profileName} joined Bluesky just now"
-msgstr "{profileName} Bluesky'a az önce katıldı"
+msgid "{profileName} joined OnlyMen just now"
+msgstr "{profileName} OnlyMen'e az önce katıldı"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
-msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "{profileName} Bluesky'a {timeAgoString} önce bir Başlangıç Paketi kullanarak katıldı"
+msgid "{profileName} joined OnlyMen using a Starter Pack {timeAgoString} ago"
+msgstr "{profileName} OnlyMen'e {timeAgoString} önce bir Başlangıç Paketi kullanarak katıldı"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
-msgid "{profileName} joined Bluesky using a Starter Pack just now"
-msgstr "{profileName} az önce bir Başlangıç Paketi kullanarak Bluesky'a katıldı"
+msgid "{profileName} joined OnlyMen using a Starter Pack just now"
+msgstr "{profileName} az önce bir Başlangıç Paketi kullanarak OnlyMen'e katıldı"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1114,8 +1114,8 @@ msgstr "{userName} kullanıcısının doğrulamaları"
 #. Prefilled subject line when sharing a profile to email or Reddit
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:613
-msgid "@{0} on Bluesky"
-msgstr "@{0} Bluesky'da"
+msgid "@{0} on OnlyMen"
+msgstr "@{0} OnlyMen'de"
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
 msgid "@{displayedHandle}"
@@ -1324,8 +1324,8 @@ msgstr "<0>{displayName}</0><1/><2> sizi ekledi</2>"
 
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
-msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<4>Bluesky'da haber, spor, siyaset ve diğer olan biteni aramak için</4><3> </3><0>giriş yapın</0><1> veya </1><2>bir hesap oluşturun.</2>"
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on OnlyMen.</4>"
+msgstr "<4>OnlyMen'de haber, spor, siyaset ve diğer olan biteni aramak için</4><3> </3><0>giriş yapın</0><1> veya </1><2>bir hesap oluşturun.</2>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
@@ -1364,8 +1364,8 @@ msgid "7 days"
 msgstr "7 gün"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
-msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr "Bluesky'da bulabileceğiniz bazı popüler akışların derlenmiş hali"
+msgid "A collection of popular feeds you can find on OnlyMen, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
+msgstr "OnlyMen'de bulabileceğiniz bazı popüler akışların derlenmiş hali"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1451,8 +1451,8 @@ msgstr "Siz katılmadan önce gönderilen bir mesaja yanıt"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
-msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "@esb.lol tarafından yollanan ve kullanıcının Twitch'ten canlı yayın yaptığını gösteren bir gönderinin ekran görüntüsü. Gönderide İngilizce olarak şu yazıyor: \"Merhaba! Twitch'te canlı yayındayım ve Bluesky'ın bu yeni özelliğini de deniyorum!\""
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing OnlyMen's latest feature too!\""
+msgstr "@esb.lol tarafından yollanan ve kullanıcının Twitch'ten canlı yayın yaptığını gösteren bir gönderinin ekran görüntüsü. Gönderide İngilizce olarak şu yazıyor: \"Merhaba! Twitch'te canlı yayındayım ve OnlyMen'in bu yeni özelliğini de deniyorum!\""
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1465,8 +1465,8 @@ msgstr "Takip et butonunun yanında bir zil simgesi bulunan bir profil sayfasın
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
-msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr "Gönderi düzenleyicisinin bir gönderi yanındaki yeni \"Taslaklar\" butonu ve gökkuşağı havai fişek efekti barındıran ekran görüntüsü. Altında, düzenleyicideki metinde \"Hey, haberleri duydunuz mu? Bluesky'da taslaklar var artık!!!\" yazıyor."
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? OnlyMen has drafts now!!!\"."
+msgstr "Gönderi düzenleyicisinin bir gönderi yanındaki yeni \"Taslaklar\" butonu ve gökkuşağı havai fişek efekti barındıran ekran görüntüsü. Altında, düzenleyicideki metinde \"Hey, haberleri duydunuz mu? OnlyMen'de taslaklar var artık!!!\" yazıyor."
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1657,8 +1657,8 @@ msgid "Account unmuted"
 msgstr "Hesap sessizden çıkarıldı"
 
 #: src/components/verification/VerifierDialog.tsx:101
-msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "Çıkıntılı onay tikine sahip hesaplar <0><1/></0> başka hesapları doğrulayabilir. Bu güvenilir doğrulayıcılar Bluesky tarafından seçilir."
+msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by OnlyMen."
+msgstr "Çıkıntılı onay tikine sahip hesaplar <0><1/></0> başka hesapları doğrulayabilir. Bu güvenilir doğrulayıcılar OnlyMen tarafından seçilir."
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
@@ -1962,7 +1962,7 @@ msgstr "Yetişkin İçerik"
 
 #: src/screens/Moderation/index.tsx:465
 msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
-msgstr "Yetişkin içerik yalnızca Web üzerinden <0>bsky.app</0> etkinleştirilebilir."
+msgstr "Yetişkin içerik yalnızca Web üzerinden <0>onlymen.gay</0> etkinleştirilebilir."
 
 #: src/components/moderation/LabelPreference.tsx:252
 msgid "Adult content is disabled."
@@ -2249,21 +2249,21 @@ msgstr "Bir hata oluştu. {0}"
 
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
-msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "Bir telefon rehberinden Bluesky uygulamasına akan kullanıcı avatarlarını gösteren bir illüstrasyon"
+msgid "An illustration depicting user avatars flowing from a contact book into the OnlyMen app"
+msgstr "Bir telefon rehberinden OnlyMen uygulamasına akan kullanıcı avatarlarını gösteren bir illüstrasyon"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "Birkaç Bluesky gönderisinin yeniden gönderi, beğeni ve yorum yapma simgeleriyle beraber çizimi"
+msgid "An illustration of several OnlyMen posts alongside repost, like, and comment icons"
+msgstr "Birkaç OnlyMen gönderisinin yeniden gönderi, beğeni ve yorum yapma simgeleriyle beraber çizimi"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
-msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "Bluesky uygulamasının içinden kağıttan uçak çıkan haliyle arkadaş davetini temsil eden bir illüstrasyonu"
+msgid "An illustration of the OnlyMen app with a paper airplane flying out of it, representing inviting friends"
+msgstr "OnlyMen uygulamasının içinden kağıttan uçak çıkan haliyle arkadaş davetini temsil eden bir illüstrasyonu"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
-msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "Bluesky'ın güvenilir doğrulayıcıları seçmesini ve güvenilir doğrulayıcıların da bireysel hesapları doğrulamasını gösteren bir çizim."
+msgid "An illustration showing that OnlyMen selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
+msgstr "OnlyMen'in güvenilir doğrulayıcıları seçmesini ve güvenilir doğrulayıcıların da bireysel hesapları doğrulamasını gösteren bir çizim."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2292,11 +2292,11 @@ msgid "An issue occurred, please try again."
 msgstr "Bir sorun oluştu, lütfen tekrar deneyin."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
-msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "Bir kurgu iPhone açık Bluesky uygulamasında doğrulanmış bir kullanıcıyı adının yanındaki doğrulanma tikiyle birlikte gösteriyor."
+msgid "An mockup of a iPhone showing the OnlyMen app open to the profile of a verified user with a blue checkmark next to their display name."
+msgstr "Bir kurgu iPhone açık OnlyMen uygulamasında doğrulanmış bir kullanıcıyı adının yanındaki doğrulanma tikiyle birlikte gösteriyor."
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:51
-msgid "An open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgid "An open network of connected apps. OnlyMen is one of them, so you’re already part of it!"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
@@ -2329,8 +2329,8 @@ msgid "Announcement"
 msgstr "Duyuru"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
-msgid "Announcing verification on Bluesky"
-msgstr "Bluesky'da doğrulamayı duyurma"
+msgid "Announcing verification on OnlyMen"
+msgstr "OnlyMen'de doğrulamayı duyurma"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -3021,83 +3021,83 @@ msgstr "bloomscrolling booksky"
 #: src/components/dialogs/ServerInput.tsx:144
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:553
-msgid "Bluesky"
-msgstr "Bluesky"
+msgid "OnlyMen"
+msgstr "OnlyMen"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
-msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Bluesky iddia edilen tarihin doğruluğunu onaylayamaz."
+msgid "OnlyMen cannot confirm the authenticity of the claimed date."
+msgstr "OnlyMen iddia edilen tarihin doğruluğunu onaylayamaz."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Bluesky Klasik™"
+msgstr "OnlyMen Klasik™"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
-msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "Bluesky \"özüt\" (\"hash\") denen şifreli bir sayısal parmakizi oluşturup eşleşen özütleri arayarak arkadaşların birbirini bulmasına yardımcı olur."
+msgid "OnlyMen helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgstr "OnlyMen \"özüt\" (\"hash\") denen şifreli bir sayısal parmakizi oluşturup eşleşen özütleri arayarak arkadaşların birbirini bulmasına yardımcı olur."
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
-msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "Bluesky, barındırma sağlayıcınızı seçebileceğiniz açık bir ağdır. Geliştiriciyseniz kendi sunucunuzu barındırabilirsiniz."
+msgid "OnlyMen is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
+msgstr "OnlyMen, barındırma sağlayıcınızı seçebileceğiniz açık bir ağdır. Geliştiriciyseniz kendi sunucunuzu barındırabilirsiniz."
 
 #: src/components/dialogs/ServerInput.tsx:162
-msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "Bluesky kendi sağlayıcınızı seçebildiğiniz açık bir ağdır. Eğer burada yeniyseniz varsayılan \"Bluesky Social\" seçeneğinde kalmanızı öneririz."
+msgid "OnlyMen is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default OnlyMen option."
+msgstr "OnlyMen kendi sağlayıcınızı seçebildiğiniz açık bir ağdır. Eğer burada yeniyseniz varsayılan \"OnlyMen\" seçeneğinde kalmanızı öneririz."
 
 #: src/components/ProgressGuide/List.tsx:115
-msgid "Bluesky is better with friends!"
-msgstr "Bluesky arkadaşlarla daha güzel!"
+msgid "OnlyMen is better with friends!"
+msgstr "OnlyMen arkadaşlarla daha güzel!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Bluesky is more fun with friends"
-msgstr "Bluesky arkadaşlarla daha eğlenceli"
+msgid "OnlyMen is more fun with friends"
+msgstr "OnlyMen arkadaşlarla daha eğlenceli"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
-msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "Bluesky arkadaşlarla daha eğlenceli! Bağlantılarınızı yükleyerek burada kimlerin olduğunu görün."
+msgid "OnlyMen is more fun with friends! Import your contacts to see who’s already here."
+msgstr "OnlyMen arkadaşlarla daha eğlenceli! Bağlantılarınızı yükleyerek burada kimlerin olduğunu görün."
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
-msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "Bluesky arkadaşlarla daha eğlenceli. Sizinkilerden bazılarını davet etmek ister misiniz? <0/>"
+msgid "OnlyMen is more fun with friends. Do you want to invite some of yours? <0/>"
+msgstr "OnlyMen arkadaşlarla daha eğlenceli. Sizinkilerden bazılarını davet etmek ister misiniz? <0/>"
 
 #: src/screens/ModerationInbox/Notice.tsx:94
 #: src/screens/ModerationInbox/Report.tsx:73
-msgid "Bluesky Moderation Service"
-msgstr "Bluesky Moderasyon Hizmeti"
+msgid "OnlyMen Moderation Service"
+msgstr "OnlyMen Moderasyon Hizmeti"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:109
-msgid "Bluesky needs camera access to scan QR codes from other profiles."
-msgstr "Bluesky diğer profillerden karekod taramak için kamera erişimine ihtiyaç duymaktadır."
+msgid "OnlyMen needs camera access to scan QR codes from other profiles."
+msgstr "OnlyMen diğer profillerden karekod taramak için kamera erişimine ihtiyaç duymaktadır."
 
 #: src/screens/Takendown.tsx:214
-msgid "Bluesky Social Terms of Service"
-msgstr "Bluesky Social Hizmet Şartları"
+msgid "OnlyMen Terms of Service"
+msgstr "OnlyMen Hizmet Şartları"
 
 #: src/screens/Settings/FindContactsSettings.tsx:582
-msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "Bluesky bağlantılarınızı şifreli veri olarak tutar. Bağlantılarınızı kaldırmanız bu veriyi anında siler."
+msgid "OnlyMen stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgstr "OnlyMen bağlantılarınızı şifreli veri olarak tutar. Bağlantılarınızı kaldırmanız bu veriyi anında siler."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
-msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Bluesky, ağınızdaki kişilerden bir dizi önerilen hesap seçecektir."
+msgid "OnlyMen will choose a set of recommended accounts from people in your network."
+msgstr "OnlyMen, ağınızdaki kişilerden bir dizi önerilen hesap seçecektir."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
-msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "Bluesky, hesabınızı oturum açmamış kullanıcılara göstermeyecek ve diğer uygulamalardan da aynısını yapmalarını isteyecektir. Diğer uygulamalar bu talebi yerine getirmeyebilir. Bu, hesabınızı gizli kılmaz."
+msgid "OnlyMen will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgstr "OnlyMen, hesabınızı oturum açmamış kullanıcılara göstermeyecek ve diğer uygulamalardan da aynısını yapmalarını isteyecektir. Diğer uygulamalar bu talebi yerine getirmeyebilir. Bu, hesabınızı gizli kılmaz."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
-msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Bluesky, kayda değer ve gerçek hesapları inisiyatif alarak doğrulayacaktır."
+msgid "OnlyMen will proactively verify notable and authentic accounts."
+msgstr "OnlyMen, kayda değer ve gerçek hesapları inisiyatif alarak doğrulayacaktır."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "OnlyMen+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Bluesky+ simgeleri"
+msgstr "OnlyMen+ simgeleri"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -4771,8 +4771,8 @@ msgid "Customization options"
 msgstr "Özelleştirme seçenekleri"
 
 #: src/screens/Onboarding/Layout.tsx:126
-msgid "Customizes your Bluesky experience"
-msgstr "Bluesky deneyiminizi özelleştirir"
+msgid "Customizes your OnlyMen experience"
+msgstr "OnlyMen deneyiminizi özelleştirir"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -5277,8 +5277,8 @@ msgid "Download"
 msgstr "İndir"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
-msgid "Download Bluesky"
-msgstr "Bluesky'ı İndir"
+msgid "Download OnlyMen"
+msgstr "OnlyMen'i İndir"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -5323,8 +5323,8 @@ msgid "Drop to add images"
 msgstr "Görsel eklemek için bırakın"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
-msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "Bölgenizdeki yasalardan dolayı bir yetişkin olduğunuzu onaylayana kadar bazı Bluesky özellikleri kısıtlanmıştır."
+msgid "Due to laws in your region, certain features on OnlyMen are currently restricted until you're able to verify you're an adult."
+msgstr "Bölgenizdeki yasalardan dolayı bir yetişkin olduğunuzu onaylayana kadar bazı OnlyMen özellikleri kısıtlanmıştır."
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6560,8 +6560,8 @@ msgid "Find people you know"
 msgstr "Tanıdıklarınızı bulun"
 
 #: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Bluesky"
-msgstr "Bluesky'da gönderileri, kullanıcıları ve akışları bulun"
+msgid "Find posts, users, and feeds on OnlyMen"
+msgstr "OnlyMen'de gönderileri, kullanıcıları ve akışları bulun"
 
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
@@ -6573,7 +6573,7 @@ msgstr "Arkadaşlarınızı bulun"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
-msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgid "Find your friends on OnlyMen by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
 msgstr "Telefon numaranızı doğrulayarak ve rehberinizdeki kişilerle eşleştirerek arkadaşlarınızı bulun. Biz verilerinizi koruyoruz ve siz ne olacağını belirliyorsunuz. <0>Daha fazla bilgi edinin</0>"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
@@ -6861,8 +6861,8 @@ msgstr "Şifrenizi mi unuttunuz?"
 
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
-msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr "Grup sohbetini simgeleyen dört mesaj balonu. İlk mesaj (İngilizce): \"Haberleri duydun mu? Bluesky'da grup sohbetleri var artık!\" İkinici mesaj (İngilizce): \"Yok artık!\" Üçüncü mesaj (İngilizce): \"Vay, hem de bir grupta 50 kişi!\" Dördüncü mesaj (İngilizce): \"Davetiye bağlantıları bile yollayabiliyorsun!\""
+msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? OnlyMen has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgstr "Grup sohbetini simgeleyen dört mesaj balonu. İlk mesaj (İngilizce): \"Haberleri duydun mu? OnlyMen'de grup sohbetleri var artık!\" İkinici mesaj (İngilizce): \"Yok artık!\" Üçüncü mesaj (İngilizce): \"Vay, hem de bir grupta 50 kişi!\" Dördüncü mesaj (İngilizce): \"Davetiye bağlantıları bile yollayabiliyorsun!\""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -7392,8 +7392,8 @@ msgid "he/him"
 msgstr "he/him"
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
-msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "Bluesky tarafından kötüye kullanımı engellemek için 7 gün tutulur, sonra silinir"
+msgid "Held by OnlyMen for 7 days to prevent abuse, then deleted"
+msgstr "OnlyMen tarafından kötüye kullanımı engellemek için 7 gün tutulur, sonra silinir"
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7601,8 +7601,8 @@ msgid "Hosting provider: {0}"
 msgstr "Yer sağlayıcı: {0}"
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Bluesky"
-msgstr "Yer sağlayıcı: Bluesky"
+msgid "Hosting provider: OnlyMen"
+msgstr "Yer sağlayıcı: OnlyMen"
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7622,8 +7622,8 @@ msgid "Human trafficking"
 msgstr "İnsan kaçakçılığı"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
-msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "Ben vazgeçene kadar Bluesky'ın ortak arkadaş keşfi ve eşleşme amaçlı özütlenmiş verilerimi kullanmasına izin veriyorum."
+msgid "I consent to OnlyMen using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgstr "Ben vazgeçene kadar OnlyMen'in ortak arkadaş keşfi ve eşleşme amaçlı özütlenmiş verilerimi kullanmasına izin veriyorum."
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7641,8 +7641,8 @@ msgstr "Anladım"
 
 #. placeholder {0}: currentAccount.handle
 #: src/components/contacts/screens/ViewMatches.tsx:586
-msgid "I'm on Bluesky as {0} - come find me! https://bsky.app/download"
-msgstr "Bluesky'da {0} olarak yer alıyorum - gel beni bul! https://bsky.app/download"
+msgid "I'm on OnlyMen as {0} - come find me! https://onlymen.gay"
+msgstr "OnlyMen'de {0} olarak yer alıyorum - gel beni bul! https://onlymen.gay"
 
 #: src/components/Lightbox/Lightbox.web.tsx:252
 msgid "If alt text is long, toggles alt text expanded state"
@@ -8015,8 +8015,8 @@ msgid "Invite"
 msgstr "Davet et"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
-msgid "Invite {name} to join Bluesky"
-msgstr "{name} kişisini Bluesky'a katılmaya davet et"
+msgid "Invite {name} to join OnlyMen"
+msgstr "{name} kişisini OnlyMen'e katılmaya davet et"
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -8130,8 +8130,8 @@ msgstr "Katıl"
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
 #: src/screens/StarterPack/StarterPackScreen.tsx:468
 #: src/screens/StarterPack/StarterPackScreen.tsx:478
-msgid "Join Bluesky"
-msgstr "Bluesky'a Katıl"
+msgid "Join OnlyMen"
+msgstr "OnlyMen'e Katıl"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:465
@@ -8286,8 +8286,8 @@ msgid "Learn more about age assurance"
 msgstr "Yaş güvencesiyle ilgili daha çok bilgi edinin"
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
-msgid "Learn more about Bluesky"
-msgstr "Bluesky hakkında daha fazlasını öğren"
+msgid "Learn more about OnlyMen"
+msgstr "OnlyMen hakkında daha fazlasını öğren"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -8326,13 +8326,13 @@ msgstr "Bu uyarı hakkında daha fazla bilgi edinin"
 #: src/components/verification/VerificationsDialog.tsx:154
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
-msgid "Learn more about verification on Bluesky"
-msgstr "Bluesky'da doğrulama ile ilgili daha fazla bilgi edinin"
+msgid "Learn more about verification on OnlyMen"
+msgstr "OnlyMen'de doğrulama ile ilgili daha fazla bilgi edinin"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
-msgid "Learn more about what is public on Bluesky."
-msgstr "Bluesky'da neyin herkese açık olduğu hakkında daha fazla bilgi edinin."
+msgid "Learn more about what is public on OnlyMen."
+msgstr "OnlyMen'de neyin herkese açık olduğu hakkında daha fazla bilgi edinin."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8395,8 +8395,8 @@ msgstr "Bu grup sohbetinden ayrıl"
 
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
-msgid "Leaving Bluesky"
-msgstr "Bluesky'ı terk ediyorsunuz"
+msgid "Leaving OnlyMen"
+msgstr "OnlyMen'i terk ediyorsunuz"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -9647,8 +9647,8 @@ msgid "New Starter Pack"
 msgstr "Yeni Başlangıç Paketi"
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "Bluesky'da yeni misiniz? <0>Kaydolun</0>"
+msgid "New to OnlyMen? <0>Sign up</0>"
+msgstr "OnlyMen'de yeni misiniz? <0>Kaydolun</0>"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
@@ -9717,8 +9717,8 @@ msgid "No actions match this filter"
 msgstr "Bu filtreyle eşleşen işlem yok"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
-msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "Reklam yok, gizliliği ihlal eden kullanıcı izleme mekanizmaları yok, etkileşim tuzakları yok. Bluesky vaktinize ve ilginize saygı duyar."
+msgid "No ads, no invasive tracking, no engagement traps. OnlyMen respects your time and attention."
+msgstr "Reklam yok, gizliliği ihlal eden kullanıcı izleme mekanizmaları yok, etkileşim tuzakları yok. OnlyMen vaktinize ve ilginize saygı duyar."
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -10059,8 +10059,8 @@ msgid "Note about sharing"
 msgstr "Paylaşıma dair dikkatinize"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
-msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "Not: Bluesky, açık bir herkese açık ağ olan Atmosphere'in bir parçasıdır. Bu ayarlar, diğer uygulama ve web sitelerinden görünürlüğünüzü sınırlamalarını ister ancak bunu yapmamayı seçebilirler. Herkese açık içeriğiniz yine de başka yerlerde görünebilir."
+msgid "Note: OnlyMen is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgstr "Not: OnlyMen, açık bir herkese açık ağ olan Atmosphere'in bir parçasıdır. Bu ayarlar, diğer uygulama ve web sitelerinden görünürlüğünüzü sınırlamalarını ister ancak bunu yapmamayı seçebilirler. Herkese açık içeriğiniz yine de başka yerlerde görünebilir."
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:193
 msgid "Note: This post is only visible to logged-in users."
@@ -10174,8 +10174,8 @@ msgid "on <0>{0}</0>"
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "Bluesky'da bu, gönderilerinizin Keşfet akışında yalnızca sizi takip eden kişilere görüneceği anlamına gelir. Diğer uygulamalar bu tercihi kendi algoritmik önerilerinde kullanmayı seçebilir."
+msgid "On OnlyMen, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgstr "OnlyMen'de bu, gönderilerinizin Keşfet akışında yalnızca sizi takip eden kişilere görüneceği anlamına gelir. Diğer uygulamalar bu tercihi kendi algoritmik önerilerinde kullanmayı seçebilir."
 
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
@@ -10520,8 +10520,8 @@ msgstr "Bu grup sohbetini aç"
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
-msgid "Opens {0} outside Bluesky"
-msgstr "{0} bağlantısını Bluesky dışında açar"
+msgid "Opens {0} outside OnlyMen"
+msgstr "{0} bağlantısını OnlyMen dışında açar"
 
 #: src/view/shell/desktop/Feeds.tsx:188
 msgid "Opens {displayName} feed"
@@ -10587,14 +10587,14 @@ msgstr "{MAX_GALLERY_IMAGES, plural, other {# adede kadar görsel}} ya da tek bi
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
-msgid "Opens flow to create a new Bluesky account"
-msgstr "Yeni bir Bluesky hesabı oluşturma adımlarını açar"
+msgid "Opens flow to create a new OnlyMen account"
+msgstr "Yeni bir OnlyMen hesabı oluşturma adımlarını açar"
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
-msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr "Var olan Bluesky hesabınıza giriş yapma adımlarını açar"
+msgid "Opens flow to sign in to your existing OnlyMen account"
+msgstr "Var olan OnlyMen hesabınıza giriş yapma adımlarını açar"
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10768,8 +10768,8 @@ msgid "Our moderation team has received your report."
 msgstr "Moderasyon ekibimiz raporunuzu aldı."
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
-msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr "Moderatörlerimiz raporları inceledi ve Bluesky'daki sohbetlere erişiminizi engellemeye karar verdi."
+msgid "Our moderators have reviewed reports and decided to disable your access to chats on OnlyMen."
+msgstr "Moderatörlerimiz raporları inceledi ve OnlyMen'deki sohbetlere erişiminizi engellemeye karar verdi."
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -11048,8 +11048,8 @@ msgid "Please choose your password."
 msgstr "Şifrenizi seçin."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
-msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "Yeni e-posta adresinizi doğrulamak için lütfen size şimdi yolladığımız e-postadaki bağlantıya tıklayın. Bu, Bluesky'ın tüm özelliklerinin tadını çıkarabilmeniz için önemli bir adımdır."
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of OnlyMen."
+msgstr "Yeni e-posta adresinizi doğrulamak için lütfen size şimdi yolladığımız e-postadaki bağlantıya tıklayın. Bu, OnlyMen'in tüm özelliklerinin tadını çıkarabilmeniz için önemli bir adımdır."
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -11180,8 +11180,8 @@ msgid "Please submit your report through the Report non-consensual intimate imag
 msgstr "Lütfen raporunuzu rızasız mahrem görüntüleri (NCII) bildirme formu aracılığıyla gönderin."
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
-msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "Karekodu okutmak için lütfen Bluesky uygulamasını kullanın."
+msgid "Please use the OnlyMen mobile app to scan a QR code."
+msgstr "Karekodu okutmak için lütfen OnlyMen uygulamasını kullanın."
 
 #: src/screens/Settings/FindContactsSettings.tsx:113
 msgid "Please use the native app to import your contacts."
@@ -11297,8 +11297,8 @@ msgstr "@{0} tarafından gönderi"
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:77
-msgid "Post by @{0} on Bluesky"
-msgstr "Bluesky'daki @{0} gönderisi"
+msgid "Post by @{0} on OnlyMen"
+msgstr "OnlyMen'deki @{0} gönderisi"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
 msgctxt "toast"
@@ -11336,8 +11336,8 @@ msgid "Post Interaction Settings"
 msgstr "Gönderi Etkileşim Ayarları"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Bluesky or share anywhere."
-msgstr "Bluesky'a gönderin ya da herhangi bir yerde paylaşın."
+msgid "Post it to OnlyMen or share anywhere."
+msgstr "OnlyMen'e gönderin ya da herhangi bir yerde paylaşın."
 
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
@@ -11360,8 +11360,8 @@ msgid "Post pinned"
 msgstr "Gönderi sabitlendi"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
-msgid "Post to Bluesky"
-msgstr "Bluesky'da paylaş"
+msgid "Post to OnlyMen"
+msgstr "OnlyMen'de paylaş"
 
 #. Include search results with or without replies
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
@@ -11770,17 +11770,17 @@ msgstr "Hizmet Şartlarımızı Okuyun"
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "Bluesky blog'unu oku"
+msgstr "OnlyMen blog'unu oku"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
-msgid "Read the Bluesky Privacy Policy"
-msgstr "Bluesky Gizlilik Politikasını Oku"
+msgid "Read the OnlyMen Privacy Policy"
+msgstr "OnlyMen Gizlilik Politikasını Oku"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
-msgid "Read the Bluesky Terms of Service"
-msgstr "Bluesky Hizmet Şartlarını Oku"
+msgid "Read the OnlyMen Terms of Service"
+msgstr "OnlyMen Hizmet Şartlarını Oku"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -13107,7 +13107,7 @@ msgstr "Gönderilerinizin ne sıklıkla görüntülendiğini görün."
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr "Bluesky'daki iş fırsatlarını görün"
+msgstr "OnlyMen'deki iş fırsatlarını görün"
 
 #: src/components/FeedInterstitials.tsx:496
 #: src/components/FeedInterstitials.tsx:555
@@ -13628,8 +13628,8 @@ msgid "Share this Starter Pack"
 msgstr "Bu Başlangıç Paketini Paylaş"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
-msgid "Share this Starter Pack and help people join your community on Bluesky."
-msgstr "Bu Başlangıç Paketini paylaş ve insanların Bluesky'deki topluluğunuza katılmasına yardımcı ol."
+msgid "Share this Starter Pack and help people join your community on OnlyMen."
+msgstr "Bu Başlangıç Paketini paylaş ve insanların OnlyMen'deki topluluğunuza katılmasına yardımcı ol."
 
 #: src/components/ShareDialog/ShareRow.tsx:309
 msgid "Share to {label}"
@@ -13922,8 +13922,8 @@ msgid "Sign in to account that is not listed"
 msgstr "Listelenmeyen bir hesaba giriş yap"
 
 #: src/components/dialogs/Signin.tsx:47
-msgid "Sign in to Bluesky or create a new account"
-msgstr "Bluesky'da oturum aç veya yeni bir üyelik oluştur"
+msgid "Sign in to OnlyMen or create a new account"
+msgstr "OnlyMen'de oturum aç veya yeni bir üyelik oluştur"
 
 #: src/screens/Messages/JoinRequest.tsx:219
 msgid "Sign in to request access to this group chat."
@@ -14369,8 +14369,8 @@ msgid "Storybook"
 msgstr "Storybook"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
-msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr "Twitch'te yayın mı yapıyorsunuz? Canlı durumunuzu Bluesky'da değiştirerek avatarınıza bir rozet ekleyin. Ona dokunanlar doğrudan yayınınıza gideceklerdir."
+msgid "Streaming on Twitch? Set your live status on OnlyMen to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgstr "Twitch'te yayın mı yapıyorsunuz? Canlı durumunuzu OnlyMen'de değiştirerek avatarınıza bir rozet ekleyin. Ona dokunanlar doğrudan yayınınıza gideceklerdir."
 
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
@@ -14622,8 +14622,8 @@ msgid "Tall card"
 msgstr "Uzun kart"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
-msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
-msgstr "Bluesky'ın GPS aracılığıyla yaklaşık konumunuza erişmesine izin vermek için aşağıya dokunun. Sonrasında bu veriyi bölgenizde erişilebilir içerik ve özelliklerin daha isabetli belirlenebilmesi için kullanacağız."
+msgid "Tap below to allow OnlyMen to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgstr "OnlyMen'in GPS aracılığıyla yaklaşık konumunuza erişmesine izin vermek için aşağıya dokunun. Sonrasında bu veriyi bölgenizde erişilebilir içerik ve özelliklerin daha isabetli belirlenebilmesi için kullanacağız."
 
 #: src/components/dms/MessageItem.tsx:697
 msgid "Tap for details"
@@ -14646,8 +14646,8 @@ msgid "Tap here to update your location with GPS."
 msgstr "Konumunuzu GPS'le güncellemek için buraya dokunun."
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
-msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "Bu güncellemeleri anladığınızı ve onayladığınızı kabul etmek ve Bluesky'ı kullanmaya devam etmek için dokunun"
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using OnlyMen"
+msgstr "Bu güncellemeleri anladığınızı ve onayladığınızı kabul etmek ve OnlyMen'i kullanmaya devam etmek için dokunun"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14783,12 +14783,12 @@ msgid "Thank you for your feedback! It has been sent to the feed operator."
 msgstr "Geribildiriminiz için teşekkürler! Akış yöneticisine iletildi."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
-msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
-msgstr "Bluesky'ı güvende tutmaya yardım ettiğiniz için teşekkürler. Bu gönderi <0>Topluluk Kurallarımızı</0> ihlal etti."
+msgid "Thanks for helping keep OnlyMen safe. This post violated our <0>Community Guidelines</0>."
+msgstr "OnlyMen'i güvende tutmaya yardım ettiğiniz için teşekkürler. Bu gönderi <0>Topluluk Kurallarımızı</0> ihlal etti."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
-msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr "Bluesky'ı güvende tutmaya yardımcı olduğunuz için teşekkürler. Raporunuzu inceledik ve gerekli işlemi yaptık. <0>Topluluk Kurallarımızı</0> okuyun."
+msgid "Thanks for helping keep OnlyMen safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgstr "OnlyMen'i güvende tutmaya yardımcı olduğunuz için teşekkürler. Raporunuzu inceledik ve gerekli işlemi yaptık. <0>Topluluk Kurallarımızı</0> okuyun."
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
 msgid "Thanks for your feedback!"
@@ -14892,8 +14892,8 @@ msgid "The birthdate you've entered means you are under 18 years old. Certain co
 msgstr "Girdiğiniz doğum tarihi 18 yaşından küçük olduğunuz anlamına geliyor. Belli içerik ve özellikler size sunulmayabilir."
 
 #: src/screens/Moderation/index.tsx:468
-msgid "The Bluesky web application"
-msgstr "Bluesky web uygulaması"
+msgid "The OnlyMen web application"
+msgstr "OnlyMen web uygulaması"
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14920,8 +14920,8 @@ msgid "The Discover feed now knows what you like"
 msgstr "Keşif akışı (\"Discover\") artık ne beğendiğinizi biliyor"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
-msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "Uygulama deneyimi daha iyi. Bluesky'ı şimdi indirin ve kaldığınız yerden devam edelim."
+msgid "The experience is better in the app. Download OnlyMen now and we'll pick back up where you left off."
+msgstr "Uygulama deneyimi daha iyi. OnlyMen'i şimdi indirin ve kaldığınız yerden devam edelim."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -15159,8 +15159,8 @@ msgid "There was an unexpected issue in the application. Please let us know if t
 msgstr "Uygulamada beklenmeyen bir sorun oluştu. Bu size de olduysa lütfen bize bildirin!"
 
 #: src/screens/SignupQueued.tsx:148
-msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Bluesky'e bir dizi yeni kullanıcı geldi! Hesabınızı en kısa sürede etkinleştireceğiz."
+msgid "There's been a rush of new users to OnlyMen! We'll activate your account as soon as we can."
+msgstr "OnlyMen'e bir dizi yeni kullanıcı geldi! Hesabınızı en kısa sürede etkinleştireceğiz."
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -15250,8 +15250,8 @@ msgstr "Bu itiraz <0>{sourceName}</0> hesabına yollanacaktır."
 
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
-msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr "Bu itiraz Bluesky'ın moderasyon hizmetine gönderilecektir."
+msgid "This appeal will be sent to OnlyMen's moderation service."
+msgstr "Bu itiraz OnlyMen'in moderasyon hizmetine gönderilecektir."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
@@ -15259,8 +15259,8 @@ msgid "This author has chosen to make their posts visible only to people who are
 msgstr "Bu içeriğin yazarı, gönderilerini sadece giriş yapmış kişilerin görebilmesini tercih etmiş."
 
 #: src/screens/Profile/components/GermButton.tsx:284
-msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "Bu düğme başkalarının Germ DM uygulaması üzerinden size mesaj yollayabilmesini sağlar. Görünürlüğünü Germ DM uygulamasından yönetebilir veya aşağıdaki düğmeye tıklayarak Germ DM'in Bluesky hesabınızla bağlantısını tamamen kesebilirsiniz."
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your OnlyMen account from Germ DM altogether by clicking the button below."
+msgstr "Bu düğme başkalarının Germ DM uygulaması üzerinden size mesaj yollayabilmesini sağlar. Görünürlüğünü Germ DM uygulamasından yönetebilir veya aşağıdaki düğmeye tıklayarak Germ DM'in OnlyMen hesabınızla bağlantısını tamamen kesebilirsiniz."
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -15324,8 +15324,8 @@ msgid "This content is not available because one of the users involved has block
 msgstr "Bu içerik, içerikte yer alan kullanıcılardan biri diğerini engellediği için mevcut değil."
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
-msgid "This content is not viewable without a Bluesky account."
-msgstr "Bu içerik, bir Bluesky hesabı olmadan görüntülenemez."
+msgid "This content is not viewable without an OnlyMen account."
+msgstr "Bu içerik, bir OnlyMen hesabı olmadan görüntülenemez."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -15437,8 +15437,8 @@ msgid "This labeler hasn't declared what labels it publishes, and may not be act
 msgstr "Bu işaretleyici hangi işaretleri yayınladığını şimdilik bildirmedi ve etkin olmayabilir."
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
-msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
-msgstr "Bu bağlantı eklenemez. Bluesky'da engellenmiş bir siteye yönlendiriyor."
+msgid "This link can’t be added. It goes to a site that’s blocked on OnlyMen."
+msgstr "Bu bağlantı eklenemez. OnlyMen'de engellenmiş bir siteye yönlendiriyor."
 
 #: src/components/dialogs/LinkWarning.tsx:95
 msgid "This link is taking you to the following website:"
@@ -15446,12 +15446,12 @@ msgstr "Bu bağlantı sizi aşağıdaki web sitesine götürecektir:"
 
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
-msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "<0>{0}</0> tarafından oluşturulan bu liste, adında ya da açıklamasında Bluesky topluluk kuralları ihlalleri içeriyor olabilir."
+msgid "This list – created by <0>{0}</0> – contains possible violations of OnlyMen's community guidelines in its name or description."
+msgstr "<0>{0}</0> tarafından oluşturulan bu liste, adında ya da açıklamasında OnlyMen topluluk kuralları ihlalleri içeriyor olabilir."
 
 #: src/screens/List/ListHiddenScreen.tsx:149
-msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Sizin tarafınızdan oluşturulan bu liste, adında ya da açıklamasında Bluesky topluluk kuralları ihlalleri içeriyor olabilir."
+msgid "This list – created by you – contains possible violations of OnlyMen's community guidelines in its name or description."
+msgstr "Sizin tarafınızdan oluşturulan bu liste, adında ya da açıklamasında OnlyMen topluluk kuralları ihlalleri içeriyor olabilir."
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -15490,8 +15490,8 @@ msgstr ""
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
-msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "Bu gönderi <0>{0}</0> tarihinde oluşturulduğunu beyan ediyor, ancak Bluesky'da ilk olarak <1>{1}</1> tarihinde görüldü."
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by OnlyMen on <1>{1}</1>."
+msgstr "Bu gönderi <0>{0}</0> tarihinde oluşturulduğunu beyan ediyor, ancak OnlyMen'de ilk olarak <1>{1}</1> tarihinde görüldü."
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -15609,8 +15609,8 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "Bu video tarayıcınızda önizlenemiyor. Buna rağmen yüklenecektir."
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
-msgstr "Bu görüntülenme sayısı, gönderinizin Bluesky uygulamalarında ne sıklıkta görüldüğünü tahmin eder. Bu sayıyı yalnızca siz görebilirsiniz."
+msgid "This view count estimates how often your post was seen in OnlyMen’s apps. Only you can see this number."
+msgstr "Bu görüntülenme sayısı, gönderinizin OnlyMen uygulamalarında ne sıklıkta görüldüğünü tahmin eder. Bu sayıyı yalnızca siz görebilirsiniz."
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
 msgid "This will create a new list with the same name, description, and members as this Starter Pack."
@@ -15622,8 +15622,8 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "Bu \"{0}\" kelimesini sessize alınmış kelimlerden silecek. Sonra her zaman geri ekleyebilirsiniz."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
-msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "Bu, geri dönülemez şekilde <0>{currentHandle}</0> Bluesky hesabınızı ve onla ilişkilendirilen tüm verileri silecektir. Bunun bu hesapla kullandığınız diğer <1>AT Protokolü</1> servislerini de etkileyeceğini dikkate alınız."
+msgid "This will irreversibly delete your OnlyMen account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgstr "Bu, geri dönülemez şekilde <0>{currentHandle}</0> OnlyMen hesabınızı ve onla ilişkilendirilen tüm verileri silecektir. Bunun bu hesapla kullandığınız diğer <1>AT Protokolü</1> servislerini de etkileyeceğini dikkate alınız."
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15807,8 +15807,8 @@ msgid "Trending GIFs"
 msgstr "Gündem GIFler"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Bluesky"
-msgstr "Bluesky'da Gündem"
+msgid "Trending on OnlyMen"
+msgstr "OnlyMen'de Gündem"
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:94
@@ -15889,8 +15889,8 @@ msgid "Type:"
 msgstr "Tip:"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
-msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "Konuma erişilemedi. Bluesky için konum hizmetlerini etkinleştirmek için sistem ayarlarınıza göz atmanız gerekiyor."
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for OnlyMen."
+msgstr "Konuma erişilemedi. OnlyMen için konum hizmetlerini etkinleştirmek için sistem ayarlarınıza göz atmanız gerekiyor."
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -16065,12 +16065,12 @@ msgid "Unfortunately, none of your subscribed labelers supports this report type
 msgstr "Maalesef abone olduğunuz işaretleyicilerin hiçbiri bu rapor türünü desteklemiyor."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
-msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "Maalesef profilinizde belirttiğiniz doğum tarihi sizi Bluesky kullanmak için çok genç gösteriyor."
+msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access OnlyMen."
+msgstr "Maalesef profilinizde belirttiğiniz doğum tarihi sizi OnlyMen kullanmak için çok genç gösteriyor."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
-msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "Ne yazık ki beyan edilen yaşınız bulunduğunuz bölgeden Bluesky'a erişmek için yeterince yaşlı olmadığıızı gösteriyor."
+msgid "Unfortunately, your declared age indicates that you are not old enough to access OnlyMen in your region."
+msgstr "Ne yazık ki beyan edilen yaşınız bulunduğunuz bölgeden OnlyMen'e erişmek için yeterince yaşlı olmadığıızı gösteriyor."
 
 #: src/screens/ModerationInbox/Report.tsx:184
 msgid "Unknown report reason"
@@ -16350,8 +16350,8 @@ msgid "Uploading video..."
 msgstr "Video yükleniyor..."
 
 #: src/screens/Settings/AppPasswords.tsx:68
-msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Hesabınıza veya şifrenize tam erişim vermeden diğer Bluesky istemcilerine giriş yapmak için uygulama şifrelerini kullanın."
+msgid "Use app passwords to sign in to other OnlyMen clients without giving full access to your account or password."
+msgstr "Hesabınıza veya şifrenize tam erişim vermeden diğer OnlyMen istemcilerine giriş yapmak için uygulama şifrelerini kullanın."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -16381,11 +16381,11 @@ msgid "Use this to sign in to the other app along with your handle."
 msgstr "Bunu, kullanıcı adınızla birlikte diğer uygulamada giriş yapmak için kullanın."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
-msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "KWS veya Bluesky'ın size ulaşma ihtimaline karşın hesabınızın e-posta adresini ya da sizin kontrolünüzde olan başka bir gerçek e-posta adresi kullanın."
+msgid "Use your account email address, or another real email address you control, in case KWS or OnlyMen needs to contact you."
+msgstr "KWS veya OnlyMen'in size ulaşma ihtimaline karşın hesabınızın e-posta adresini ya da sizin kontrolünüzde olan başka bir gerçek e-posta adresi kullanın."
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:63
-msgid "Use your Bluesky account to try apps for blogging, photos, livestreams and more. No starting over."
+msgid "Use your OnlyMen account to try apps for blogging, photos, livestreams and more. No starting over."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:447
@@ -16504,8 +16504,8 @@ msgid "Verification Settings"
 msgstr "Doğrulama Ayarları"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
-msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "Bluesky'daki doğrulamalar diğer platformlardan farklı çalışır. <0>Buradan daha fazlasını öğrenin.</0>"
+msgid "Verifications on OnlyMen work differently than on other platforms. <0>Learn more here.</0>"
+msgstr "OnlyMen'deki doğrulamalar diğer platformlardan farklı çalışır. <0>Buradan daha fazlasını öğrenin.</0>"
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16775,7 +16775,7 @@ msgstr "Daha fazla detay için blog yazısını gör"
 
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:124
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:134
-msgid "View Bluesky profile"
+msgid "View OnlyMen profile"
 msgstr ""
 
 #: src/screens/Log.tsx:72
@@ -17066,8 +17066,8 @@ msgid "We estimate {estimatedTime} until your account is ready."
 msgstr "Hesabınızın hazır olmasına {estimatedTime} tahmin ediyoruz."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
-msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "Yaş doğrulaması için <0>KWS</0> ile çalışıyoruz. Aşağıda \"Başla\"ya tıkladığınızda KWS size doğrulama sürecini tamamlamanız için gerekli yönergeleri e-postalayacaktır. Eğer e-posta adresiniz hali hazırda KWS kullanan başka bir oyun ya da hizmet için yaş doğrulamasında kullanıldıysa bunu tekrar yapmanız gerekmeyecek. Tamamladığınızda Bluesky kullanmaya devam etmeniz için geri getirileceksiniz."
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using OnlyMen."
+msgstr "Yaş doğrulaması için <0>KWS</0> ile çalışıyoruz. Aşağıda \"Başla\"ya tıkladığınızda KWS size doğrulama sürecini tamamlamanız için gerekli yönergeleri e-postalayacaktır. Eğer e-posta adresiniz hali hazırda KWS kullanan başka bir oyun ya da hizmet için yaş doğrulamasında kullanıldıysa bunu tekrar yapmanız gerekmeyecek. Tamamladığınızda OnlyMen kullanmaya devam etmeniz için geri getirileceksiniz."
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -17185,16 +17185,16 @@ msgid "We’re having network issues, try again"
 msgstr "Ağ sorunları yaşıyoruz, tekrar deneyin"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
-msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr "Bluesky'da yeni bir doğrulama katmanı sunuyoruz - kolay görülebilen bir onay işareti."
+msgid "We’re introducing a new layer of verification on OnlyMen — an easy-to-see checkmark."
+msgstr "OnlyMen'de yeni bir doğrulama katmanı sunuyoruz - kolay görülebilen bir onay işareti."
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
 msgstr "Sizi aramızda görmekten dolayı çok heyecanlıyız!"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
-msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "Üzgünüz ancak cihazınız tarafından paylaşılan verilere göre Bluesky'ye erişebilecek yaşta değilsiniz."
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access OnlyMen."
+msgstr "Üzgünüz ancak cihazınız tarafından paylaşılan verilere göre OnlyMen'e erişebilecek yaşta değilsiniz."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -17524,8 +17524,8 @@ msgid "You are a trusted verifier"
 msgstr "Güvenilir bir doğrulayıcısınız"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
-msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "Bluesky'a yasal olarak sizin yaşınızı uygulamaya erişmeden önce onaylamamızı gerektiren bir bölgeden ulaşıyorsunuz."
+msgid "You are accessing OnlyMen from a region that legally requires us to verify your age before allowing you to access the app."
+msgstr "OnlyMen'e yasal olarak sizin yaşınızı uygulamaya erişmeden önce onaylamamızı gerektiren bir bölgeden ulaşıyorsunuz."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17550,8 +17550,8 @@ msgstr "Canlıya Çık özelliğini kullanmanız engellenmiştir. Bu moderasyon 
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
-msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr "Şu anda Bluesky'ın Yaş Güvencesi işlemine erişemiyorsunuz. Bunun bir hatadan kaynaklı olduğunu düşünüyorsanız lütfen <0>moderasyon ekibimize ulaşın</0>."
+msgid "You are currently unable to access OnlyMen's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgstr "Şu anda OnlyMen'in Yaş Güvencesi işlemine erişemiyorsunuz. Bunun bir hatadan kaynaklı olduğunu düşünüyorsanız lütfen <0>moderasyon ekibimize ulaşın</0>."
 
 #: src/screens/SignupQueued.tsx:175
 msgid "You are in line."
@@ -17595,8 +17595,8 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "İlgi alanlarınızı istediğiniz zaman \"İçerik ve medya\" ayarlarından değiştirebilirsiniz."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "Ayrıca hesabınızı <0>geçici olarak devre dışı bırakabilirsiniz</0>. Profiliniz, gönderileriniz, akışlarınız ve listeleriniz diğer Bluesky kullanıcılarına görünmez olur. İstediğiniz zaman giriş yaparak hesabınızı yeniden etkilenştirebilirsiniz."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
+msgstr "Ayrıca hesabınızı <0>geçici olarak devre dışı bırakabilirsiniz</0>. Profiliniz, gönderileriniz, akışlarınız ve listeleriniz diğer OnlyMen kullanıcılarına görünmez olur. İstediğiniz zaman giriş yaparak hesabınızı yeniden etkilenştirebilirsiniz."
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
 #: src/view/com/posts/FollowingEndOfFeed.tsx:62
@@ -17629,8 +17629,8 @@ msgid "You can now choose to be notified when specific people post. If there’s
 msgstr "Artık belirli kişiler gönderi paylaştığında bildirim almayı seçebilirsiniz. Güncellemelerini zamanlı almak istediğiniz biri varsa, profiline gidin ve takip et düğmesinin yanındaki yeni zil simgesini bulun."
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
-msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
-msgstr "Arkadaşlarınızı bir bağlantı veya karekod ile davet edebilirsiniz. Bağlantıyı istediğiniz yerde paylaşın ya da size Bluesky'da katılmaları için onlara kodu taratın."
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on OnlyMen."
+msgstr "Arkadaşlarınızı bir bağlantı veya karekod ile davet edebilirsiniz. Bağlantıyı istediğiniz yerde paylaşın ya da size OnlyMen'de katılmaları için onlara kodu taratın."
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -17733,8 +17733,8 @@ msgid "You have blocked this user. You cannot view their content."
 msgstr "Bu kullanıcıyı engellediniz. İçeriklerini göremezsiniz."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
-msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "Yaş Güvencesi sürecini tamamladınız ancak sonuçlara göre 18 yaşında veya daha büyük olduğunuzdan emin olamıyoruz. Bölgenizdeki yasalardan dolayı bir yetişkin olduğunuzu doğrulayana kadar Bluesky'daki bazı özellikler kısıtlı kalmak zorundadır."
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on OnlyMen must remain restricted until you're able to verify you're an adult."
+msgstr "Yaş Güvencesi sürecini tamamladınız ancak sonuçlara göre 18 yaşında veya daha büyük olduğunuzdan emin olamıyoruz. Bölgenizdeki yasalardan dolayı bir yetişkin olduğunuzu doğrulayana kadar OnlyMen'deki bazı özellikler kısıtlı kalmak zorundadır."
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17830,23 +17830,23 @@ msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for
 msgstr "Bu işlemi zaten {0} önce başlattınız. E-postaların gelen kutunuza ulaşması 5 dakikaya kadar sürebilir. Lütfen tekrar denemeden önce birkaç dakika bekleyin."
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr "Bluesky'a {timeAgoString} önce katılmıştınız"
+msgid "You joined OnlyMen {timeAgoString} ago"
+msgstr "OnlyMen'e {timeAgoString} önce katılmıştınız"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
-msgid "You joined Bluesky just now"
-msgstr "Bluesky'a az önce katıldınız"
+msgid "You joined OnlyMen just now"
+msgstr "OnlyMen'e az önce katıldınız"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
-msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "Bluesky'a {timeAgoString} önce bir başlangıç paketi kullanarak katıldınız"
+msgid "You joined OnlyMen using a Starter Pack {timeAgoString} ago"
+msgstr "OnlyMen'e {timeAgoString} önce bir başlangıç paketi kullanarak katıldınız"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
-msgid "You joined Bluesky using a Starter Pack just now"
-msgstr "Az önce bir Başlangıç Paketi kullanarak Bluesky'a katıldınız"
+msgid "You joined OnlyMen using a Starter Pack just now"
+msgstr "Az önce bir Başlangıç Paketi kullanarak OnlyMen'e katıldınız"
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:148
-msgid "You just interacted with content made outside the Bluesky app, without leaving Bluesky. How neat is that?"
+msgid "You just interacted with content made outside the OnlyMen app, without leaving OnlyMen. How neat is that?"
 msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
@@ -17873,8 +17873,8 @@ msgid "You must be a chat owner to remove a member."
 msgstr "Bir üye çıkarmak için sohbet sahibi olmanız gerekmektedir."
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "Bluesky'ı kullanmak için en az 13 yaşında olmanız gerekmektedir. Daha fazla ilgi için <0>Hizmet Şartları</0>'nı okuyun."
+msgid "You must be at least {MIN_ACCESS_AGE} years old to use OnlyMen. Read our <0>Terms of Service</0> for more information."
+msgstr "OnlyMen'i kullanmak için en az {MIN_ACCESS_AGE} yaşında olmanız gerekmektedir. Daha fazla ilgi için <0>Hizmet Şartları</0>'nı okuyun."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17997,8 +17997,8 @@ msgid "You'll follow these people right away"
 msgstr "Bu kişileri hemen takip edeceksiniz"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
-msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr "Bu özelliği kullanmak istiyorsanız Bluesky için Sistem Ayarları'na gidip izin vermeniz gerekmektedir."
+msgid "You'll need to go to the System Settings for OnlyMen and give permission if you want to use this feature."
+msgstr "Bu özelliği kullanmak istiyorsanız OnlyMen için Sistem Ayarları'na gidip izin vermeniz gerekmektedir."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -18144,8 +18144,8 @@ msgid "Your account is suspended"
 msgstr "Hesabınız askıya alındı"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
-msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
-msgstr "Hesabınız Bluesky'da askıya alındı. Ayrıntılar ve kullanılabilir itiraz seçenekleri için bildirimlerinize bakın."
+msgid "Your account is suspended on OnlyMen. See your notices for details and available appeal options."
+msgstr "Hesabınız OnlyMen'de askıya alındı. Ayrıntılar ve kullanılabilir itiraz seçenekleri için bildirimlerinize bakın."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:59
@@ -18154,8 +18154,8 @@ msgid "Your account is temporarily suspended"
 msgstr "Hesabınız geçici olarak askıya alındı"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
-msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
-msgstr "Hesabınız Bluesky'da geçici olarak askıya alınmış. Ayrıntılar ve mevcut itiraz seçenekleri için bildirimlerinize bakın."
+msgid "Your account is temporarily suspended on OnlyMen. See your notices for details and available appeal options."
+msgstr "Hesabınız OnlyMen'de geçici olarak askıya alınmış. Ayrıntılar ve mevcut itiraz seçenekleri için bildirimlerinize bakın."
 
 #: src/components/dms/InitiateChatFlow.tsx:868
 msgid "Your account is too new"
@@ -18179,8 +18179,8 @@ msgid "Your account repository, containing all public data records, can be downl
 msgstr "Herkese açık tüm veri kayıtlarınızı içeren hesap deponuz bir \"CAR\" dosyası olarak indirilebilir. Bu dosya görselleri, özel verilerinizi veya gömülü medyayı içermez; onların ayrıca indirilmeleri gerekir."
 
 #: src/screens/Takendown.tsx:211
-msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr "Hesabınızın <0>Bluesky Social Hizmet Şartları</0>'nı ihlal ettiği tespit edildi. Size, varsa belirli ihlali ve askıya alma süresini özetleyen bir e-posta gönderildi. Hatalı olduğuna inanıyorsanız bu karara itiraz edebilirsiniz."
+msgid "Your account was found to be in violation of the <0>OnlyMen Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
+msgstr "Hesabınızın <0>OnlyMen Hizmet Şartları</0>'nı ihlal ettiği tespit edildi. Size, varsa belirli ihlali ve askıya alma süresini özetleyen bir e-posta gönderildi. Hatalı olduğuna inanıyorsanız bu karara itiraz edebilirsiniz."
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 msgid "Your account was restored"
@@ -18221,8 +18221,8 @@ msgid "Your contact {name}"
 msgstr "Bağlantınız {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
-msgid "Your contact <0/> is on Bluesky"
-msgstr "Bağlantınız <0/> Bluesky'da"
+msgid "Your contact <0/> is on OnlyMen"
+msgstr "Bağlantınız <0/> OnlyMen'de"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
 msgid "Your content"
@@ -18260,11 +18260,11 @@ msgid "Your email appears to be invalid."
 msgstr "E-postanız geçersiz gibi görünüyor."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
-msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "E-posta adresiniz doğrulanmamış. Lütfen Bluesky'ın tüm özelliklerinin tadını çıkarabilmek için e-postanızı doğrulayın."
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of OnlyMen."
+msgstr "E-posta adresiniz doğrulanmamış. Lütfen OnlyMen'in tüm özelliklerinin tadını çıkarabilmek için e-postanızı doğrulayın."
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:127
-msgid "Your favorite is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your favorite is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/state/shell/progress-guide.tsx:214
@@ -18285,8 +18285,8 @@ msgid "Your full handle will be <0>@{0}</0>"
 msgstr "Tam kullanıcı adınız <0>@{0}</0> olacak"
 
 #: src/screens/Login/components/HostingProviderDialog.tsx:182
-msgid "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
-msgstr "Yer sağlayıcınız bir e-posta adresinden tespit edilemez, bu yüzden varsayılan Bluesky servisi kullanılacaktır. Bunun yerine kullanıcı adınızı girin veya sağlayıcınızı kendiniz ayarlayın."
+msgid "Your hosting provider can’t be detected from an email address, so the default OnlyMen service will be used. Enter your username instead, or set your provider manually."
+msgstr "Yer sağlayıcınız bir e-posta adresinden tespit edilemez, bu yüzden varsayılan OnlyMen servisi kullanılacaktır. Bunun yerine kullanıcı adınızı girin veya sağlayıcınızı kendiniz ayarlayın."
 
 #: src/view/com/composer/state/video.ts:470
 msgid "Your hosting provider does not support videos this large. Please try again with a smaller file."
@@ -18368,15 +18368,15 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "Başka kullanıcıların profil resimleri tarafından çerçevelenmiş profil resminiz"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "Profiliniz, gönderileriniz, akışlarınız ve listeleriniz artık diğer Bluesky kullanıcıları tarafından görülemeyecek. Hesabınızı istediğiniz zaman oturum açarak yeniden etkinleştirebilirsiniz."
+msgid "Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
+msgstr "Profiliniz, gönderileriniz, akışlarınız ve listeleriniz artık diğer OnlyMen kullanıcıları tarafından görülemeyecek. Hesabınızı istediğiniz zaman oturum açarak yeniden etkinleştirebilirsiniz."
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
 msgid "Your pronouns show next to your handle on your profile."
 msgstr "İngilizce zamirleriniz profilinizde kullanıcı adınızın yanında görünür."
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:124
-msgid "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your recommendation is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1294
@@ -18415,7 +18415,7 @@ msgid "Your stuff stays yours"
 msgstr ""
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:130
-msgid "Your subscription is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your subscription is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1627

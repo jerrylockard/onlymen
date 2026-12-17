@@ -31,14 +31,14 @@ msgstr ""
 #. placeholder {0}: info.displayName
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:430
-msgid "“{0}” feed by @{1} on Bluesky"
+msgid "“{0}” feed by @{1} on OnlyMen"
 msgstr ""
 
 #. Prefilled subject line when sharing a list to email or Reddit
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:388
-msgid "“{0}” list by @{1} on Bluesky"
+msgid "“{0}” list by @{1} on OnlyMen"
 msgstr ""
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
@@ -119,7 +119,7 @@ msgstr "{0, plural, one {# latha} two {# latha} few {# làithean} other {# latha
 
 #. placeholder {0}: profile.followersCount
 #: src/screens/Atmosphere/components/AppCard/AppCardParts.tsx:114
-msgid "{0, plural, one {# follower on Bluesky} other {# followers on Bluesky}}"
+msgid "{0, plural, one {# follower on OnlyMen} other {# followers on OnlyMen}}"
 msgstr ""
 
 #. placeholder {0}: knownFollowers.count
@@ -276,7 +276,7 @@ msgstr ""
 #. Number of users (always at least 25) who have joined Bluesky using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
-msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
+msgid "{0, plural, other {# people have}} joined OnlyMen via this Starter Pack!"
 msgstr ""
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
@@ -1028,19 +1028,19 @@ msgid "{position}/{total}"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "Chaidh {profileName} an sàs Bluesky {timeAgoString} air ais"
+msgid "{profileName} joined OnlyMen {timeAgoString} ago"
+msgstr "Chaidh {profileName} an sàs OnlyMen {timeAgoString} air ais"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
-msgid "{profileName} joined Bluesky just now"
+msgid "{profileName} joined OnlyMen just now"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
-msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
+msgid "{profileName} joined OnlyMen using a Starter Pack {timeAgoString} ago"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
-msgid "{profileName} joined Bluesky using a Starter Pack just now"
+msgid "{profileName} joined OnlyMen using a Starter Pack just now"
 msgstr ""
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1114,7 +1114,7 @@ msgstr "An dearbhadh a rinn {userName}"
 #. Prefilled subject line when sharing a profile to email or Reddit
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:613
-msgid "@{0} on Bluesky"
+msgid "@{0} on OnlyMen"
 msgstr ""
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
@@ -1324,8 +1324,8 @@ msgstr ""
 
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
-msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<0>Clàraich a-steach</0><1> no </1><2>cruthaich cunntas</2><3> </3><4>airson naidheachdan, spòrs, poileataigs is rud sam bith eile a tha a’ dol air Bluesky a lorg.</4>"
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on OnlyMen.</4>"
+msgstr "<0>Clàraich a-steach</0><1> no </1><2>cruthaich cunntas</2><3> </3><4>airson naidheachdan, spòrs, poileataigs is rud sam bith eile a tha a’ dol air OnlyMen a lorg.</4>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
@@ -1364,8 +1364,8 @@ msgid "7 days"
 msgstr "7 làithean"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
-msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr "Cruinneachadh de dh’inbhirean air a bheil fèill mhòr air Bluesky, a’ gabhail a-staigh News, Booksky, Game Dev, Blacksky agus Fountain Pens"
+msgid "A collection of popular feeds you can find on OnlyMen, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
+msgstr "Cruinneachadh de dh’inbhirean air a bheil fèill mhòr air OnlyMen, a’ gabhail a-staigh News, Booksky, Game Dev, Blacksky agus Fountain Pens"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1451,8 +1451,8 @@ msgstr ""
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
-msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "Glacadh-sgrìn de phost le @esb.lol, a’ sealltainn gu bheil an cleachdaiche ri craoladh beò air Twitch. Tha am post ag ràdh: “\"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!”"
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing OnlyMen's latest feature too!\""
+msgstr "Glacadh-sgrìn de phost le @esb.lol, a’ sealltainn gu bheil an cleachdaiche ri craoladh beò air Twitch. Tha am post ag ràdh: “\"Hello! I'm live on Twitch, and I'm testing OnlyMen's latest feature too!”"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1465,8 +1465,8 @@ msgstr "Glacadh-sgrìn de dhuilleag pròifil le ìomhaigheag cluig ri taobh a’
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
-msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr "Glacadh-sgrìn de dh’uinneag sgrìobhadh nam post le putan ùr ri taobh a’ phutain “Postaich” a tha ag ràdh “Dreachdan”, le bogh-fhrois de chleasan-teine. Tha an teacsa foidhe anns an bhogsa-sgrìobhaidh ag ràdh “Sin thu, a charaid, an cuala tu an naidheachd? Tha gleus dhreachdan aig Bluesky a-nis!!!”."
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? OnlyMen has drafts now!!!\"."
+msgstr "Glacadh-sgrìn de dh’uinneag sgrìobhadh nam post le putan ùr ri taobh a’ phutain “Postaich” a tha ag ràdh “Dreachdan”, le bogh-fhrois de chleasan-teine. Tha an teacsa foidhe anns an bhogsa-sgrìobhaidh ag ràdh “Sin thu, a charaid, an cuala tu an naidheachd? Tha gleus dhreachdan aig OnlyMen a-nis!!!”."
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1657,8 +1657,8 @@ msgid "Account unmuted"
 msgstr "Chaidh an cunntas a neo-mhùchadh"
 
 #: src/components/verification/VerifierDialog.tsx:101
-msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "’S urrainn do chunntasan aig a bheil cromag chrom-bhileach ghorm <0><1/></0> cunntasan eile a dhearbhadh. ’S e Bluesky a thaghas an luchd-dearbhaidh earbsach seo."
+msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by OnlyMen."
+msgstr "’S urrainn do chunntasan aig a bheil cromag chrom-bhileach ghorm <0><1/></0> cunntasan eile a dhearbhadh. ’S e OnlyMen a thaghas an luchd-dearbhaidh earbsach seo."
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
@@ -1962,7 +1962,7 @@ msgstr "Susbaint inbheach"
 
 #: src/screens/Moderation/index.tsx:465
 msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
-msgstr "Chan urrainn dhut susbaint inbheach a chur an comas ach air an lìon aig <0>bsky.app</0>."
+msgstr "Chan urrainn dhut susbaint inbheach a chur an comas ach air an lìon aig <0>onlymen.gay</0>."
 
 #: src/components/moderation/LabelPreference.tsx:252
 msgid "Adult content is disabled."
@@ -2249,21 +2249,21 @@ msgstr "Dh’èirich mearachd. {0}"
 
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
-msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "Dealbh dhe na h-avataran aig cleachdaichean a’ sruthadh à leabhar luchd-aithne dha aplacaid Bluesky"
+msgid "An illustration depicting user avatars flowing from a contact book into the OnlyMen app"
+msgstr "Dealbh dhe na h-avataran aig cleachdaichean a’ sruthadh à leabhar luchd-aithne dha aplacaid OnlyMen"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "Dealbh de ghrunn puist Bluesky ri taobh ìomhaigheadan ath-phostaidh, ’s toil agus bheachdan"
+msgid "An illustration of several OnlyMen posts alongside repost, like, and comment icons"
+msgstr "Dealbh de ghrunn puist OnlyMen ri taobh ìomhaigheadan ath-phostaidh, ’s toil agus bheachdan"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
-msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
+msgid "An illustration of the OnlyMen app with a paper airplane flying out of it, representing inviting friends"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
-msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "Dealbh a sheallas gun tagh Bluesky luchd-dearbhaidh earbsach agus gun dearbh an luchd-dearbhaidh earbsach seo cunntasan fa leth aig an luchd-chleachdaidh an uair sin."
+msgid "An illustration showing that OnlyMen selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
+msgstr "Dealbh a sheallas gun tagh OnlyMen luchd-dearbhaidh earbsach agus gun dearbh an luchd-dearbhaidh earbsach seo cunntasan fa leth aig an luchd-chleachdaidh an uair sin."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2292,11 +2292,11 @@ msgid "An issue occurred, please try again."
 msgstr "Dh’èirich duilgheadas, feuch ris a-rithist."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
-msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "Dealbh mas fhìor dhe iPhone a tha a’ sealltainn aplacaid Bluesky agus a’ phròifil aig cleachdaiche dearbhte le cromag ghorm ris an ainm-taisbeanaidh aca."
+msgid "An mockup of a iPhone showing the OnlyMen app open to the profile of a verified user with a blue checkmark next to their display name."
+msgstr "Dealbh mas fhìor dhe iPhone a tha a’ sealltainn aplacaid OnlyMen agus a’ phròifil aig cleachdaiche dearbhte le cromag ghorm ris an ainm-taisbeanaidh aca."
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:51
-msgid "An open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgid "An open network of connected apps. OnlyMen is one of them, so you’re already part of it!"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
@@ -2329,8 +2329,8 @@ msgid "Announcement"
 msgstr "Fios-naidheachd"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
-msgid "Announcing verification on Bluesky"
-msgstr "Naidheachd mu dhearbhadh air Bluesky"
+msgid "Announcing verification on OnlyMen"
+msgstr "Naidheachd mu dhearbhadh air OnlyMen"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -3021,83 +3021,83 @@ msgstr ""
 #: src/components/dialogs/ServerInput.tsx:144
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:553
-msgid "Bluesky"
-msgstr "Bluesky"
+msgid "OnlyMen"
+msgstr "OnlyMen"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
-msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Chan urrainn dha Bluesky dearbhadh gu bheil an ceann-là a thathar a’ cumail a-mach fìor."
+msgid "OnlyMen cannot confirm the authenticity of the claimed date."
+msgstr "Chan urrainn dha OnlyMen dearbhadh gu bheil an ceann-là a thathar a’ cumail a-mach fìor."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Bluesky Classic™"
+msgstr "OnlyMen Classic™"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
-msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "’S urrainn dhut lorg-meòir digiteach a chruthachadh air Bluesky, rud air a bheil “hais” agus is urrainn dhut do charaidean a lorg leis na haisichean seo gun duilgheadas."
+msgid "OnlyMen helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgstr "’S urrainn dhut lorg-meòir digiteach a chruthachadh air OnlyMen, rud air a bheil “hais” agus is urrainn dhut do charaidean a lorg leis na haisichean seo gun duilgheadas."
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
-msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "’S e lìonra fosgailte a th’ ann am Bluesky far an urrainn dhut solaraiche òstaireachd a thaghadh thu fhèin. Mas e neach-leasachaidh a th’ annad, is urrainn dhut frithealaiche a chur air chois thu fhèin."
+msgid "OnlyMen is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
+msgstr "’S e lìonra fosgailte a th’ ann am OnlyMen far an urrainn dhut solaraiche òstaireachd a thaghadh thu fhèin. Mas e neach-leasachaidh a th’ annad, is urrainn dhut frithealaiche a chur air chois thu fhèin."
 
 #: src/components/dialogs/ServerInput.tsx:162
-msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "’S e lìonra fosgailte a th’ ann am Bluesky far an urrainn dhut solaraiche a thaghadh thu fhèin. Ma tha thu air ùr-thighinn dhan àite, mholamaid dhut a’ bhun-roghainn, Bluesky Social, a chleachdadh an toiseach."
+msgid "OnlyMen is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default OnlyMen option."
+msgstr "’S e lìonra fosgailte a th’ ann am OnlyMen far an urrainn dhut solaraiche a thaghadh thu fhèin. Ma tha thu air ùr-thighinn dhan àite, mholamaid dhut a’ bhun-roghainn, OnlyMen, a chleachdadh an toiseach."
 
 #: src/components/ProgressGuide/List.tsx:115
-msgid "Bluesky is better with friends!"
-msgstr "Tha Bluesky nas fheàrr le caraidean!"
+msgid "OnlyMen is better with friends!"
+msgstr "Tha OnlyMen nas fheàrr le caraidean!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Bluesky is more fun with friends"
-msgstr "’S fheàirrde Bluesky do charaidean fhèin"
+msgid "OnlyMen is more fun with friends"
+msgstr "’S fheàirrde OnlyMen do charaidean fhèin"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
-msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "’S fheàirrde Bluesky do charaidean fhèin! Ion-phortaich an luchd-aithne agad is faic cò tha an-seo mar-thà."
+msgid "OnlyMen is more fun with friends! Import your contacts to see who’s already here."
+msgstr "’S fheàirrde OnlyMen do charaidean fhèin! Ion-phortaich an luchd-aithne agad is faic cò tha an-seo mar-thà."
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
-msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "’S fheàirrde Bluesky do charaidean fhèin. A bheil thu airson cuireadh a thoirt dha do charaidean fhèin? <0/>"
+msgid "OnlyMen is more fun with friends. Do you want to invite some of yours? <0/>"
+msgstr "’S fheàirrde OnlyMen do charaidean fhèin. A bheil thu airson cuireadh a thoirt dha do charaidean fhèin? <0/>"
 
 #: src/screens/ModerationInbox/Notice.tsx:94
 #: src/screens/ModerationInbox/Report.tsx:73
-msgid "Bluesky Moderation Service"
+msgid "OnlyMen Moderation Service"
 msgstr ""
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:109
-msgid "Bluesky needs camera access to scan QR codes from other profiles."
+msgid "OnlyMen needs camera access to scan QR codes from other profiles."
 msgstr ""
 
 #: src/screens/Takendown.tsx:214
-msgid "Bluesky Social Terms of Service"
-msgstr "Teirmichean na seirbheise aig Bluesky Social"
+msgid "OnlyMen Terms of Service"
+msgstr "Teirmichean na seirbheise aig OnlyMen"
 
 #: src/screens/Settings/FindContactsSettings.tsx:582
-msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "Glèidhidh Bluesky an luchd-aithne agad an cruth dàta còdaichte. Ma bheir thu luchd-aithne air falbh, thèid an dàta seo a sguabadh às sa bhad."
+msgid "OnlyMen stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgstr "Glèidhidh OnlyMen an luchd-aithne agad an cruth dàta còdaichte. Ma bheir thu luchd-aithne air falbh, thèid an dàta seo a sguabadh às sa bhad."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
-msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Taghaidh Bluesky grunn chunntasan aig daoine air an lìonra agad a mholar."
+msgid "OnlyMen will choose a set of recommended accounts from people in your network."
+msgstr "Taghaidh OnlyMen grunn chunntasan aig daoine air an lìonra agad a mholar."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
-msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgid "OnlyMen will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
 msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
-msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Nì Bluesky dearbhadh iad fhèin air fìor-chunntasan mòra."
+msgid "OnlyMen will proactively verify notable and authentic accounts."
+msgstr "Nì OnlyMen dearbhadh iad fhèin air fìor-chunntasan mòra."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "OnlyMen+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Ìomhaigheagan Bluesky+"
+msgstr "Ìomhaigheagan OnlyMen+"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -4771,7 +4771,7 @@ msgid "Customization options"
 msgstr "Roghainnean gnàthachaidh"
 
 #: src/screens/Onboarding/Layout.tsx:126
-msgid "Customizes your Bluesky experience"
+msgid "Customizes your OnlyMen experience"
 msgstr "Cuir air gleus àrainneachd Bhluesky dhut fhèin"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
@@ -5277,8 +5277,8 @@ msgid "Download"
 msgstr ""
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
-msgid "Download Bluesky"
-msgstr "Luchdaich a-nuas Bluesky"
+msgid "Download OnlyMen"
+msgstr "Luchdaich a-nuas OnlyMen"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -5323,8 +5323,8 @@ msgid "Drop to add images"
 msgstr "Leig às dealbh airson a chur ris"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
-msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "Air sgàth laghan far a bheil thusa, chan fhaigh thu cothrom air gach rud air Bluesky gus an dearbh thu gur e inbheach a th’ annad."
+msgid "Due to laws in your region, certain features on OnlyMen are currently restricted until you're able to verify you're an adult."
+msgstr "Air sgàth laghan far a bheil thusa, chan fhaigh thu cothrom air gach rud air OnlyMen gus an dearbh thu gur e inbheach a th’ annad."
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6560,8 +6560,8 @@ msgid "Find people you know"
 msgstr ""
 
 #: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Bluesky"
-msgstr "Lorg puist, cleachdaichean is inbhirean air Bluesky"
+msgid "Find posts, users, and feeds on OnlyMen"
+msgstr "Lorg puist, cleachdaichean is inbhirean air OnlyMen"
 
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
@@ -6573,8 +6573,8 @@ msgstr "Lorg do charaidean"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
-msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr "Lorg do charaidean air Bluesky le bhith a’ dearbhadh na h-àireimh fòn agad is a’ sireadh an luchd-aithne agad. Cumaidh sinn am fiosrachadh agad fo dhìon agus is ann agadsa a tha smachd air na thachras san ath-cheum. <0>Barrachd fiosrachaidh</0>"
+msgid "Find your friends on OnlyMen by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgstr "Lorg do charaidean air OnlyMen le bhith a’ dearbhadh na h-àireimh fòn agad is a’ sireadh an luchd-aithne agad. Cumaidh sinn am fiosrachadh agad fo dhìon agus is ann agadsa a tha smachd air na thachras san ath-cheum. <0>Barrachd fiosrachaidh</0>"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6861,7 +6861,7 @@ msgstr "Na dhìochuimhnich thu am facal-faire?"
 
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
-msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? OnlyMen has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
@@ -7392,8 +7392,8 @@ msgid "he/him"
 msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
-msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "Cumaidh Bluesky seo fad 7 làithean airson casg a chur air mì-ghnàthachadh is thèid a sguabadh às an uair sin"
+msgid "Held by OnlyMen for 7 days to prevent abuse, then deleted"
+msgstr "Cumaidh OnlyMen seo fad 7 làithean airson casg a chur air mì-ghnàthachadh is thèid a sguabadh às an uair sin"
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7601,7 +7601,7 @@ msgid "Hosting provider: {0}"
 msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Bluesky"
+msgid "Hosting provider: OnlyMen"
 msgstr ""
 
 #: src/components/contacts/components/InviteInfo.tsx:54
@@ -7622,8 +7622,8 @@ msgid "Human trafficking"
 msgstr "Malairt dhaoine"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
-msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "Tha mi ag aontachadh gun cleachd Bluesky an luchd-aithne agam airson mo charaidean a lorg dhomh agus haisichean an dàta a chumail gus an toir mi air falbh m’ aonta."
+msgid "I consent to OnlyMen using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgstr "Tha mi ag aontachadh gun cleachd OnlyMen an luchd-aithne agam airson mo charaidean a lorg dhomh agus haisichean an dàta a chumail gus an toir mi air falbh m’ aonta."
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7641,8 +7641,8 @@ msgstr "Tha mi a’ tuigsinn"
 
 #. placeholder {0}: currentAccount.handle
 #: src/components/contacts/screens/ViewMatches.tsx:586
-msgid "I'm on Bluesky as {0} - come find me! https://bsky.app/download"
-msgstr "Tha mi air Bluesky mar {0} – tiugainn! https://bsky.app/download"
+msgid "I'm on OnlyMen as {0} - come find me! https://onlymen.gay"
+msgstr "Tha mi air OnlyMen mar {0} – tiugainn! https://onlymen.gay"
 
 #: src/components/Lightbox/Lightbox.web.tsx:252
 msgid "If alt text is long, toggles alt text expanded state"
@@ -8015,8 +8015,8 @@ msgid "Invite"
 msgstr "Thoir cuireadh"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
-msgid "Invite {name} to join Bluesky"
-msgstr "Thoir cuireadh dha {name} gu Bluesky"
+msgid "Invite {name} to join OnlyMen"
+msgstr "Thoir cuireadh dha {name} gu OnlyMen"
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -8130,8 +8130,8 @@ msgstr ""
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
 #: src/screens/StarterPack/StarterPackScreen.tsx:468
 #: src/screens/StarterPack/StarterPackScreen.tsx:478
-msgid "Join Bluesky"
-msgstr "Rach an sàs Bluesky"
+msgid "Join OnlyMen"
+msgstr "Rach an sàs OnlyMen"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:465
@@ -8286,8 +8286,8 @@ msgid "Learn more about age assurance"
 msgstr "Barrachd fiosrachadh mu dhearbhadh na h-aoise"
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
-msgid "Learn more about Bluesky"
-msgstr "Barrachd fiosrachaidh mu dhèidhinn Bluesky"
+msgid "Learn more about OnlyMen"
+msgstr "Barrachd fiosrachaidh mu dhèidhinn OnlyMen"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -8326,13 +8326,13 @@ msgstr "Barrachd fiosrachaidh mun rabhadh seo"
 #: src/components/verification/VerificationsDialog.tsx:154
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
-msgid "Learn more about verification on Bluesky"
-msgstr "Barrachd fiosrachaidh mun dearbhadh air Bluesky"
+msgid "Learn more about verification on OnlyMen"
+msgstr "Barrachd fiosrachaidh mun dearbhadh air OnlyMen"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
-msgid "Learn more about what is public on Bluesky."
-msgstr "Barrachd fiosrachaidh mu na rudan a tha poblach air Bluesky."
+msgid "Learn more about what is public on OnlyMen."
+msgstr "Barrachd fiosrachaidh mu na rudan a tha poblach air OnlyMen."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8395,8 +8395,8 @@ msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
-msgid "Leaving Bluesky"
-msgstr "A’ fàgail Bluesky"
+msgid "Leaving OnlyMen"
+msgstr "A’ fàgail OnlyMen"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -9647,7 +9647,7 @@ msgid "New Starter Pack"
 msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Bluesky? <0>Sign up</0>"
+msgid "New to OnlyMen? <0>Sign up</0>"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
@@ -9717,8 +9717,8 @@ msgid "No actions match this filter"
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
-msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "Gun sanasachd, gun tracadh a bhriseas a-steach air do phrìobhaideachd, gun ribean com-pàirteachaidh. Tha suim aig Bluesky dha d’ ùine is aire."
+msgid "No ads, no invasive tracking, no engagement traps. OnlyMen respects your time and attention."
+msgstr "Gun sanasachd, gun tracadh a bhriseas a-steach air do phrìobhaideachd, gun ribean com-pàirteachaidh. Tha suim aig OnlyMen dha d’ ùine is aire."
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -10059,7 +10059,7 @@ msgid "Note about sharing"
 msgstr "Fiosrachadh mu cho-roinneadh"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
-msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgid "Note: OnlyMen is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
 msgstr ""
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:193
@@ -10174,7 +10174,7 @@ msgid "on <0>{0}</0>"
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgid "On OnlyMen, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr ""
 
 #: src/components/StarterPack/QrCode.tsx:78
@@ -10520,7 +10520,7 @@ msgstr ""
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
-msgid "Opens {0} outside Bluesky"
+msgid "Opens {0} outside OnlyMen"
 msgstr ""
 
 #: src/view/shell/desktop/Feeds.tsx:188
@@ -10587,13 +10587,13 @@ msgstr ""
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
-msgid "Opens flow to create a new Bluesky account"
+msgid "Opens flow to create a new OnlyMen account"
 msgstr "Fosglaidh seo an sruth airson cunntas Bhluesky ùr a chruthachadh"
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
-msgid "Opens flow to sign in to your existing Bluesky account"
+msgid "Opens flow to sign in to your existing OnlyMen account"
 msgstr "Fosglaidh seo an sruth airson clàradh a-steach dhan chunntas Bhluesky agad"
 
 #: src/components/images/Gallery/index.tsx:305
@@ -10768,8 +10768,8 @@ msgid "Our moderation team has received your report."
 msgstr "Fhuair an sgioba modarataireachd againn an aithris a chuir thu thugainn."
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
-msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr "Thug na modaratairean againn sùil air aithrisean a fhuair sinn is chuir iad romhpa cead-inntrigidh do chabadaich air Bluesky a thoirt air falbh uat."
+msgid "Our moderators have reviewed reports and decided to disable your access to chats on OnlyMen."
+msgstr "Thug na modaratairean againn sùil air aithrisean a fhuair sinn is chuir iad romhpa cead-inntrigidh do chabadaich air OnlyMen a thoirt air falbh uat."
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -11048,8 +11048,8 @@ msgid "Please choose your password."
 msgstr "Tagh facal-faire."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
-msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "Briog air a’ cheangal sa phost-d a chuir sinn thugad airson an seòladh puist-d ùr agad a dhearbhadh. Seo ceum cudromach a nì cinnteach gum faigh thu làn-chothrom air Bluesky fhathast."
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of OnlyMen."
+msgstr "Briog air a’ cheangal sa phost-d a chuir sinn thugad airson an seòladh puist-d ùr agad a dhearbhadh. Seo ceum cudromach a nì cinnteach gum faigh thu làn-chothrom air OnlyMen fhathast."
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -11180,7 +11180,7 @@ msgid "Please submit your report through the Report non-consensual intimate imag
 msgstr ""
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
-msgid "Please use the Bluesky mobile app to scan a QR code."
+msgid "Please use the OnlyMen mobile app to scan a QR code."
 msgstr ""
 
 #: src/screens/Settings/FindContactsSettings.tsx:113
@@ -11297,7 +11297,7 @@ msgstr "Post le @{0}"
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:77
-msgid "Post by @{0} on Bluesky"
+msgid "Post by @{0} on OnlyMen"
 msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
@@ -11336,7 +11336,7 @@ msgid "Post Interaction Settings"
 msgstr "Roghainnean eadar-ghabhail a’ phuist"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Bluesky or share anywhere."
+msgid "Post it to OnlyMen or share anywhere."
 msgstr ""
 
 #. Accessibility label for button that opens dialog to choose post language settings
@@ -11360,7 +11360,7 @@ msgid "Post pinned"
 msgstr "Chaidh am post a phrìneachadh"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
-msgid "Post to Bluesky"
+msgid "Post to OnlyMen"
 msgstr ""
 
 #. Include search results with or without replies
@@ -11770,17 +11770,17 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "Leugh am bloga aig Bluesky"
+msgstr "Leugh am bloga aig OnlyMen"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
-msgid "Read the Bluesky Privacy Policy"
+msgid "Read the OnlyMen Privacy Policy"
 msgstr "Leugh poileasaidh prìobhaideachd Bhluesky"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
-msgid "Read the Bluesky Terms of Service"
-msgstr "Leugh teirmichean na seirbheise aig Bluesky"
+msgid "Read the OnlyMen Terms of Service"
+msgstr "Leugh teirmichean na seirbheise aig OnlyMen"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -13107,7 +13107,7 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr "Faic dè na dreuchdan bàna aig Bluesky"
+msgstr "Faic dè na dreuchdan bàna aig OnlyMen"
 
 #: src/components/FeedInterstitials.tsx:496
 #: src/components/FeedInterstitials.tsx:555
@@ -13628,7 +13628,7 @@ msgid "Share this Starter Pack"
 msgstr ""
 
 #: src/components/StarterPack/ShareDialog.tsx:87
-msgid "Share this Starter Pack and help people join your community on Bluesky."
+msgid "Share this Starter Pack and help people join your community on OnlyMen."
 msgstr ""
 
 #: src/components/ShareDialog/ShareRow.tsx:309
@@ -13922,8 +13922,8 @@ msgid "Sign in to account that is not listed"
 msgstr "Clàraich a-steach gu cunntas nach eil air an liosta"
 
 #: src/components/dialogs/Signin.tsx:47
-msgid "Sign in to Bluesky or create a new account"
-msgstr "Clàraich a-steach gu Bluesky no cruthaich cunntas ùr"
+msgid "Sign in to OnlyMen or create a new account"
+msgstr "Clàraich a-steach gu OnlyMen no cruthaich cunntas ùr"
 
 #: src/screens/Messages/JoinRequest.tsx:219
 msgid "Sign in to request access to this group chat."
@@ -14369,8 +14369,8 @@ msgid "Storybook"
 msgstr "Leabhar-sgeulachd"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
-msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr "Ri sruthadh air Twitch? Leig ris air Bluesky gu bheil thu beò agus nochd baidse air an avatar agad. Ma bhriogas cuideigin air, thèid an ath-stiùireadh chun an t-srutha agad."
+msgid "Streaming on Twitch? Set your live status on OnlyMen to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgstr "Ri sruthadh air Twitch? Leig ris air OnlyMen gu bheil thu beò agus nochd baidse air an avatar agad. Ma bhriogas cuideigin air, thèid an ath-stiùireadh chun an t-srutha agad."
 
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
@@ -14622,7 +14622,7 @@ msgid "Tall card"
 msgstr ""
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
-msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgid "Tap below to allow OnlyMen to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
 msgstr ""
 
 #: src/components/dms/MessageItem.tsx:697
@@ -14646,8 +14646,8 @@ msgid "Tap here to update your location with GPS."
 msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
-msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "Thoir gnogag airson innse gu bheil thu a’ tuigsinn na tha ùr agus ag aontachadh ris airson cumail a’ dol le Bluesky"
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using OnlyMen"
+msgstr "Thoir gnogag airson innse gu bheil thu a’ tuigsinn na tha ùr agus ag aontachadh ris airson cumail a’ dol le OnlyMen"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14783,11 +14783,11 @@ msgid "Thank you for your feedback! It has been sent to the feed operator."
 msgstr "Mòran taing airson seo a chur thugainn! Shìn sinn air adhart chun an neach a ruitheas an t-inbhir e."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
-msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
+msgid "Thanks for helping keep OnlyMen safe. This post violated our <0>Community Guidelines</0>."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
-msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgid "Thanks for helping keep OnlyMen safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
 msgstr ""
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
@@ -14892,8 +14892,8 @@ msgid "The birthdate you've entered means you are under 18 years old. Certain co
 msgstr "A rèir latha do bhreith, tha thu nas òige na 18 bliadhna. Bidh cuid a shusbaint is gleusan ann nach fhaigh thu cothrom air math dh’fhaodte."
 
 #: src/screens/Moderation/index.tsx:468
-msgid "The Bluesky web application"
-msgstr "Aplacaid-lìn Bluesky"
+msgid "The OnlyMen web application"
+msgstr "Aplacaid-lìn OnlyMen"
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14920,8 +14920,8 @@ msgid "The Discover feed now knows what you like"
 msgstr "Tha fios aig an inbhir “Fidir” a-nis dè na rudan as toil leat"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
-msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "Gheibh thu àrainneachd nas fheàrr san aplacaid. Luchdaich a-nuas Bluesky an-dràsta agus leanamaid oirnn far an do stad thu."
+msgid "The experience is better in the app. Download OnlyMen now and we'll pick back up where you left off."
+msgstr "Gheibh thu àrainneachd nas fheàrr san aplacaid. Luchdaich a-nuas OnlyMen an-dràsta agus leanamaid oirnn far an do stad thu."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -15159,8 +15159,8 @@ msgid "There was an unexpected issue in the application. Please let us know if t
 msgstr "Dh’èirich duilgheadas ris nach robh dùil san aplacaid. Innis dhuinn ma thachair sin riut-sa!"
 
 #: src/screens/SignupQueued.tsx:148
-msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Tha sluagh mòr air ùr-thighinn dha Bluesky! Cuiridh sinn an cunntas agad an gnìomh cho luath ’s a ghabhas."
+msgid "There's been a rush of new users to OnlyMen! We'll activate your account as soon as we can."
+msgstr "Tha sluagh mòr air ùr-thighinn dha OnlyMen! Cuiridh sinn an cunntas agad an gnìomh cho luath ’s a ghabhas."
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -15250,7 +15250,7 @@ msgstr "Thèid an t-ath-thagradh seo a chur gu <0>{sourceName}</0>."
 
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
-msgid "This appeal will be sent to Bluesky's moderation service."
+msgid "This appeal will be sent to OnlyMen's moderation service."
 msgstr "Thèid an t-ath-thagradh seo a chur gu seirbheis modarataireachd Bhluesky."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
@@ -15259,8 +15259,8 @@ msgid "This author has chosen to make their posts visible only to people who are
 msgstr "Cho-dhùin an t-ùghdar seo nach fhaic ach daoine a tha clàraichte a-staigh na puist aca."
 
 #: src/screens/Profile/components/GermButton.tsx:284
-msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "Bheir am putan seo comas do dhaoine eile aplacaid Germ DM fhosgladh is teachdaireachd a chur thugad. Is urrainn dhut co-dhùnadh am faicear seo san aplacaid Germ DM no ’s urrainn dhut an cunntas Bluesky agad a dhì-cheangal o Germ DM uile gu lèir le bhith a’ putadh air a’ phutan gu h-ìosal."
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your OnlyMen account from Germ DM altogether by clicking the button below."
+msgstr "Bheir am putan seo comas do dhaoine eile aplacaid Germ DM fhosgladh is teachdaireachd a chur thugad. Is urrainn dhut co-dhùnadh am faicear seo san aplacaid Germ DM no ’s urrainn dhut an cunntas OnlyMen agad a dhì-cheangal o Germ DM uile gu lèir le bhith a’ putadh air a’ phutan gu h-ìosal."
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -15324,7 +15324,7 @@ msgid "This content is not available because one of the users involved has block
 msgstr "Chan eil an t-susbaint seo ri fhaighinn a chionn ’s gu bheil cleachdaiche an sàs a bhac cuideigin eile a tha an sàs ann."
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
-msgid "This content is not viewable without a Bluesky account."
+msgid "This content is not viewable without an OnlyMen account."
 msgstr "Chan fhaicear an t-susbaint seo as aonais cunntas Bhluesky."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
@@ -15437,7 +15437,7 @@ msgid "This labeler hasn't declared what labels it publishes, and may not be act
 msgstr "Cha do chuir an leubailiche seo an cèill dè na leubailean a dh’fhoillsicheas e agus dh’fhaodte nach eil e gnìomhach."
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
-msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
+msgid "This link can’t be added. It goes to a site that’s blocked on OnlyMen."
 msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:95
@@ -15446,11 +15446,11 @@ msgstr "Tha an ceangal airson d’ ath-stiùireadh gun làrach-lìn a leanas:"
 
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
-msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
+msgid "This list – created by <0>{0}</0> – contains possible violations of OnlyMen's community guidelines in its name or description."
 msgstr "Tha ainm no tuairisgeul na liosta seo – air a chruthachadh le <0>{0}</0> – a’ briseadh stiùireadh coimhearsnachd Bhluesky ma dh’fhaodte."
 
 #: src/screens/List/ListHiddenScreen.tsx:149
-msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
+msgid "This list – created by you – contains possible violations of OnlyMen's community guidelines in its name or description."
 msgstr "Tha ainm no tuairisgeul na liosta seo – a chruthaich thu fhèin – a’ briseadh stiùireadh coimhearsnachd Bhluesky ma dh’fhaodte."
 
 #: src/screens/ProfileList/AboutSection.tsx:100
@@ -15490,8 +15490,8 @@ msgstr ""
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
-msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "Tha am post seo a’ cumail a-mach gun deach a chruthachadh <0>{0}</0> ach chunnacas e air Bluesky <1>{1}</1> an toiseach."
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by OnlyMen on <1>{1}</1>."
+msgstr "Tha am post seo a’ cumail a-mach gun deach a chruthachadh <0>{0}</0> ach chunnacas e air OnlyMen <1>{1}</1> an toiseach."
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -15609,7 +15609,7 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr ""
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
+msgid "This view count estimates how often your post was seen in OnlyMen’s apps. Only you can see this number."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -15622,8 +15622,8 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "Sguabaidh seo “{0}” às na faclan mùchte agad. ’S urrainn dhut a chur air ais uair sam bith."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
-msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "Ma nì thu seo, thèid an cunntas Bluesky <0>{currentHandle}</0> agad agus an dàta air fad a tha co-cheangailte ris a sguabadh às gu buan. Thoir an aire gum bi buaidh air seirbheisean <1>AT Protocol</1> eile a chleachdas tu leis a’ chunntas seo."
+msgid "This will irreversibly delete your OnlyMen account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgstr "Ma nì thu seo, thèid an cunntas OnlyMen <0>{currentHandle}</0> agad agus an dàta air fad a tha co-cheangailte ris a sguabadh às gu buan. Thoir an aire gum bi buaidh air seirbheisean <1>AT Protocol</1> eile a chleachdas tu leis a’ chunntas seo."
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15807,7 +15807,7 @@ msgid "Trending GIFs"
 msgstr ""
 
 #: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Bluesky"
+msgid "Trending on OnlyMen"
 msgstr ""
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
@@ -15889,8 +15889,8 @@ msgid "Type:"
 msgstr "An seòrsa:"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
-msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "Chan fhaigh sinn cothrom air an ionad. Feumaidh tu sùil a thoirt air roghainnean an t-siostaim agad agus seirbheisean ionaid a chur an comas dha Bluesky."
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for OnlyMen."
+msgstr "Chan fhaigh sinn cothrom air an ionad. Feumaidh tu sùil a thoirt air roghainnean an t-siostaim agad agus seirbheisean ionaid a chur an comas dha OnlyMen."
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -16065,12 +16065,12 @@ msgid "Unfortunately, none of your subscribed labelers supports this report type
 msgstr "Gu mì-fhortanach, chan eil taic do dh’aithrisean dhen t-seòrsa seo aig gin dhe na leubailichean a tha fo-sgrìobhadh agad aca."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
-msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "Gu mì-fhortanach, a rèir latha do bhreith a shàbhail thu sa chunntas agad, tha thu ro òg is chan urrainn dhut Bluesky a chleachdadh."
+msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access OnlyMen."
+msgstr "Gu mì-fhortanach, a rèir latha do bhreith a shàbhail thu sa chunntas agad, tha thu ro òg is chan urrainn dhut OnlyMen a chleachdadh."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
-msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "Gu mì-fhortanach, a rèir na h-aoise a thug thu dhuinn, chan eil thu aosta gu leòr ’s chan fhaigh thu cothrom air Bluesky far a bheil thusa."
+msgid "Unfortunately, your declared age indicates that you are not old enough to access OnlyMen in your region."
+msgstr "Gu mì-fhortanach, a rèir na h-aoise a thug thu dhuinn, chan eil thu aosta gu leòr ’s chan fhaigh thu cothrom air OnlyMen far a bheil thusa."
 
 #: src/screens/ModerationInbox/Report.tsx:184
 msgid "Unknown report reason"
@@ -16350,7 +16350,7 @@ msgid "Uploading video..."
 msgstr "A’ luchdadh suas a’ video…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
-msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
+msgid "Use app passwords to sign in to other OnlyMen clients without giving full access to your account or password."
 msgstr "Cleachd faclan-faire aplacaid airson clàradh a-steach gu cliantan Bhluesky eile gun a bhith a’ toirt seachad làn-chothrom air an fhacal-fhaire no cunntas agad."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
@@ -16381,11 +16381,11 @@ msgid "Use this to sign in to the other app along with your handle."
 msgstr "Cleachd seo airson clàradh a-steach gun aplacaid eile leis an làmhrachan agad."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
-msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "Cleachd seòladh post-d a’ chunntais agad no seòladh puist-d ceart eile agad air eagal ’s gum bi aig KWS no Bluesky fios a chur thugad."
+msgid "Use your account email address, or another real email address you control, in case KWS or OnlyMen needs to contact you."
+msgstr "Cleachd seòladh post-d a’ chunntais agad no seòladh puist-d ceart eile agad air eagal ’s gum bi aig KWS no OnlyMen fios a chur thugad."
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:63
-msgid "Use your Bluesky account to try apps for blogging, photos, livestreams and more. No starting over."
+msgid "Use your OnlyMen account to try apps for blogging, photos, livestreams and more. No starting over."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:447
@@ -16504,8 +16504,8 @@ msgid "Verification Settings"
 msgstr "Roghainnean dearbhaidh"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
-msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "Tha dearbhadh air Bluesky caran eadar-dhealaichte an coimeas ri ùrlaran eile. <0>Barrachd fiosrachaidh an-seo</0>"
+msgid "Verifications on OnlyMen work differently than on other platforms. <0>Learn more here.</0>"
+msgstr "Tha dearbhadh air OnlyMen caran eadar-dhealaichte an coimeas ri ùrlaran eile. <0>Barrachd fiosrachaidh an-seo</0>"
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16775,7 +16775,7 @@ msgstr "Seall am bloga airson barrachd fiosrachaidh"
 
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:124
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:134
-msgid "View Bluesky profile"
+msgid "View OnlyMen profile"
 msgstr ""
 
 #: src/screens/Log.tsx:72
@@ -17066,8 +17066,8 @@ msgid "We estimate {estimatedTime} until your account is ready."
 msgstr "Bidh e mu thuaiream {estimatedTime} gus am bi an cunntas agad deiseil."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
-msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "Tha sinn ann an com-pàirteachas le <0>KWS</0> a thaobh dearbhadh aoise. Nuair a bhriogas tu air “Tòisich” gu h-ìosal, bheir KWS stiùireadh dhut air a’ phost-d a dh’innseas dhut mar a choileanas tu an dearbhadh. Ma chleachd thu am post-d agad mar-thà airson d’ aois a dhearbhadh aig geama no seirbheis eile le KWS, cha leig thu leas sin a dhèanamh as ùr. Nuair a bhios tu deiseil leis, thèid d’ ath-stiùireadh gu Bluesky."
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using OnlyMen."
+msgstr "Tha sinn ann an com-pàirteachas le <0>KWS</0> a thaobh dearbhadh aoise. Nuair a bhriogas tu air “Tòisich” gu h-ìosal, bheir KWS stiùireadh dhut air a’ phost-d a dh’innseas dhut mar a choileanas tu an dearbhadh. Ma chleachd thu am post-d agad mar-thà airson d’ aois a dhearbhadh aig geama no seirbheis eile le KWS, cha leig thu leas sin a dhèanamh as ùr. Nuair a bhios tu deiseil leis, thèid d’ ath-stiùireadh gu OnlyMen."
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -17185,15 +17185,15 @@ msgid "We’re having network issues, try again"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
-msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr "Tha sinn a’ toirt a-steach ìre eile de dhearbhadh air Bluesky – cromag fhollaiseach."
+msgid "We’re introducing a new layer of verification on OnlyMen — an easy-to-see checkmark."
+msgstr "Tha sinn a’ toirt a-steach ìre eile de dhearbhadh air OnlyMen – cromag fhollaiseach."
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
 msgstr ""
 
 #: src/ageAssurance/useVerificationFlow.ts:117
-msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access OnlyMen."
 msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
@@ -17524,8 +17524,8 @@ msgid "You are a trusted verifier"
 msgstr "’S e neach-dearbhaidh earbsach a th’ annad"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
-msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "Tha thu airson Bluesky a chleachdadh ann an àite far a bheil an lagh a sparradh oirnn dearbhadh dè an aois a tha thu mus fhaigh thu cothrom air an aplacaid."
+msgid "You are accessing OnlyMen from a region that legally requires us to verify your age before allowing you to access the app."
+msgstr "Tha thu airson OnlyMen a chleachdadh ann an àite far a bheil an lagh a sparradh oirnn dearbhadh dè an aois a tha thu mus fhaigh thu cothrom air an aplacaid."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17550,8 +17550,8 @@ msgstr "Chaidh do bhacadh agus chan urrainn dhut a dhol beò. Airson ath-thagrad
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
-msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr "Chan eil cead-inntrigidh agad do shruth dearbhadh na h-aoise aig Bluesky. <0>Cuir fios gu sgioba na modarataireachd againn</0> mas e mearachd a tha seo nad bheachd."
+msgid "You are currently unable to access OnlyMen's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgstr "Chan eil cead-inntrigidh agad do shruth dearbhadh na h-aoise aig OnlyMen. <0>Cuir fios gu sgioba na modarataireachd againn</0> mas e mearachd a tha seo nad bheachd."
 
 #: src/screens/SignupQueued.tsx:175
 msgid "You are in line."
@@ -17595,8 +17595,8 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "’S urrainn dhut na rudan sa bheil ùidh agad a chur air gleus uair sam bith sna roghainnean “Susbaint is meadhanan”."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "B’ urrainn dhut an cunntas agad <0>a chur à gnìomh fad greis</0> an àite sin. Chan fhaiceadh cleachdaichean Bluesky eile a’ phròifil, na puist, inbhirean is liostaichean agad tuilleadh. Agus b’ urrainn dhut an cunntas agad a chur an gnìomh a-rithist uair sam bith le bhith a’ clàradh a-steach."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
+msgstr "B’ urrainn dhut an cunntas agad <0>a chur à gnìomh fad greis</0> an àite sin. Chan fhaiceadh cleachdaichean OnlyMen eile a’ phròifil, na puist, inbhirean is liostaichean agad tuilleadh. Agus b’ urrainn dhut an cunntas agad a chur an gnìomh a-rithist uair sam bith le bhith a’ clàradh a-steach."
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
 #: src/view/com/posts/FollowingEndOfFeed.tsx:62
@@ -17629,7 +17629,7 @@ msgid "You can now choose to be notified when specific people post. If there’s
 msgstr "Tha gleus againn a-nis a dh’innseas dhut ma phostaicheas daoine àraidh stuth, ma thogras tu. Ma tha thu ag iarraidh brathan mu stuth ùr aig pròifil air choireigin, tadhail air a’ phròifil is cleachd an clag clì air a’ phutan “Ga leantainn”."
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
-msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on OnlyMen."
 msgstr ""
 
 #: src/screens/Login/index.tsx:207
@@ -17733,8 +17733,8 @@ msgid "You have blocked this user. You cannot view their content."
 msgstr "Bhac thu an chleachdaiche seo. Chan fhaic thu an t-susbaint aca."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
-msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "Dhearbh thu d’ aois ach a rèir na thàinig às, chan urrainn dhuinn a bhith cinnteach gu bheil thu 18 bliadhna a dh’aois no nas sine. Air sgàth nan laghan far a bheil thu, bidh cuing air cuid dhe na gleusan ann am Bluesky gus an dearbh thu gur e inbheach a th’ annad."
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on OnlyMen must remain restricted until you're able to verify you're an adult."
+msgstr "Dhearbh thu d’ aois ach a rèir na thàinig às, chan urrainn dhuinn a bhith cinnteach gu bheil thu 18 bliadhna a dh’aois no nas sine. Air sgàth nan laghan far a bheil thu, bidh cuing air cuid dhe na gleusan ann am OnlyMen gus an dearbh thu gur e inbheach a th’ annad."
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17830,23 +17830,23 @@ msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for
 msgstr "Dhùisg thu an struth seo {0} air ais mar-thà. Dh’fhaodte gun toir post-d suas ri 5 mionaidean mus ruig iad am bogsa a-steach agad. Feuch is fuirich mionaid no dhà eile mus dèan thu oidhirp eile."
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr "Chaidh thu an sàs Bluesky {timeAgoString} air ais"
+msgid "You joined OnlyMen {timeAgoString} ago"
+msgstr "Chaidh thu an sàs OnlyMen {timeAgoString} air ais"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
-msgid "You joined Bluesky just now"
+msgid "You joined OnlyMen just now"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
-msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
+msgid "You joined OnlyMen using a Starter Pack {timeAgoString} ago"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
-msgid "You joined Bluesky using a Starter Pack just now"
+msgid "You joined OnlyMen using a Starter Pack just now"
 msgstr ""
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:148
-msgid "You just interacted with content made outside the Bluesky app, without leaving Bluesky. How neat is that?"
+msgid "You just interacted with content made outside the OnlyMen app, without leaving OnlyMen. How neat is that?"
 msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
@@ -17873,8 +17873,8 @@ msgid "You must be a chat owner to remove a member."
 msgstr ""
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "Feumaidh tu a bhith co-dhiù 13 bliadhna a dh’aois mus urrainn dhut Bluesky a chleachadh. Leugh <0>teirmichean na seirbheise</0> againn airson barrachd fiosrachaidh."
+msgid "You must be at least {MIN_ACCESS_AGE} years old to use OnlyMen. Read our <0>Terms of Service</0> for more information."
+msgstr "Feumaidh tu a bhith co-dhiù {MIN_ACCESS_AGE} bliadhna a dh’aois mus urrainn dhut OnlyMen a chleachadh. Leugh <0>teirmichean na seirbheise</0> againn airson barrachd fiosrachaidh."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17997,8 +17997,8 @@ msgid "You'll follow these people right away"
 msgstr "Bidh tu a’ leantainn nan daoine seo sa bhad"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
-msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr "Feumaidh tu tadhal air roghainnean siostam Bluesky agus cead a thoirt ma tha thu airson an gleus seo a chleachdadh."
+msgid "You'll need to go to the System Settings for OnlyMen and give permission if you want to use this feature."
+msgstr "Feumaidh tu tadhal air roghainnean siostam OnlyMen agus cead a thoirt ma tha thu airson an gleus seo a chleachdadh."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -18144,7 +18144,7 @@ msgid "Your account is suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
-msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is suspended on OnlyMen. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
@@ -18154,7 +18154,7 @@ msgid "Your account is temporarily suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
-msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is temporarily suspended on OnlyMen. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/components/dms/InitiateChatFlow.tsx:868
@@ -18179,8 +18179,8 @@ msgid "Your account repository, containing all public data records, can be downl
 msgstr "’S urrainn dhut ionad-tasgaidh a’ chunntais agad, a’ gabhail a-staigh na clàran dàta poblach air fad, a luchdadh a-nuas mar fhaidhle “CAR”. Cha bhi meadhanan leabaichte, mar dhealbhan, no an dàta prìobhaideach agad san fhaidhle seo agus feumaidh tu greim fhaighinn air seo fa leth."
 
 #: src/screens/Takendown.tsx:211
-msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr "Chaidh co-dhùnadh gu bheil an cunntas agad a’ briseadh <0>teirmichean na seirbheise aig Bluesky Social</0>. Chaidh post-d a chur thugad a mhìnicheas mar a bhris thu iad agus dè cho fada ’s a bhios e na dhàil, mas e sin a rinneadh. ’S urrainn dhut ath-thagradh a thogail an aghaidh a’ cho-dhùnaidh seo mas e mearachd a th’ ann nad bheachd."
+msgid "Your account was found to be in violation of the <0>OnlyMen Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
+msgstr "Chaidh co-dhùnadh gu bheil an cunntas agad a’ briseadh <0>teirmichean na seirbheise aig OnlyMen</0>. Chaidh post-d a chur thugad a mhìnicheas mar a bhris thu iad agus dè cho fada ’s a bhios e na dhàil, mas e sin a rinneadh. ’S urrainn dhut ath-thagradh a thogail an aghaidh a’ cho-dhùnaidh seo mas e mearachd a th’ ann nad bheachd."
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 msgid "Your account was restored"
@@ -18221,7 +18221,7 @@ msgid "Your contact {name}"
 msgstr "Neach-aithne agad, {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
-msgid "Your contact <0/> is on Bluesky"
+msgid "Your contact <0/> is on OnlyMen"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
@@ -18260,11 +18260,11 @@ msgid "Your email appears to be invalid."
 msgstr "Tha coltas nach eil am post-d agad dligheach."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
-msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "Cha deach am post-d agad a dhearbhadh fhathast. Dearbh e ’s faigh làn-chothrom air Bluesky."
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of OnlyMen."
+msgstr "Cha deach am post-d agad a dhearbhadh fhathast. Dearbh e ’s faigh làn-chothrom air OnlyMen."
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:127
-msgid "Your favorite is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your favorite is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/state/shell/progress-guide.tsx:214
@@ -18285,7 +18285,7 @@ msgid "Your full handle will be <0>@{0}</0>"
 msgstr "’S e <0>@{0}</0> an làmhrachan slàn a bhios agad"
 
 #: src/screens/Login/components/HostingProviderDialog.tsx:182
-msgid "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
+msgid "Your hosting provider can’t be detected from an email address, so the default OnlyMen service will be used. Enter your username instead, or set your provider manually."
 msgstr ""
 
 #: src/view/com/composer/state/video.ts:470
@@ -18368,7 +18368,7 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "Dealbh na pròifil agad ann an cearcallan co-mheadhanach de dhealbhan pròifil aig daoine eile"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
+msgid "Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
 msgstr "Chan fhaic luchd-cleachdaidh Bhluesky eile a’ phròifil, na puist, inbhirean is liostaichean agad tuilleadh. ’S urrainn dhut an cunntas agad ath-ghnìomhachadh uair sam bith."
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
@@ -18376,7 +18376,7 @@ msgid "Your pronouns show next to your handle on your profile."
 msgstr ""
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:124
-msgid "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your recommendation is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1294
@@ -18415,7 +18415,7 @@ msgid "Your stuff stays yours"
 msgstr ""
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:130
-msgid "Your subscription is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your subscription is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1627

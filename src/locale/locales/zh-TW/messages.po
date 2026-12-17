@@ -31,14 +31,14 @@ msgstr ""
 #. placeholder {0}: info.displayName
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:430
-msgid "“{0}” feed by @{1} on Bluesky"
+msgid "“{0}” feed by @{1} on OnlyMen"
 msgstr ""
 
 #. Prefilled subject line when sharing a list to email or Reddit
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:388
-msgid "“{0}” list by @{1} on Bluesky"
+msgid "“{0}” list by @{1} on OnlyMen"
 msgstr ""
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
@@ -119,7 +119,7 @@ msgstr "{0, plural, one {# 天} other {# 天}}"
 
 #. placeholder {0}: profile.followersCount
 #: src/screens/Atmosphere/components/AppCard/AppCardParts.tsx:114
-msgid "{0, plural, one {# follower on Bluesky} other {# followers on Bluesky}}"
+msgid "{0, plural, one {# follower on OnlyMen} other {# followers on OnlyMen}}"
 msgstr ""
 
 #. placeholder {0}: knownFollowers.count
@@ -276,8 +276,8 @@ msgstr ""
 #. Number of users (always at least 25) who have joined Bluesky using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
-msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
-msgstr "{0, plural, other {# 個人}}透過此新手包加入了 Bluesky！"
+msgid "{0, plural, other {# people have}} joined OnlyMen via this Starter Pack!"
+msgstr "{0, plural, other {# 個人}}透過此新手包加入了 OnlyMen！"
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
@@ -1028,20 +1028,20 @@ msgid "{position}/{total}"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "「{profileName}」在 {timeAgoString}前加入了 Bluesky"
+msgid "{profileName} joined OnlyMen {timeAgoString} ago"
+msgstr "「{profileName}」在 {timeAgoString}前加入了 OnlyMen"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
-msgid "{profileName} joined Bluesky just now"
-msgstr "{profileName} 剛剛加入了 Bluesky"
+msgid "{profileName} joined OnlyMen just now"
+msgstr "{profileName} 剛剛加入了 OnlyMen"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
-msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "{profileName} 在 {timeAgoString}前使用新手包加入了 Bluesky"
+msgid "{profileName} joined OnlyMen using a Starter Pack {timeAgoString} ago"
+msgstr "{profileName} 在 {timeAgoString}前使用新手包加入了 OnlyMen"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
-msgid "{profileName} joined Bluesky using a Starter Pack just now"
-msgstr "{profileName} 剛剛使用新手包加入了 Bluesky"
+msgid "{profileName} joined OnlyMen using a Starter Pack just now"
+msgstr "{profileName} 剛剛使用新手包加入了 OnlyMen"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1114,7 +1114,7 @@ msgstr "{userName} 的驗證"
 #. Prefilled subject line when sharing a profile to email or Reddit
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:613
-msgid "@{0} on Bluesky"
+msgid "@{0} on OnlyMen"
 msgstr ""
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
@@ -1324,8 +1324,8 @@ msgstr "<0>{displayName}</0><1/><2> 已將您加入</2>"
 
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
-msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<0>登入</0><1>或</1><2>建立帳號</2><3></3><4>即可在 Bluesky 上搜尋有關新聞、體育、政治等新鮮事。</4>"
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on OnlyMen.</4>"
+msgstr "<0>登入</0><1>或</1><2>建立帳號</2><3></3><4>即可在 OnlyMen 上搜尋有關新聞、體育、政治等新鮮事。</4>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
@@ -1364,8 +1364,8 @@ msgid "7 days"
 msgstr "7 天"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
-msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr "您可以在 Bluesky 上找到一系列熱門動態源，包括 News、Booksky、Game Dev、Blacksky，以及 ​​Fountain Pens"
+msgid "A collection of popular feeds you can find on OnlyMen, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
+msgstr "您可以在 OnlyMen 上找到一系列熱門動態源，包括 News、Booksky、Game Dev、Blacksky，以及 ​​Fountain Pens"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1451,8 +1451,8 @@ msgstr "對您加入之前傳送的訊息的回覆"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
-msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "一張來自 @esb.lol 的貼文截圖，顯示該使用者正在 Twitch 上直播。貼文內容：「大家好！我正在 Twitch 上直播，同時測試 Bluesky 的新功能！」"
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing OnlyMen's latest feature too!\""
+msgstr "一張來自 @esb.lol 的貼文截圖，顯示該使用者正在 Twitch 上直播。貼文內容：「大家好！我正在 Twitch 上直播，同時測試 OnlyMen 的新功能！」"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1465,8 +1465,8 @@ msgstr "一張個人檔案頁面的截圖，顯示跟隨按鈕旁邊新增的鈴
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
-msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr "一張貼文編輯器的螢幕截圖。在發布按鈕旁有一個標示為草稿的新按鈕，並帶有彩虹煙火特效。下方的編輯器文字顯示：「嘿，你聽說了嗎？ Bluesky 現在有草稿功能了！！！」。"
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? OnlyMen has drafts now!!!\"."
+msgstr "一張貼文編輯器的螢幕截圖。在發布按鈕旁有一個標示為草稿的新按鈕，並帶有彩虹煙火特效。下方的編輯器文字顯示：「嘿，你聽說了嗎？ OnlyMen 現在有草稿功能了！！！」。"
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1657,8 +1657,8 @@ msgid "Account unmuted"
 msgstr "成功取消靜音帳號"
 
 #: src/components/verification/VerifierDialog.tsx:101
-msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "帶有扇形藍色勾號徽章的帳號<0><1/></0>可以對其他帳號授予驗證。這些可靠的驗證者由 Bluesky 官方親自挑選。"
+msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by OnlyMen."
+msgstr "帶有扇形藍色勾號徽章的帳號<0><1/></0>可以對其他帳號授予驗證。這些可靠的驗證者由 OnlyMen 官方親自挑選。"
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
@@ -1962,7 +1962,7 @@ msgstr "成人內容"
 
 #: src/screens/Moderation/index.tsx:465
 msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
-msgstr "成人內容只能透過網頁版 (<0>bsky.app</0>) 啟用。"
+msgstr "成人內容只能透過網頁版 (<0>onlymen.gay</0>) 啟用。"
 
 #: src/components/moderation/LabelPreference.tsx:252
 msgid "Adult content is disabled."
@@ -2249,21 +2249,21 @@ msgstr "發生錯誤。{0}"
 
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
-msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "一張插圖，展示使用者大頭貼照從聯絡人流向 Bluesky 應用程式"
+msgid "An illustration depicting user avatars flowing from a contact book into the OnlyMen app"
+msgstr "一張插圖，展示使用者大頭貼照從聯絡人流向 OnlyMen 應用程式"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "Bluesky 的幾則貼文插圖，旁邊還有轉發、喜歡和留言圖示"
+msgid "An illustration of several OnlyMen posts alongside repost, like, and comment icons"
+msgstr "OnlyMen 的幾則貼文插圖，旁邊還有轉發、喜歡和留言圖示"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
-msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "一張 Bluesky 應用程式的插圖，有一架紙飛機從中飛出，象徵著邀請朋友"
+msgid "An illustration of the OnlyMen app with a paper airplane flying out of it, representing inviting friends"
+msgstr "一張 OnlyMen 應用程式的插圖，有一架紙飛機從中飛出，象徵著邀請朋友"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
-msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "這張插圖說明 Bluesky 官方負責挑選可靠的驗證者，而這些驗證者則進一步為個別帳號授予驗證。"
+msgid "An illustration showing that OnlyMen selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
+msgstr "這張插圖說明 OnlyMen 官方負責挑選可靠的驗證者，而這些驗證者則進一步為個別帳號授予驗證。"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2292,11 +2292,11 @@ msgid "An issue occurred, please try again."
 msgstr "發生問題，請再試一次。"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
-msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "一張使用 iPhone 示範的圖片，顯示 Bluesky 應用程式中已驗證使用者的個人檔案，其名稱旁邊有一個藍色勾號標記。"
+msgid "An mockup of a iPhone showing the OnlyMen app open to the profile of a verified user with a blue checkmark next to their display name."
+msgstr "一張使用 iPhone 示範的圖片，顯示 OnlyMen 應用程式中已驗證使用者的個人檔案，其名稱旁邊有一個藍色勾號標記。"
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:51
-msgid "An open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgid "An open network of connected apps. OnlyMen is one of them, so you’re already part of it!"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
@@ -2329,8 +2329,8 @@ msgid "Announcement"
 msgstr "公告"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
-msgid "Announcing verification on Bluesky"
-msgstr "為您介紹 Bluesky 上的驗證機制"
+msgid "Announcing verification on OnlyMen"
+msgstr "為您介紹 OnlyMen 上的驗證機制"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -3021,83 +3021,83 @@ msgstr "bloomscrolling booksky"
 #: src/components/dialogs/ServerInput.tsx:144
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:553
-msgid "Bluesky"
-msgstr "Bluesky"
+msgid "OnlyMen"
+msgstr "OnlyMen"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
-msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Bluesky 無法確認貼文發布日期的真實性。"
+msgid "OnlyMen cannot confirm the authenticity of the claimed date."
+msgstr "OnlyMen 無法確認貼文發布日期的真實性。"
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Bluesky 經典™"
+msgstr "OnlyMen 經典™"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
-msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "Bluesky 透過產生並比對一組稱為「雜湊值」的數位指紋，來幫助朋友相互找到彼此。"
+msgid "OnlyMen helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgstr "OnlyMen 透過產生並比對一組稱為「雜湊值」的數位指紋，來幫助朋友相互找到彼此。"
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
-msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "Bluesky 是一個開放的網路，您可以自行挑選託管服務提供者。如果您是開發人員，也可以託管自己的伺服器。"
+msgid "OnlyMen is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
+msgstr "OnlyMen 是一個開放的網路，您可以自行挑選託管服務提供者。如果您是開發人員，也可以託管自己的伺服器。"
 
 #: src/components/dialogs/ServerInput.tsx:162
-msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "Bluesky 是一個開放的網路，您可以自行挑選託管服務提供者。但如果您是新使用者，我們建議使用預設的 Bluesky Social 選項。"
+msgid "OnlyMen is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default OnlyMen option."
+msgstr "OnlyMen 是一個開放的網路，您可以自行挑選託管服務提供者。但如果您是新使用者，我們建議使用預設的 OnlyMen 選項。"
 
 #: src/components/ProgressGuide/List.tsx:115
-msgid "Bluesky is better with friends!"
-msgstr "Bluesky 因朋友而更好！"
+msgid "OnlyMen is better with friends!"
+msgstr "OnlyMen 因朋友而更好！"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Bluesky is more fun with friends"
-msgstr "與朋友一起使用 Bluesky 更有趣"
+msgid "OnlyMen is more fun with friends"
+msgstr "與朋友一起使用 OnlyMen 更有趣"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
-msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "與朋友一起使用 Bluesky 更有趣！匯入聯絡人來看看誰也在使用吧。"
+msgid "OnlyMen is more fun with friends! Import your contacts to see who’s already here."
+msgstr "與朋友一起使用 OnlyMen 更有趣！匯入聯絡人來看看誰也在使用吧。"
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
-msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "與朋友一起使用 Bluesky 更有趣。想邀請一些朋友加入嗎？<0/>"
+msgid "OnlyMen is more fun with friends. Do you want to invite some of yours? <0/>"
+msgstr "與朋友一起使用 OnlyMen 更有趣。想邀請一些朋友加入嗎？<0/>"
 
 #: src/screens/ModerationInbox/Notice.tsx:94
 #: src/screens/ModerationInbox/Report.tsx:73
-msgid "Bluesky Moderation Service"
-msgstr "Bluesky 內容管理服務"
+msgid "OnlyMen Moderation Service"
+msgstr "OnlyMen 內容管理服務"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:109
-msgid "Bluesky needs camera access to scan QR codes from other profiles."
-msgstr "Bluesky 需要相機存取權限，以掃描其他個人檔案的 QR Code。"
+msgid "OnlyMen needs camera access to scan QR codes from other profiles."
+msgstr "OnlyMen 需要相機存取權限，以掃描其他個人檔案的 QR Code。"
 
 #: src/screens/Takendown.tsx:214
-msgid "Bluesky Social Terms of Service"
-msgstr "Bluesky Social 服務條款"
+msgid "OnlyMen Terms of Service"
+msgstr "OnlyMen 服務條款"
 
 #: src/screens/Settings/FindContactsSettings.tsx:582
-msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "Bluesky 會把您的聯絡人以編碼加密形式儲存。刪除聯絡人也會立即刪除此資訊。"
+msgid "OnlyMen stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgstr "OnlyMen 會把您的聯絡人以編碼加密形式儲存。刪除聯絡人也會立即刪除此資訊。"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
-msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Bluesky 將從您的個人社群網路中選擇一組推薦的帳號。"
+msgid "OnlyMen will choose a set of recommended accounts from people in your network."
+msgstr "OnlyMen 將從您的個人社群網路中選擇一組推薦的帳號。"
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
-msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "Bluesky 將不會向未登入的使用者顯示您的帳號，並會要求其他應用程式也這麼做。其他應用程式未必會遵循此要求。這不會使您的帳號轉為非公開狀態。"
+msgid "OnlyMen will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgstr "OnlyMen 將不會向未登入的使用者顯示您的帳號，並會要求其他應用程式也這麼做。其他應用程式未必會遵循此要求。這不會使您的帳號轉為非公開狀態。"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
-msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Bluesky 官方會主動確認部分知名帳號的真實性並授予驗證。"
+msgid "OnlyMen will proactively verify notable and authentic accounts."
+msgstr "OnlyMen 官方會主動確認部分知名帳號的真實性並授予驗證。"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "OnlyMen+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Bluesky+ 圖示"
+msgstr "OnlyMen+ 圖示"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -4771,8 +4771,8 @@ msgid "Customization options"
 msgstr "自訂選項"
 
 #: src/screens/Onboarding/Layout.tsx:126
-msgid "Customizes your Bluesky experience"
-msgstr "自訂您的 Bluesky 體驗"
+msgid "Customizes your OnlyMen experience"
+msgstr "自訂您的 OnlyMen 體驗"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -5277,8 +5277,8 @@ msgid "Download"
 msgstr "下載"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
-msgid "Download Bluesky"
-msgstr "下載 Bluesky"
+msgid "Download OnlyMen"
+msgstr "下載 OnlyMen"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -5323,8 +5323,8 @@ msgid "Drop to add images"
 msgstr "拖放即可新增圖片"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
-msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "受限於當地法律規定，我們必須先確認您已成年，才能提供 Bluesky 的部分功能。"
+msgid "Due to laws in your region, certain features on OnlyMen are currently restricted until you're able to verify you're an adult."
+msgstr "受限於當地法律規定，我們必須先確認您已成年，才能提供 OnlyMen 的部分功能。"
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6560,8 +6560,8 @@ msgid "Find people you know"
 msgstr "尋找您認識的人"
 
 #: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Bluesky"
-msgstr "在 Bluesky 上尋找貼文、使用者和動態源"
+msgid "Find posts, users, and feeds on OnlyMen"
+msgstr "在 OnlyMen 上尋找貼文、使用者和動態源"
 
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
@@ -6573,8 +6573,8 @@ msgstr "尋找您的朋友"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
-msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr "驗證您的電話號碼並匹配聯絡人，即可尋找也在使用 Bluesky 的朋友。我們會嚴格保護您的資訊，而您掌控後續操作。<0>瞭解更多</0>"
+msgid "Find your friends on OnlyMen by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgstr "驗證您的電話號碼並匹配聯絡人，即可尋找也在使用 OnlyMen 的朋友。我們會嚴格保護您的資訊，而您掌控後續操作。<0>瞭解更多</0>"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6861,8 +6861,8 @@ msgstr "忘記密碼？"
 
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
-msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr "四個群組對話中的訊息泡泡。第一則寫著：「你聽說了嗎？Bluesky 現在有群組對話了！」第二則訊息：「真的假的」第三則訊息：「群組最多可以加入 50 個人！」第四則訊息：「還可以傳送邀請連結！」"
+msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? OnlyMen has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgstr "四個群組對話中的訊息泡泡。第一則寫著：「你聽說了嗎？OnlyMen 現在有群組對話了！」第二則訊息：「真的假的」第三則訊息：「群組最多可以加入 50 個人！」第四則訊息：「還可以傳送邀請連結！」"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -7392,8 +7392,8 @@ msgid "he/him"
 msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
-msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "由 Bluesky 保留 7 天以防止濫用，並在之後刪除"
+msgid "Held by OnlyMen for 7 days to prevent abuse, then deleted"
+msgstr "由 OnlyMen 保留 7 天以防止濫用，並在之後刪除"
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7601,8 +7601,8 @@ msgid "Hosting provider: {0}"
 msgstr "託管服務提供者：{0}"
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Bluesky"
-msgstr "託管服務提供者：Bluesky"
+msgid "Hosting provider: OnlyMen"
+msgstr "託管服務提供者：OnlyMen"
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7622,8 +7622,8 @@ msgid "Human trafficking"
 msgstr "人口販賣"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
-msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "我同意 Bluesky 使用我的聯絡人尋找朋友，並保留雜湊值，直到我選擇退出。"
+msgid "I consent to OnlyMen using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgstr "我同意 OnlyMen 使用我的聯絡人尋找朋友，並保留雜湊值，直到我選擇退出。"
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7641,8 +7641,8 @@ msgstr "我瞭解"
 
 #. placeholder {0}: currentAccount.handle
 #: src/components/contacts/screens/ViewMatches.tsx:586
-msgid "I'm on Bluesky as {0} - come find me! https://bsky.app/download"
-msgstr "我在 Bluesky 上的帳號是 {0} - 快來加入我的行列吧! https://bsky.app/download"
+msgid "I'm on OnlyMen as {0} - come find me! https://onlymen.gay"
+msgstr "我在 OnlyMen 上的帳號是 {0} - 快來加入我的行列吧! https://onlymen.gay"
 
 #: src/components/Lightbox/Lightbox.web.tsx:252
 msgid "If alt text is long, toggles alt text expanded state"
@@ -8015,8 +8015,8 @@ msgid "Invite"
 msgstr "邀請"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
-msgid "Invite {name} to join Bluesky"
-msgstr "邀請 {name} 加入 Bluesky"
+msgid "Invite {name} to join OnlyMen"
+msgstr "邀請 {name} 加入 OnlyMen"
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -8130,8 +8130,8 @@ msgstr "加入"
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
 #: src/screens/StarterPack/StarterPackScreen.tsx:468
 #: src/screens/StarterPack/StarterPackScreen.tsx:478
-msgid "Join Bluesky"
-msgstr "加入 Bluesky"
+msgid "Join OnlyMen"
+msgstr "加入 OnlyMen"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:465
@@ -8286,8 +8286,8 @@ msgid "Learn more about age assurance"
 msgstr "深入瞭解年齡驗證"
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
-msgid "Learn more about Bluesky"
-msgstr "深入瞭解 Bluesky"
+msgid "Learn more about OnlyMen"
+msgstr "深入瞭解 OnlyMen"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -8326,13 +8326,13 @@ msgstr "深入瞭解這個警告"
 #: src/components/verification/VerificationsDialog.tsx:154
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
-msgid "Learn more about verification on Bluesky"
-msgstr "深入瞭解 Bluesky 的驗證機制（英文）"
+msgid "Learn more about verification on OnlyMen"
+msgstr "深入瞭解 OnlyMen 的驗證機制（英文）"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
-msgid "Learn more about what is public on Bluesky."
-msgstr "深入瞭解在 Bluesky 上公開的內容。"
+msgid "Learn more about what is public on OnlyMen."
+msgstr "深入瞭解在 OnlyMen 上公開的內容。"
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8395,8 +8395,8 @@ msgstr "離開此群組對話"
 
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
-msgid "Leaving Bluesky"
-msgstr "離開 Bluesky"
+msgid "Leaving OnlyMen"
+msgstr "離開 OnlyMen"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -9647,8 +9647,8 @@ msgid "New Starter Pack"
 msgstr "建立新手包"
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "第一次使用 Bluesky？<0>註冊</0>"
+msgid "New to OnlyMen? <0>Sign up</0>"
+msgstr "第一次使用 OnlyMen？<0>註冊</0>"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
@@ -9717,8 +9717,8 @@ msgid "No actions match this filter"
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
-msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "無廣告、無侵入式追蹤，更沒有成癮性設計。Bluesky 尊重您寶貴的時間與注意力。"
+msgid "No ads, no invasive tracking, no engagement traps. OnlyMen respects your time and attention."
+msgstr "無廣告、無侵入式追蹤，更沒有成癮性設計。OnlyMen 尊重您寶貴的時間與注意力。"
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -10059,8 +10059,8 @@ msgid "Note about sharing"
 msgstr "關於分享的注意事項"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
-msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "注意：Bluesky 是 Atmosphere (一個開放的公共網路) 的一部分。這些設定會要求其他應用程式和網站限制您的可見性，但它們可以選擇不遵循。您的公開內容可能仍會出現在其他地方。"
+msgid "Note: OnlyMen is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgstr "注意：OnlyMen 是 Atmosphere (一個開放的公共網路) 的一部分。這些設定會要求其他應用程式和網站限制您的可見性，但它們可以選擇不遵循。您的公開內容可能仍會出現在其他地方。"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:193
 msgid "Note: This post is only visible to logged-in users."
@@ -10174,8 +10174,8 @@ msgid "on <0>{0}</0>"
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "在 Bluesky 上，這代表您的貼文只會在探索資訊流中顯示給跟隨您的用戶。其他應用程式可以選擇在其演算法推薦中採用此偏好設定。"
+msgid "On OnlyMen, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgstr "在 OnlyMen 上，這代表您的貼文只會在探索資訊流中顯示給跟隨您的用戶。其他應用程式可以選擇在其演算法推薦中採用此偏好設定。"
 
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
@@ -10520,7 +10520,7 @@ msgstr "開啟此群組對話"
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
-msgid "Opens {0} outside Bluesky"
+msgid "Opens {0} outside OnlyMen"
 msgstr ""
 
 #: src/view/shell/desktop/Feeds.tsx:188
@@ -10587,14 +10587,14 @@ msgstr "開啟裝置相簿以選擇最多 {MAX_GALLERY_IMAGES, plural, other {# 
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
-msgid "Opens flow to create a new Bluesky account"
-msgstr "開啟建立新的 Bluesky 帳號的流程"
+msgid "Opens flow to create a new OnlyMen account"
+msgstr "開啟建立新的 OnlyMen 帳號的流程"
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
-msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr "開啟登入現有 Bluesky 帳號的流程"
+msgid "Opens flow to sign in to your existing OnlyMen account"
+msgstr "開啟登入現有 OnlyMen 帳號的流程"
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10768,8 +10768,8 @@ msgid "Our moderation team has received your report."
 msgstr "我們的內容審查團隊已收到您的檢舉。"
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
-msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr "我們的內容審查人員在審閱相關檢舉後，決定停用您在 Bluesky 上的對話功能。"
+msgid "Our moderators have reviewed reports and decided to disable your access to chats on OnlyMen."
+msgstr "我們的內容審查人員在審閱相關檢舉後，決定停用您在 OnlyMen 上的對話功能。"
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -11048,8 +11048,8 @@ msgid "Please choose your password."
 msgstr "請設定您的密碼。"
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
-msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "請檢視我們剛剛傳送的郵件，並打開其中包含的連結來驗證您的新電子郵件地址。您需要先完成此步驟才能繼續使用 Bluesky 的所有功能。"
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of OnlyMen."
+msgstr "請檢視我們剛剛傳送的郵件，並打開其中包含的連結來驗證您的新電子郵件地址。您需要先完成此步驟才能繼續使用 OnlyMen 的所有功能。"
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -11180,8 +11180,8 @@ msgid "Please submit your report through the Report non-consensual intimate imag
 msgstr "請透過「檢舉非自願親密影像 (NCII)」表單提交您的檢舉。"
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
-msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "請使用 Bluesky 行動裝置應用程式掃描 QR Code。"
+msgid "Please use the OnlyMen mobile app to scan a QR code."
+msgstr "請使用 OnlyMen 行動裝置應用程式掃描 QR Code。"
 
 #: src/screens/Settings/FindContactsSettings.tsx:113
 msgid "Please use the native app to import your contacts."
@@ -11297,7 +11297,7 @@ msgstr "@{0} 的貼文"
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:77
-msgid "Post by @{0} on Bluesky"
+msgid "Post by @{0} on OnlyMen"
 msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
@@ -11336,8 +11336,8 @@ msgid "Post Interaction Settings"
 msgstr "貼文互動設定"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Bluesky or share anywhere."
-msgstr "發佈到 Bluesky 或分享到任何地方。"
+msgid "Post it to OnlyMen or share anywhere."
+msgstr "發佈到 OnlyMen 或分享到任何地方。"
 
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
@@ -11360,7 +11360,7 @@ msgid "Post pinned"
 msgstr "成功釘選貼文"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
-msgid "Post to Bluesky"
+msgid "Post to OnlyMen"
 msgstr ""
 
 #. Include search results with or without replies
@@ -11770,17 +11770,17 @@ msgstr "閱讀我們的服務條款"
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "閱讀 Bluesky 部落格"
+msgstr "閱讀 OnlyMen 部落格"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
-msgid "Read the Bluesky Privacy Policy"
-msgstr "閱讀 Bluesky 隱私權政策"
+msgid "Read the OnlyMen Privacy Policy"
+msgstr "閱讀 OnlyMen 隱私權政策"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
-msgid "Read the Bluesky Terms of Service"
-msgstr "閱讀 Bluesky 服務條款"
+msgid "Read the OnlyMen Terms of Service"
+msgstr "閱讀 OnlyMen 服務條款"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -13107,7 +13107,7 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr "瀏覽在 Bluesky 的工作機會"
+msgstr "瀏覽在 OnlyMen 的工作機會"
 
 #: src/components/FeedInterstitials.tsx:496
 #: src/components/FeedInterstitials.tsx:555
@@ -13628,8 +13628,8 @@ msgid "Share this Starter Pack"
 msgstr "分享這個新手包"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
-msgid "Share this Starter Pack and help people join your community on Bluesky."
-msgstr "分享這個新手包，以協助他人融入您在 Bluesky 上的社群。"
+msgid "Share this Starter Pack and help people join your community on OnlyMen."
+msgstr "分享這個新手包，以協助他人融入您在 OnlyMen 上的社群。"
 
 #: src/components/ShareDialog/ShareRow.tsx:309
 msgid "Share to {label}"
@@ -13922,8 +13922,8 @@ msgid "Sign in to account that is not listed"
 msgstr "登入未列出的帳號"
 
 #: src/components/dialogs/Signin.tsx:47
-msgid "Sign in to Bluesky or create a new account"
-msgstr "登入 Bluesky 或建立新的帳號"
+msgid "Sign in to OnlyMen or create a new account"
+msgstr "登入 OnlyMen 或建立新的帳號"
 
 #: src/screens/Messages/JoinRequest.tsx:219
 msgid "Sign in to request access to this group chat."
@@ -14369,8 +14369,8 @@ msgid "Storybook"
 msgstr "故事書"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
-msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr "正在 Twitch 上開台嗎？在 Bluesky 設定直播狀態，您的大頭貼上就會顯示直播徽章。點擊徽章即可直接前往您的直播頁面。"
+msgid "Streaming on Twitch? Set your live status on OnlyMen to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgstr "正在 Twitch 上開台嗎？在 OnlyMen 設定直播狀態，您的大頭貼上就會顯示直播徽章。點擊徽章即可直接前往您的直播頁面。"
 
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
@@ -14622,7 +14622,7 @@ msgid "Tall card"
 msgstr ""
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
-msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgid "Tap below to allow OnlyMen to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
 msgstr ""
 
 #: src/components/dms/MessageItem.tsx:697
@@ -14646,8 +14646,8 @@ msgid "Tap here to update your location with GPS."
 msgstr "點一下這裡以使用 GPS 確認您的位置。"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
-msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "點此以表示您瞭解且同意這些更新，並繼續使用 Bluesky"
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using OnlyMen"
+msgstr "點此以表示您瞭解且同意這些更新，並繼續使用 OnlyMen"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14783,11 +14783,11 @@ msgid "Thank you for your feedback! It has been sent to the feed operator."
 msgstr "感謝您的回饋！意見已提交給動態源維護者。"
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
-msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
+msgid "Thanks for helping keep OnlyMen safe. This post violated our <0>Community Guidelines</0>."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
-msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgid "Thanks for helping keep OnlyMen safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
 msgstr ""
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
@@ -14892,8 +14892,8 @@ msgid "The birthdate you've entered means you are under 18 years old. Certain co
 msgstr "您輸入的出生日期表示您未滿 18 歲，可能無法使用一些功能或檢視某些內容。"
 
 #: src/screens/Moderation/index.tsx:468
-msgid "The Bluesky web application"
-msgstr "Bluesky 網頁應用程式"
+msgid "The OnlyMen web application"
+msgstr "OnlyMen 網頁應用程式"
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14920,8 +14920,8 @@ msgid "The Discover feed now knows what you like"
 msgstr "現在「Discover」動態源瞭解您喜歡的內容了"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
-msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "使用應用程式的體驗會更好。現在就下載 Bluesky，我們將從您離開的地方繼續。"
+msgid "The experience is better in the app. Download OnlyMen now and we'll pick back up where you left off."
+msgstr "使用應用程式的體驗會更好。現在就下載 OnlyMen，我們將從您離開的地方繼續。"
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -15159,8 +15159,8 @@ msgid "There was an unexpected issue in the application. Please let us know if t
 msgstr "應用程式中發生了意外問題。請告訴我們發生了什麼事！"
 
 #: src/screens/SignupQueued.tsx:148
-msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "目前有眾多新使用者湧入 Bluesky！我們會盡快啟用您的帳號。"
+msgid "There's been a rush of new users to OnlyMen! We'll activate your account as soon as we can."
+msgstr "目前有眾多新使用者湧入 OnlyMen！我們會盡快啟用您的帳號。"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -15250,8 +15250,8 @@ msgstr "這份申訴將被提交至 <0>{sourceName}</0>。"
 
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
-msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr "這份申訴將被提交至 Bluesky 的內容管理服務。"
+msgid "This appeal will be sent to OnlyMen's moderation service."
+msgstr "這份申訴將被提交至 OnlyMen 的內容管理服務。"
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
@@ -15259,8 +15259,8 @@ msgid "This author has chosen to make their posts visible only to people who are
 msgstr "該作者已限制僅限已登入使用者可以檢視其貼文。"
 
 #: src/screens/Profile/components/GermButton.tsx:284
-msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "這個按鈕可讓其他人開啟 Germ DM 應用程式傳送訊息給您。您可以透過 Germ DM 應用程式管理此按鈕的顯示狀態，或者點選下方按鈕以解除您的 Bluesky 帳號與 Germ DM 之間的連結。"
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your OnlyMen account from Germ DM altogether by clicking the button below."
+msgstr "這個按鈕可讓其他人開啟 Germ DM 應用程式傳送訊息給您。您可以透過 Germ DM 應用程式管理此按鈕的顯示狀態，或者點選下方按鈕以解除您的 OnlyMen 帳號與 Germ DM 之間的連結。"
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -15324,8 +15324,8 @@ msgid "This content is not available because one of the users involved has block
 msgstr "由於他們之中有一人封鎖了對方，導致無法檢視這項內容。"
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
-msgid "This content is not viewable without a Bluesky account."
-msgstr "這項內容需要登入 Bluesky 帳號才能檢視。"
+msgid "This content is not viewable without an OnlyMen account."
+msgstr "這項內容需要登入 OnlyMen 帳號才能檢視。"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -15437,7 +15437,7 @@ msgid "This labeler hasn't declared what labels it publishes, and may not be act
 msgstr "此標記服務尚未公開其發布的標記類型，也可能已經不再提供服務。"
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
-msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
+msgid "This link can’t be added. It goes to a site that’s blocked on OnlyMen."
 msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:95
@@ -15446,12 +15446,12 @@ msgstr "這個連結將帶您前往以下網站："
 
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
-msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "此列表由 <0>{0}</0> 建立，其名稱或說明中包含可能違反 Bluesky 社群準則的內容。"
+msgid "This list – created by <0>{0}</0> – contains possible violations of OnlyMen's community guidelines in its name or description."
+msgstr "此列表由 <0>{0}</0> 建立，其名稱或說明中包含可能違反 OnlyMen 社群準則的內容。"
 
 #: src/screens/List/ListHiddenScreen.tsx:149
-msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "此列表由您建立，其名稱或說明中包含可能違反 Bluesky 社群準則的內容。"
+msgid "This list – created by you – contains possible violations of OnlyMen's community guidelines in its name or description."
+msgstr "此列表由您建立，其名稱或說明中包含可能違反 OnlyMen 社群準則的內容。"
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -15490,8 +15490,8 @@ msgstr ""
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
-msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "這則貼文宣告的發布時間為 <0>{0}</0>，但首次出現在 Bluesky 的時間是 <1>{1}</1>。"
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by OnlyMen on <1>{1}</1>."
+msgstr "這則貼文宣告的發布時間為 <0>{0}</0>，但首次出現在 OnlyMen 的時間是 <1>{1}</1>。"
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -15594,7 +15594,7 @@ msgstr "這個使用者包含在您已靜音的 <0>{0}</0> 列表中。"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:50
 msgid "This user is new here. Press for more info about when they joined."
-msgstr "這個使用者在近期加入了 Bluesky。按一下這裡以瞭解其加入的時間。"
+msgstr "這個使用者在近期加入了 OnlyMen。按一下這裡以瞭解其加入的時間。"
 
 #: src/view/com/profile/ProfileFollows.tsx:197
 msgid "This user isn't following anyone."
@@ -15609,7 +15609,7 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "此影片無法在您的瀏覽器中預覽，但仍可以上傳。"
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
+msgid "This view count estimates how often your post was seen in OnlyMen’s apps. Only you can see this number."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -15622,8 +15622,8 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "這將會把「{0}」從您的靜音字詞中刪除。您隨時可以重新新增回來。"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
-msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "這會永久刪除您的 Bluesky 帳號 <0>{currentHandle}</0> 和所有相關的資料。請注意，這也會影響這個帳號其他任何使用 <1>AT 協議 (AT Protocol)</1> 的服務。"
+msgid "This will irreversibly delete your OnlyMen account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgstr "這會永久刪除您的 OnlyMen 帳號 <0>{currentHandle}</0> 和所有相關的資料。請注意，這也會影響這個帳號其他任何使用 <1>AT 協議 (AT Protocol)</1> 的服務。"
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15807,7 +15807,7 @@ msgid "Trending GIFs"
 msgstr "熱門 GIFs"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Bluesky"
+msgid "Trending on OnlyMen"
 msgstr ""
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
@@ -15889,8 +15889,8 @@ msgid "Type:"
 msgstr "類型："
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
-msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "無法存取位置資訊，您需要進入系統設定來允許 Bluesky 存取您的位置資訊。"
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for OnlyMen."
+msgstr "無法存取位置資訊，您需要進入系統設定來允許 OnlyMen 存取您的位置資訊。"
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -16065,12 +16065,12 @@ msgid "Unfortunately, none of your subscribed labelers supports this report type
 msgstr "抱歉，您訂閱的內容管理服務皆不支援此檢舉類型。"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
-msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "很遺憾，您個人資料中儲存的出生日期顯示您的年齡太小，暫時無法使用 Bluesky。"
+msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access OnlyMen."
+msgstr "很遺憾，您個人資料中儲存的出生日期顯示您的年齡太小，暫時無法使用 OnlyMen。"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
-msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "抱歉，您設定的年齡無法於您的所在地區使用 Bluesky。"
+msgid "Unfortunately, your declared age indicates that you are not old enough to access OnlyMen in your region."
+msgstr "抱歉，您設定的年齡無法於您的所在地區使用 OnlyMen。"
 
 #: src/screens/ModerationInbox/Report.tsx:184
 msgid "Unknown report reason"
@@ -16350,8 +16350,8 @@ msgid "Uploading video..."
 msgstr "正在上傳影片……"
 
 #: src/screens/Settings/AppPasswords.tsx:68
-msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "使用應用程式專用密碼來登入其他 Bluesky 使用者端，而不必提供完整的帳號權限或密碼。"
+msgid "Use app passwords to sign in to other OnlyMen clients without giving full access to your account or password."
+msgstr "使用應用程式專用密碼來登入其他 OnlyMen 使用者端，而不必提供完整的帳號權限或密碼。"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -16381,11 +16381,11 @@ msgid "Use this to sign in to the other app along with your handle."
 msgstr "使用這個和您的帳號代碼一起登入其他應用程式。"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
-msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "使用您帳號的電子郵件地址，或另外一個您擁有的電子郵件地址，以防 KWS 或 Bluesky 需要與您聯絡。"
+msgid "Use your account email address, or another real email address you control, in case KWS or OnlyMen needs to contact you."
+msgstr "使用您帳號的電子郵件地址，或另外一個您擁有的電子郵件地址，以防 KWS 或 OnlyMen 需要與您聯絡。"
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:63
-msgid "Use your Bluesky account to try apps for blogging, photos, livestreams and more. No starting over."
+msgid "Use your OnlyMen account to try apps for blogging, photos, livestreams and more. No starting over."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:447
@@ -16504,8 +16504,8 @@ msgid "Verification Settings"
 msgstr "驗證設定"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
-msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "Bluesky 的驗證機制與其他平台不同。<0>在此瞭解詳情。</0>"
+msgid "Verifications on OnlyMen work differently than on other platforms. <0>Learn more here.</0>"
+msgstr "OnlyMen 的驗證機制與其他平台不同。<0>在此瞭解詳情。</0>"
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16775,7 +16775,7 @@ msgstr "閱讀部落格文章以瞭解更多資訊"
 
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:124
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:134
-msgid "View Bluesky profile"
+msgid "View OnlyMen profile"
 msgstr ""
 
 #: src/screens/Log.tsx:72
@@ -17066,8 +17066,8 @@ msgid "We estimate {estimatedTime} until your account is ready."
 msgstr "我們預計還需要 {estimatedTime} 才能把您的帳號準備好。"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
-msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "我們已與 <0>KWS</0> 合作來處理年齡驗證程序。當您按下「開始」後，KWS 會向您的電子信箱傳送一封郵件指引您完成驗證步驟。若您已在其他使用 KWS 技術的遊戲或服務使用您的電子郵件地址確認過年齡，則無需再次驗證。在完成驗證後，您會被引導回來以繼續使用 Bluesky。"
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using OnlyMen."
+msgstr "我們已與 <0>KWS</0> 合作來處理年齡驗證程序。當您按下「開始」後，KWS 會向您的電子信箱傳送一封郵件指引您完成驗證步驟。若您已在其他使用 KWS 技術的遊戲或服務使用您的電子郵件地址確認過年齡，則無需再次驗證。在完成驗證後，您會被引導回來以繼續使用 OnlyMen。"
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -17185,16 +17185,16 @@ msgid "We’re having network issues, try again"
 msgstr "我們遇到了網路問題，請再試一次"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
-msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr "為您介紹 Bluesky 的全新驗證機制 —— 驗證標記。"
+msgid "We’re introducing a new layer of verification on OnlyMen — an easy-to-see checkmark."
+msgstr "為您介紹 OnlyMen 的全新驗證機制 —— 驗證標記。"
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
 msgstr "我們非常高興看到您加入我們！"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
-msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "很抱歉，根據裝置所分享的資訊，您尚未達到使用 Bluesky 的年齡。"
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access OnlyMen."
+msgstr "很抱歉，根據裝置所分享的資訊，您尚未達到使用 OnlyMen 的年齡。"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -17524,8 +17524,8 @@ msgid "You are a trusted verifier"
 msgstr "您是可靠的驗證者"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
-msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "您所在的地區依法要求我們在允許您使用 Bluesky 應用程式之前驗證您的年齡。"
+msgid "You are accessing OnlyMen from a region that legally requires us to verify your age before allowing you to access the app."
+msgstr "您所在的地區依法要求我們在允許您使用 OnlyMen 應用程式之前驗證您的年齡。"
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17550,8 +17550,8 @@ msgstr "您目前已被禁止使用直播功能。若要對此處分提出申訴
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
-msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr "您目前無法存取 Bluesky 的年齡驗證程序。如果您認為這是系統誤判，請<0>聯絡我們的支援團隊</0>。"
+msgid "You are currently unable to access OnlyMen's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgstr "您目前無法存取 OnlyMen 的年齡驗證程序。如果您認為這是系統誤判，請<0>聯絡我們的支援團隊</0>。"
 
 #: src/screens/SignupQueued.tsx:175
 msgid "You are in line."
@@ -17595,8 +17595,8 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "您可以隨時在「內容與媒體」設定中調整您的興趣。"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "您也可以選擇<0>暫時停用</0>帳號。在此期間，其他 Bluesky 使用者將無法看到您的個人檔案、貼文、動態源和列表。您隨時都可以登入以重新啟用您的帳號。"
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
+msgstr "您也可以選擇<0>暫時停用</0>帳號。在此期間，其他 OnlyMen 使用者將無法看到您的個人檔案、貼文、動態源和列表。您隨時都可以登入以重新啟用您的帳號。"
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
 #: src/view/com/posts/FollowingEndOfFeed.tsx:62
@@ -17629,8 +17629,8 @@ msgid "You can now choose to be notified when specific people post. If there’s
 msgstr "您現在可以選擇在其他人發布貼文時收到通知了。如果您不想錯過某人的最新動態，只需前往他們的個人檔案，點一下跟隨按鈕旁的鈴鐺即可開始接收通知。"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
-msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
-msgstr "您現在可以透過連結或 QR Code 邀請朋友。在其他地方分享連結，或讓他們掃描 QR Code 以加入您在 Bluesky 的行列。"
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on OnlyMen."
+msgstr "您現在可以透過連結或 QR Code 邀請朋友。在其他地方分享連結，或讓他們掃描 QR Code 以加入您在 OnlyMen 的行列。"
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -17733,8 +17733,8 @@ msgid "You have blocked this user. You cannot view their content."
 msgstr "您封鎖了此使用者，因此無法檢視他們發布的內容。"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
-msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "您已完成年齡驗證程序，但根據結果，我們無法確認您是否已年滿 18 歲。受限於當地法律規定，我們必須限制您存取 Bluesky 的部分功能，直到可以確認您已成年。"
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on OnlyMen must remain restricted until you're able to verify you're an adult."
+msgstr "您已完成年齡驗證程序，但根據結果，我們無法確認您是否已年滿 18 歲。受限於當地法律規定，我們必須限制您存取 OnlyMen 的部分功能，直到可以確認您已成年。"
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17830,23 +17830,23 @@ msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for
 msgstr "您已在 {0}前要求開始進行這項程序。電子郵件應該會在 5 分鐘內傳送至您的信箱。請考慮稍後幾分鐘再試一次。"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr "您在 {timeAgoString}前加入了 Bluesky"
+msgid "You joined OnlyMen {timeAgoString} ago"
+msgstr "您在 {timeAgoString}前加入了 OnlyMen"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
-msgid "You joined Bluesky just now"
-msgstr "您剛剛加入了 Bluesky"
+msgid "You joined OnlyMen just now"
+msgstr "您剛剛加入了 OnlyMen"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
-msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "您在 {timeAgoString}前使用新手包加入了 Bluesky"
+msgid "You joined OnlyMen using a Starter Pack {timeAgoString} ago"
+msgstr "您在 {timeAgoString}前使用新手包加入了 OnlyMen"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
-msgid "You joined Bluesky using a Starter Pack just now"
-msgstr "您剛剛使用新手包加入了 Bluesky"
+msgid "You joined OnlyMen using a Starter Pack just now"
+msgstr "您剛剛使用新手包加入了 OnlyMen"
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:148
-msgid "You just interacted with content made outside the Bluesky app, without leaving Bluesky. How neat is that?"
+msgid "You just interacted with content made outside the OnlyMen app, without leaving OnlyMen. How neat is that?"
 msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
@@ -17873,8 +17873,8 @@ msgid "You must be a chat owner to remove a member."
 msgstr "您必須是對話的擁有者才能移除成員。"
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "您必須年滿 13 歲才能使用 Bluesky。請閱讀我們的<0>服務條款</0>以瞭解更多資訊。"
+msgid "You must be at least {MIN_ACCESS_AGE} years old to use OnlyMen. Read our <0>Terms of Service</0> for more information."
+msgstr "您必須年滿 {MIN_ACCESS_AGE} 歲才能使用 OnlyMen。請閱讀我們的<0>服務條款</0>以瞭解更多資訊。"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17997,8 +17997,8 @@ msgid "You'll follow these people right away"
 msgstr "您將立即跟隨這些人物"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
-msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr "如果您想使用此功能，請前往系統設定並授予 Bluesky 相關權限。"
+msgid "You'll need to go to the System Settings for OnlyMen and give permission if you want to use this feature."
+msgstr "如果您想使用此功能，請前往系統設定並授予 OnlyMen 相關權限。"
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -18144,7 +18144,7 @@ msgid "Your account is suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
-msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is suspended on OnlyMen. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
@@ -18154,7 +18154,7 @@ msgid "Your account is temporarily suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
-msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is temporarily suspended on OnlyMen. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/components/dms/InitiateChatFlow.tsx:868
@@ -18179,8 +18179,8 @@ msgid "Your account repository, containing all public data records, can be downl
 msgstr "您可以把帳號的所有公開資料匯出成一個「CAR」檔案，但其中不包括圖片等嵌入媒體，亦不包含私人資料；上述資料需要另外擷取。"
 
 #: src/screens/Takendown.tsx:211
-msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr "您的帳號被判定違反了 <0>Bluesky Social 服務條款</0>。您應該已收到一封電子郵件，其中包含具體的違規事項和停權期限。如果您對此處分有異議，可以隨時提出申訴。"
+msgid "Your account was found to be in violation of the <0>OnlyMen Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
+msgstr "您的帳號被判定違反了 <0>OnlyMen 服務條款</0>。您應該已收到一封電子郵件，其中包含具體的違規事項和停權期限。如果您對此處分有異議，可以隨時提出申訴。"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 msgid "Your account was restored"
@@ -18221,7 +18221,7 @@ msgid "Your contact {name}"
 msgstr "您的聯絡人 {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
-msgid "Your contact <0/> is on Bluesky"
+msgid "Your contact <0/> is on OnlyMen"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
@@ -18260,11 +18260,11 @@ msgid "Your email appears to be invalid."
 msgstr "您的電子郵件地址似乎無效。"
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
-msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "您的電子信箱尚未驗證。請驗證您的電子信箱以便享有使用所有 Bluesky 功能的權益。"
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of OnlyMen."
+msgstr "您的電子信箱尚未驗證。請驗證您的電子信箱以便享有使用所有 OnlyMen 功能的權益。"
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:127
-msgid "Your favorite is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your favorite is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/state/shell/progress-guide.tsx:214
@@ -18285,8 +18285,8 @@ msgid "Your full handle will be <0>@{0}</0>"
 msgstr "您的完整帳號代碼將修改為 <0>@{0}</0>"
 
 #: src/screens/Login/components/HostingProviderDialog.tsx:182
-msgid "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
-msgstr "無法從電子郵件地址判斷您的託管服務提供者，因此將使用預設的 Bluesky 服務。請改為輸入您的使用者名稱，或手動選擇您的服務提供者。"
+msgid "Your hosting provider can’t be detected from an email address, so the default OnlyMen service will be used. Enter your username instead, or set your provider manually."
+msgstr "無法從電子郵件地址判斷您的託管服務提供者，因此將使用預設的 OnlyMen 服務。請改為輸入您的使用者名稱，或手動選擇您的服務提供者。"
 
 #: src/view/com/composer/state/video.ts:470
 msgid "Your hosting provider does not support videos this large. Please try again with a smaller file."
@@ -18368,15 +18368,15 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "您的大頭貼照在中心，周圈環繞著許多使用者的大頭貼照"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "其他 Bluesky 使用者將無法再看到您的個人檔案、貼文、動態源和列表。您隨時都可以登入以重新啟用您的帳號。"
+msgid "Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
+msgstr "其他 OnlyMen 使用者將無法再看到您的個人檔案、貼文、動態源和列表。您隨時都可以登入以重新啟用您的帳號。"
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
 msgid "Your pronouns show next to your handle on your profile."
 msgstr ""
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:124
-msgid "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your recommendation is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1294
@@ -18415,7 +18415,7 @@ msgid "Your stuff stays yours"
 msgstr ""
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:130
-msgid "Your subscription is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your subscription is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1627

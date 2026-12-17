@@ -31,15 +31,15 @@ msgstr "„{0}”"
 #. placeholder {0}: info.displayName
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:430
-msgid "“{0}” feed by @{1} on Bluesky"
-msgstr "@{1} {0} c. hírfolyama a Blueskyon"
+msgid "“{0}” feed by @{1} on OnlyMen"
+msgstr "@{1} {0} c. hírfolyama az OnlyMenen"
 
 #. Prefilled subject line when sharing a list to email or Reddit
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:388
-msgid "“{0}” list by @{1} on Bluesky"
-msgstr "@{1} {0} c. listája a Blueskyon"
+msgid "“{0}” list by @{1} on OnlyMen"
+msgstr "@{1} {0} c. listája az OnlyMenen"
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
 #: src/components/InterestTabs.tsx:333
@@ -119,7 +119,7 @@ msgstr "{0, plural, one {# nap} other {# nap}}"
 
 #. placeholder {0}: profile.followersCount
 #: src/screens/Atmosphere/components/AppCard/AppCardParts.tsx:114
-msgid "{0, plural, one {# follower on Bluesky} other {# followers on Bluesky}}"
+msgid "{0, plural, one {# follower on OnlyMen} other {# followers on OnlyMen}}"
 msgstr ""
 
 #. placeholder {0}: knownFollowers.count
@@ -276,7 +276,7 @@ msgstr "Megszegett {0, plural, one {szabály} other {szabályok}}:"
 #. Number of users (always at least 25) who have joined Bluesky using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
-msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
+msgid "{0, plural, other {# people have}} joined OnlyMen via this Starter Pack!"
 msgstr "{0, plural, other {#}} személy regisztrált ezzel a kezdőcsomaggal!"
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
@@ -1028,20 +1028,20 @@ msgid "{position}/{total}"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "{profileName} {timeAgoString} csatlakozott a Blueskyhoz"
+msgid "{profileName} joined OnlyMen {timeAgoString} ago"
+msgstr "{profileName} {timeAgoString} csatlakozott az OnlyMenhez"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
-msgid "{profileName} joined Bluesky just now"
-msgstr "{profileName} épp most csatlakozott a Blueskyhoz"
+msgid "{profileName} joined OnlyMen just now"
+msgstr "{profileName} épp most csatlakozott az OnlyMenhez"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
-msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "{profileName} {timeAgoString} csatlakozott a Blueskyhoz egy kezdőcsomag igénybevételével"
+msgid "{profileName} joined OnlyMen using a Starter Pack {timeAgoString} ago"
+msgstr "{profileName} {timeAgoString} csatlakozott az OnlyMenhez egy kezdőcsomag igénybevételével"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
-msgid "{profileName} joined Bluesky using a Starter Pack just now"
-msgstr "{profileName} épp most csatlakozott a Blueskyhoz egy kezdőcsomag igénybevételével"
+msgid "{profileName} joined OnlyMen using a Starter Pack just now"
+msgstr "{profileName} épp most csatlakozott az OnlyMenhez egy kezdőcsomag igénybevételével"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1114,8 +1114,8 @@ msgstr "{userName} hitelesítései"
 #. Prefilled subject line when sharing a profile to email or Reddit
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:613
-msgid "@{0} on Bluesky"
-msgstr "@{0} a Blueskyon"
+msgid "@{0} on OnlyMen"
+msgstr "@{0} az OnlyMenen"
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
 msgid "@{displayedHandle}"
@@ -1324,8 +1324,8 @@ msgstr "<0>{displayName}</0><1/><2> vett fel Téged</2>"
 
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
-msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<0>Jelentkezz be</0><1> vagy </1><2>regisztrálj</2><3>, </3><4>ha szeretnél a Blueskyon híreket, sport- és politikai bejegyzéseket, vagy bármi mást keresni!</4>"
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on OnlyMen.</4>"
+msgstr "<0>Jelentkezz be</0><1> vagy </1><2>regisztrálj</2><3>, </3><4>ha szeretnél az OnlyMenen híreket, sport- és politikai bejegyzéseket, vagy bármi mást keresni!</4>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
@@ -1364,8 +1364,8 @@ msgid "7 days"
 msgstr "7 napig"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
-msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr "A Bluesky néhány hírfolyamát ábrázoló illusztráció. Az alábbi hírfolyamok vannak megjelenítve: News, Booksky, Game Dev, Blacksky és Fountain Pens"
+msgid "A collection of popular feeds you can find on OnlyMen, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
+msgstr "Az OnlyMen néhány hírfolyamát ábrázoló illusztráció. Az alábbi hírfolyamok vannak megjelenítve: News, Booksky, Game Dev, Blacksky és Fountain Pens"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1451,8 +1451,8 @@ msgstr "Válasz egy olyan üzenetre, amely a csatlakozásod előttről származi
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
-msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "@esb.lol bejegyzése, amelyen látszik, hogy a felhasználó épp élő adást közvetít. Az angol nyelvű bejegyzés lefordított szövege: „Üdv! Épp a Twitchen élőzöm és a Bluesky legújabb funkcióját próbálom ki!”"
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing OnlyMen's latest feature too!\""
+msgstr "@esb.lol bejegyzése, amelyen látszik, hogy a felhasználó épp élő adást közvetít. Az angol nyelvű bejegyzés lefordított szövege: „Üdv! Épp a Twitchen élőzöm és az OnlyMen legújabb funkcióját próbálom ki!”"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1465,8 +1465,8 @@ msgstr "Képernyőkép egy felhasználói profilról, amelyen egy harang ikon l�
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
-msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr "A bejegyzésíró felületet ábrázoló képernyőkép, amelyen egy új, „Piszkozatok” feliratú gomb található, szivárványos tűzijátékok mellett. A szövegmezőben – magyarra fordítva – a következő szöveg olvasható: „Hallottátok már? A Blueskyon mostantól piszkozatokat is lehet menteni!!!”."
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? OnlyMen has drafts now!!!\"."
+msgstr "A bejegyzésíró felületet ábrázoló képernyőkép, amelyen egy új, „Piszkozatok” feliratú gomb található, szivárványos tűzijátékok mellett. A szövegmezőben – magyarra fordítva – a következő szöveg olvasható: „Hallottátok már? Az OnlyMenen mostantól piszkozatokat is lehet menteni!!!”."
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1657,8 +1657,8 @@ msgid "Account unmuted"
 msgstr "Fiók némítása feloldva"
 
 #: src/components/verification/VerifierDialog.tsx:101
-msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "Másokat hitelesíteni csak a <0><1/></0> recés pipával rendelkező fiókok képesek. Ezeket a megbízható hitelesítőket a Bluesky jelöli ki."
+msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by OnlyMen."
+msgstr "Másokat hitelesíteni csak a <0><1/></0> recés pipával rendelkező fiókok képesek. Ezeket a megbízható hitelesítőket az OnlyMen jelöli ki."
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
@@ -1962,7 +1962,7 @@ msgstr "Felnőtt tartalom"
 
 #: src/screens/Moderation/index.tsx:465
 msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
-msgstr "A felnőtt tartalmakat csak böngészőből, a <0>bsky.app</0> honlapon engedélyezheted."
+msgstr "A felnőtt tartalmakat csak böngészőből, a <0>onlymen.gay</0> honlapon engedélyezheted."
 
 #: src/components/moderation/LabelPreference.tsx:252
 msgid "Adult content is disabled."
@@ -2249,21 +2249,21 @@ msgstr "Hiba történt. {0}"
 
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
-msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "Egy telefonkönyvből a Bluesky alkalmazásba áramló profilképeket ábrázoló kép"
+msgid "An illustration depicting user avatars flowing from a contact book into the OnlyMen app"
+msgstr "Egy telefonkönyvből az OnlyMen alkalmazásba áramló profilképeket ábrázoló kép"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "Illusztráció, amely számos Bluesky-bejegyzést ábrázol megosztási-, kedvelési- és hozzászólási ikonok között"
+msgid "An illustration of several OnlyMen posts alongside repost, like, and comment icons"
+msgstr "Illusztráció, amely számos OnlyMen-bejegyzést ábrázol megosztási-, kedvelési- és hozzászólási ikonok között"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
-msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "A Bluesky alkalmazás egy mobiltelefon képernyőjén, amelyből egy meghívót tartalmazó papírrepülő száll ki"
+msgid "An illustration of the OnlyMen app with a paper airplane flying out of it, representing inviting friends"
+msgstr "Az OnlyMen alkalmazás egy mobiltelefon képernyőjén, amelyből egy meghívót tartalmazó papírrepülő száll ki"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
-msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "A megbízható hitelesítőket a Bluesky jelöli ki, akik ezután képesek más személyeket hitelesíteni."
+msgid "An illustration showing that OnlyMen selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
+msgstr "A megbízható hitelesítőket az OnlyMen jelöli ki, akik ezután képesek más személyeket hitelesíteni."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2292,11 +2292,11 @@ msgid "An issue occurred, please try again."
 msgstr "Hiba történt. Próbáld újra."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
-msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "Egy kék pipával rendelkező felhasználó, az iPhone-os Bluesky alkalmazásban megjelenítve."
+msgid "An mockup of a iPhone showing the OnlyMen app open to the profile of a verified user with a blue checkmark next to their display name."
+msgstr "Egy kék pipával rendelkező felhasználó, az iPhone-os OnlyMen alkalmazásban megjelenítve."
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:51
-msgid "An open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgid "An open network of connected apps. OnlyMen is one of them, so you’re already part of it!"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
@@ -2329,8 +2329,8 @@ msgid "Announcement"
 msgstr "Közlemény"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
-msgid "Announcing verification on Bluesky"
-msgstr "Hitelesítés a Blueskyon"
+msgid "Announcing verification on OnlyMen"
+msgstr "Hitelesítés az OnlyMenen"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -3021,83 +3021,83 @@ msgstr "bloomscrolling booksky"
 #: src/components/dialogs/ServerInput.tsx:144
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:553
-msgid "Bluesky"
-msgstr "Bluesky"
+msgid "OnlyMen"
+msgstr "OnlyMen"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
-msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "A Bluesky nem tudja megerősíteni a létrehozás dátumát."
+msgid "OnlyMen cannot confirm the authenticity of the claimed date."
+msgstr "Az OnlyMen nem tudja megerősíteni a létrehozás dátumát."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Klasszikus Bluesky"
+msgstr "Klasszikus OnlyMen"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
-msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "A Bluesky segít felkutatni az ismerőseidet! Minden importált névjegyedből képesek vagyunk létrehozni egy titkosított kivonatot – egyfajta digitális ujjlenyomatot – majd megkeresni az adatbázisban már szereplő kivonatokat."
+msgid "OnlyMen helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgstr "Az OnlyMen segít felkutatni az ismerőseidet! Minden importált névjegyedből képesek vagyunk létrehozni egy titkosított kivonatot – egyfajta digitális ujjlenyomatot – majd megkeresni az adatbázisban már szereplő kivonatokat."
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
-msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "A Bluesky egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha fejlesztő vagy, saját kiszolgálót is üzemeltethetsz."
+msgid "OnlyMen is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
+msgstr "Az OnlyMen egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha fejlesztő vagy, saját kiszolgálót is üzemeltethetsz."
 
 #: src/components/dialogs/ServerInput.tsx:162
-msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "A Bluesky egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha kezdő felhasználó vagy, akkor az alapértelmezett Bluesky Social lehetőséget javasoljuk."
+msgid "OnlyMen is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default OnlyMen option."
+msgstr "Az OnlyMen egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha kezdő felhasználó vagy, akkor az alapértelmezett OnlyMen lehetőséget javasoljuk."
 
 #: src/components/ProgressGuide/List.tsx:115
-msgid "Bluesky is better with friends!"
-msgstr "A Bluesky ismerősökkel még jobb!"
+msgid "OnlyMen is better with friends!"
+msgstr "Az OnlyMen ismerősökkel még jobb!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Bluesky is more fun with friends"
-msgstr "A Bluesky ismerősökkel még mókásabb"
+msgid "OnlyMen is more fun with friends"
+msgstr "Az OnlyMen ismerősökkel még mókásabb"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
-msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "A Bluesky ismerősökkel még mókásabb! Importáld a névjegyeidet, hogy könnyebben megtalálhasd a barátaidat!"
+msgid "OnlyMen is more fun with friends! Import your contacts to see who’s already here."
+msgstr "Az OnlyMen ismerősökkel még mókásabb! Importáld a névjegyeidet, hogy könnyebben megtalálhasd a barátaidat!"
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
-msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "A Bluesky ismerősökkel még mókásabb. Szeretnél meghívni valakit? <0/>"
+msgid "OnlyMen is more fun with friends. Do you want to invite some of yours? <0/>"
+msgstr "Az OnlyMen ismerősökkel még mókásabb. Szeretnél meghívni valakit? <0/>"
 
 #: src/screens/ModerationInbox/Notice.tsx:94
 #: src/screens/ModerationInbox/Report.tsx:73
-msgid "Bluesky Moderation Service"
-msgstr "Bluesky-moderálásiszolgáltatás"
+msgid "OnlyMen Moderation Service"
+msgstr "OnlyMen-moderálásiszolgáltatás"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:109
-msgid "Bluesky needs camera access to scan QR codes from other profiles."
-msgstr "A Blueskynak kamera-hozzáférésre van szüksége QR-kódok beolvasásához."
+msgid "OnlyMen needs camera access to scan QR codes from other profiles."
+msgstr "Az OnlyMennek kamera-hozzáférésre van szüksége QR-kódok beolvasásához."
 
 #: src/screens/Takendown.tsx:214
-msgid "Bluesky Social Terms of Service"
-msgstr "A Bluesky felhasználási feltételei"
+msgid "OnlyMen Terms of Service"
+msgstr "Az OnlyMen felhasználási feltételei"
 
 #: src/screens/Settings/FindContactsSettings.tsx:582
-msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "A Bluesky titkosítva tárolja a névjegyeidet. Ha törölsz egy névjegyet, akkor a Bluesky ugyancsak azonnal törli azt."
+msgid "OnlyMen stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgstr "Az OnlyMen titkosítva tárolja a névjegyeidet. Ha törölsz egy névjegyet, akkor az OnlyMen ugyancsak azonnal törli azt."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
-msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "A Bluesky egy javasolt felhasználócsoportot fog kijelölni a hálózatodon."
+msgid "OnlyMen will choose a set of recommended accounts from people in your network."
+msgstr "Az OnlyMen egy javasolt felhasználócsoportot fog kijelölni a hálózatodon."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
-msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "A Bluesky nem fogja megjeleníteni a fiókod tartalmat kijelentkezett felhasználók számára és más alkalmazásokat is megkér erre, de lehetséges, hogy ezt azok nem fogják tiszteletben tartani. Ettől a fiókod nem lesz privát."
+msgid "OnlyMen will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgstr "Az OnlyMen nem fogja megjeleníteni a fiókod tartalmat kijelentkezett felhasználók számára és más alkalmazásokat is megkér erre, de lehetséges, hogy ezt azok nem fogják tiszteletben tartani. Ettől a fiókod nem lesz privát."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
-msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "A Bluesky mostantól hitelesíti a jelentős és megbízható fiókokat."
+msgid "OnlyMen will proactively verify notable and authentic accounts."
+msgstr "Az OnlyMen mostantól hitelesíti a jelentős és megbízható fiókokat."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "OnlyMen+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Bluesky+-ikonok"
+msgstr "OnlyMen+-ikonok"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -3113,7 +3113,7 @@ msgstr "Könyvek"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:214
 msgid "Breaking site rules"
-msgstr "A Bluesky szabályzatának megszegése"
+msgstr "Az OnlyMen szabályzatának megszegése"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:194
 msgid "Bring up to 50 friends together in one chat."
@@ -4003,7 +4003,7 @@ msgstr "Közösségi irányelvek"
 
 #: src/screens/Onboarding/StepFinished/index.tsx:335
 msgid "Complete onboarding and start using your account"
-msgstr "Regisztrációs varázsló befejezése és a Bluesky használatának megkezdése"
+msgstr "Regisztrációs varázsló befejezése és az OnlyMen használatának megkezdése"
 
 #: src/screens/Signup/index.tsx:195
 msgid "Complete the challenge"
@@ -4771,7 +4771,7 @@ msgid "Customization options"
 msgstr "Testreszabás"
 
 #: src/screens/Onboarding/Layout.tsx:126
-msgid "Customizes your Bluesky experience"
+msgid "Customizes your OnlyMen experience"
 msgstr "A Bluseky-élményed testreszabása"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
@@ -5277,8 +5277,8 @@ msgid "Download"
 msgstr "Letöltés"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
-msgid "Download Bluesky"
-msgstr "A Bluesky letöltése"
+msgid "Download OnlyMen"
+msgstr "Az OnlyMen letöltése"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -5323,8 +5323,8 @@ msgid "Drop to add images"
 msgstr "A csatoláshoz húzd ide a képet."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
-msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "Helyi törvények miatt a Bluesky bizonyos funkciói jelenleg korlátozás alatt állnak, amíg be nem bizonyítod, hogy felnőtt vagy."
+msgid "Due to laws in your region, certain features on OnlyMen are currently restricted until you're able to verify you're an adult."
+msgstr "Helyi törvények miatt az OnlyMen bizonyos funkciói jelenleg korlátozás alatt állnak, amíg be nem bizonyítod, hogy felnőtt vagy."
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6560,8 +6560,8 @@ msgid "Find people you know"
 msgstr "Ismerősök felkutatása"
 
 #: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Bluesky"
-msgstr "Bejegyzések, felhasználók és hírfolyamok felfedezése a Blueskyon"
+msgid "Find posts, users, and feeds on OnlyMen"
+msgstr "Bejegyzések, felhasználók és hírfolyamok felfedezése az OnlyMenen"
 
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
@@ -6573,8 +6573,8 @@ msgstr "Ismerősök felkutatása"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
-msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr "A Bluesky – a telefonszámod hitelesítése után – képes segíteni az ismerőseid felkutatásában, a készülékeden és az adatbázisunkban található névjegyek összehasonlításával. A folyamat végén Te döntheted el, hogy kiket kívánsz bejelölni. <0>További információ</0>"
+msgid "Find your friends on OnlyMen by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgstr "Az OnlyMen – a telefonszámod hitelesítése után – képes segíteni az ismerőseid felkutatásában, a készülékeden és az adatbázisunkban található névjegyek összehasonlításával. A folyamat végén Te döntheted el, hogy kiket kívánsz bejelölni. <0>További információ</0>"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6861,8 +6861,8 @@ msgstr "Elfelejtett jelszó"
 
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
-msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr "Négy szövegbuborék, amelyek egy csoportbeszélgetést szimbolizálnak. Első üzenet: „Hallottátok? A Blueskyon már csoportbeszélgetések is vannak!” Második üzenet: „azta, na ne mondd!” Harmadik üzenet: „Nahát! 50-en is összejöhetünk!” Negyedik üzenet: „Még meghívókat is küldhetünk!”"
+msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? OnlyMen has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgstr "Négy szövegbuborék, amelyek egy csoportbeszélgetést szimbolizálnak. Első üzenet: „Hallottátok? Az OnlyMenen már csoportbeszélgetések is vannak!” Második üzenet: „azta, na ne mondd!” Harmadik üzenet: „Nahát! 50-en is összejöhetünk!” Negyedik üzenet: „Még meghívókat is küldhetünk!”"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -7392,8 +7392,8 @@ msgid "he/him"
 msgstr "he/him"
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
-msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "A visszaélések elkerülése érdekében a Bluesky 7 napig megtartja, majd törli ezeket az adatokat"
+msgid "Held by OnlyMen for 7 days to prevent abuse, then deleted"
+msgstr "A visszaélések elkerülése érdekében az OnlyMen 7 napig megtartja, majd törli ezeket az adatokat"
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7601,8 +7601,8 @@ msgid "Hosting provider: {0}"
 msgstr "Tárhelyszolgáltató: {0}"
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Bluesky"
-msgstr "Tárhelyszolgáltató: Bluesky"
+msgid "Hosting provider: OnlyMen"
+msgstr "Tárhelyszolgáltató: OnlyMen"
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7622,8 +7622,8 @@ msgid "Human trafficking"
 msgstr "Embercsempészet"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
-msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "Beleegyezem abba, hogy a Bluesky ismerősfelkutatás céljából felhasználja a névjegyeimből előállított titkosított kivonatokat, és hogy ezeket az adatokat későbbi ismerősfelkutatásokhoz is megtartsa, amíg ezt az engedélyt vissza nem vonom."
+msgid "I consent to OnlyMen using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgstr "Beleegyezem abba, hogy az OnlyMen ismerősfelkutatás céljából felhasználja a névjegyeimből előállított titkosított kivonatokat, és hogy ezeket az adatokat későbbi ismerősfelkutatásokhoz is megtartsa, amíg ezt az engedélyt vissza nem vonom."
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7641,8 +7641,8 @@ msgstr "Értettem"
 
 #. placeholder {0}: currentAccount.handle
 #: src/components/contacts/screens/ViewMatches.tsx:586
-msgid "I'm on Bluesky as {0} - come find me! https://bsky.app/download"
-msgstr "A Blueskyon {0} néven találhatsz meg. Csatlakozz Te is! https://bsky.app/download"
+msgid "I'm on OnlyMen as {0} - come find me! https://onlymen.gay"
+msgstr "Az OnlyMenen {0} néven találhatsz meg. Csatlakozz Te is! https://onlymen.gay"
 
 #: src/components/Lightbox/Lightbox.web.tsx:252
 msgid "If alt text is long, toggles alt text expanded state"
@@ -8015,8 +8015,8 @@ msgid "Invite"
 msgstr "Meghívás"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
-msgid "Invite {name} to join Bluesky"
-msgstr "{name} meghívása a Blueskyra"
+msgid "Invite {name} to join OnlyMen"
+msgstr "{name} meghívása az OnlyMenre"
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -8096,7 +8096,7 @@ msgstr "Olyan, mint egy meghívó, csak személyesebb"
 
 #: src/components/contacts/components/InviteInfo.tsx:47
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
-msgstr "Úgy tűnik, hogy még nem minden névjegyed regisztrált a Blueskyra vagy ily módon nem próbálták megkeresni az ismerőseiket. Ha szeretnéd, akkor meghívhatod őket egy személyre szabható üzenettel."
+msgstr "Úgy tűnik, hogy még nem minden névjegyed regisztrált az OnlyMenre vagy ily módon nem próbálták megkeresni az ismerőseiket. Ha szeretnéd, akkor meghívhatod őket egy személyre szabható üzenettel."
 
 #: src/screens/Signup/StepInfo/index.tsx:388
 msgid "It's correct"
@@ -8130,8 +8130,8 @@ msgstr "Csatlakozás"
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
 #: src/screens/StarterPack/StarterPackScreen.tsx:468
 #: src/screens/StarterPack/StarterPackScreen.tsx:478
-msgid "Join Bluesky"
-msgstr "Csatlakozz a Blueskyhoz!"
+msgid "Join OnlyMen"
+msgstr "Csatlakozz az OnlyMenhez!"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:465
@@ -8286,8 +8286,8 @@ msgid "Learn more about age assurance"
 msgstr "További információ az életkor-igazolásról"
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
-msgid "Learn more about Bluesky"
-msgstr "További információ a Blueskyról"
+msgid "Learn more about OnlyMen"
+msgstr "További információ az OnlyMenről"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -8326,13 +8326,13 @@ msgstr "További információ erről a figyelmeztetésről"
 #: src/components/verification/VerificationsDialog.tsx:154
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
-msgid "Learn more about verification on Bluesky"
-msgstr "További információ a Blueskyos hitelesítésől"
+msgid "Learn more about verification on OnlyMen"
+msgstr "További információ az OnlyMenes hitelesítésől"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
-msgid "Learn more about what is public on Bluesky."
-msgstr "További információ a Bluesky-tartalmak nyilvánosságáról."
+msgid "Learn more about what is public on OnlyMen."
+msgstr "További információ az OnlyMen-tartalmak nyilvánosságáról."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8395,8 +8395,8 @@ msgstr "Csoportbeszélgetés elhagyása"
 
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
-msgid "Leaving Bluesky"
-msgstr "A Bluesky elhagyása"
+msgid "Leaving OnlyMen"
+msgstr "Az OnlyMen elhagyása"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -9647,8 +9647,8 @@ msgid "New Starter Pack"
 msgstr "Új kezdőcsomag"
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "Meg nem ismered a Blueskyt? <0>Regisztrálj</0>!"
+msgid "New to OnlyMen? <0>Sign up</0>"
+msgstr "Meg nem ismered az OnlyMent? <0>Regisztrálj</0>!"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
@@ -9717,8 +9717,8 @@ msgid "No actions match this filter"
 msgstr "Nincsenek találatok erre a szűrőre"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
-msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "Ilyen egy közösségi oldal hirdetések, magánéletsértő nyomonkövetés és visszarángatás nélkül. A Bluesky tiszteletben tartja az idődet és a figyelmedet."
+msgid "No ads, no invasive tracking, no engagement traps. OnlyMen respects your time and attention."
+msgstr "Ilyen egy közösségi oldal hirdetések, magánéletsértő nyomonkövetés és visszarángatás nélkül. Az OnlyMen tiszteletben tartja az idődet és a figyelmedet."
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -10059,8 +10059,8 @@ msgid "Note about sharing"
 msgstr "Korlátozott láthatóság"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
-msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "Megjegyzés: A Bluesky az Atmosphere nyílt, nyilvános hálózatának részét képezi. Ezek a beállítások korlátozott láthatóságúnak jelölik meg a fiókod tartalmát, de más alkalmazásoktól nem tudják elvárni a tiszteletben tartását, ezáltal a nyilvános tartalmaid megjelenhetnek más felületeken."
+msgid "Note: OnlyMen is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgstr "Megjegyzés: Az OnlyMen az Atmosphere nyílt, nyilvános hálózatának részét képezi. Ezek a beállítások korlátozott láthatóságúnak jelölik meg a fiókod tartalmát, de más alkalmazásoktól nem tudják elvárni a tiszteletben tartását, ezáltal a nyilvános tartalmaid megjelenhetnek más felületeken."
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:193
 msgid "Note: This post is only visible to logged-in users."
@@ -10174,12 +10174,12 @@ msgid "on <0>{0}</0>"
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "A lehetőség engedélyezésével a Bluesky csak a Téged követő személyeknek fogja megjeleníteni a bejegyzéseidet a Felfedezés hírfolyamban. Lehetséges, hogy ezt a beállítást más alkalmazások is figyelembe veszik a saját algoritmusalapú ajánlórendszereikben."
+msgid "On OnlyMen, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgstr "A lehetőség engedélyezésével az OnlyMen csak a Téged követő személyeknek fogja megjeleníteni a bejegyzéseidet a Felfedezés hírfolyamban. Lehetséges, hogy ezt a beállítást más alkalmazások is figyelembe veszik a saját algoritmusalapú ajánlórendszereikben."
 
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
-msgstr "a <0><1/></0> Blueskyon"
+msgstr "a <0><1/></0> OnlyMenen"
 
 #: src/screens/Settings/Settings.tsx:420
 msgid "Onboarding reset"
@@ -10520,8 +10520,8 @@ msgstr "Csoportbeszélgetés megnyitása"
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
-msgid "Opens {0} outside Bluesky"
-msgstr "A(z) {0} megnyitása és a Bluesky elhagyása"
+msgid "Opens {0} outside OnlyMen"
+msgstr "A(z) {0} megnyitása és az OnlyMen elhagyása"
 
 #: src/view/shell/desktop/Feeds.tsx:188
 msgid "Opens {displayName} feed"
@@ -10587,13 +10587,13 @@ msgstr "A készülék galériájának megnyitása. A bejegyzéshez legfeljebb {M
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
-msgid "Opens flow to create a new Bluesky account"
+msgid "Opens flow to create a new OnlyMen account"
 msgstr "Regisztrációs varázsló indítása"
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
-msgid "Opens flow to sign in to your existing Bluesky account"
+msgid "Opens flow to sign in to your existing OnlyMen account"
 msgstr "Bejelentkezési varázsló megnyitása"
 
 #: src/components/images/Gallery/index.tsx:305
@@ -10768,8 +10768,8 @@ msgid "Our moderation team has received your report."
 msgstr "Megkaptuk a jelentésedet."
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
-msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr "A fiókod ellen jelentések érkeztek, és miután a moderátoraink felülvizsgálták őket, úgy döntöttek, hogy megfosztanak a csevegési jogosultságoktól a Blueskyon."
+msgid "Our moderators have reviewed reports and decided to disable your access to chats on OnlyMen."
+msgstr "A fiókod ellen jelentések érkeztek, és miután a moderátoraink felülvizsgálták őket, úgy döntöttek, hogy megfosztanak a csevegési jogosultságoktól az OnlyMenen."
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -11048,8 +11048,8 @@ msgid "Please choose your password."
 msgstr "Válassz egy jelszót."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
-msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "Kérjük, kattints a tőlünk kapott e-mailben található hivatkozásra a címed visszaigazolásához. Ez fontos, ha továbbra is használni kívánod a Bluesky összes funkcióját."
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of OnlyMen."
+msgstr "Kérjük, kattints a tőlünk kapott e-mailben található hivatkozásra a címed visszaigazolásához. Ez fontos, ha továbbra is használni kívánod az OnlyMen összes funkcióját."
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -11180,8 +11180,8 @@ msgid "Please submit your report through the Report non-consensual intimate imag
 msgstr "Ezt a jelentést a „Beleegyezés nélkül kibocsátott, intim területeket ábrázoló képek jelentése” c. űrlapon lehet jelenteni (angol nyelven)."
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
-msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "A QR-kódolvasáshoz a mobiltelefonos Bluesky alkalmazás szükséges."
+msgid "Please use the OnlyMen mobile app to scan a QR code."
+msgstr "A QR-kódolvasáshoz a mobiltelefonos OnlyMen alkalmazás szükséges."
 
 #: src/screens/Settings/FindContactsSettings.tsx:113
 msgid "Please use the native app to import your contacts."
@@ -11297,8 +11297,8 @@ msgstr "@{0} bejegyzése"
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:77
-msgid "Post by @{0} on Bluesky"
-msgstr "@{0} bejegyzése a Blueskyon"
+msgid "Post by @{0} on OnlyMen"
+msgstr "@{0} bejegyzése az OnlyMenen"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
 msgctxt "toast"
@@ -11336,8 +11336,8 @@ msgid "Post Interaction Settings"
 msgstr "Kapcsolatbalépési beállítások"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Bluesky or share anywhere."
-msgstr "Oszd meg a Blueskyon vagy bárhol máshol!"
+msgid "Post it to OnlyMen or share anywhere."
+msgstr "Oszd meg az OnlyMenen vagy bárhol máshol!"
 
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
@@ -11360,8 +11360,8 @@ msgid "Post pinned"
 msgstr "Bejegyzés kitűzve"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
-msgid "Post to Bluesky"
-msgstr "Megosztás a Blueskyon"
+msgid "Post to OnlyMen"
+msgstr "Megosztás az OnlyMenen"
 
 #. Include search results with or without replies
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
@@ -11770,17 +11770,17 @@ msgstr "A felhasználási feltételek megtekintése"
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "A Bluesky blog megnyitása (angolul)"
+msgstr "Az OnlyMen blog megnyitása (angolul)"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
-msgid "Read the Bluesky Privacy Policy"
-msgstr "A Bluesky adatvédelmi irányelveinek megtekintése"
+msgid "Read the OnlyMen Privacy Policy"
+msgstr "Az OnlyMen adatvédelmi irányelveinek megtekintése"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
-msgid "Read the Bluesky Terms of Service"
-msgstr "A Bluesky felhasználói feltételeinek megtekintése"
+msgid "Read the OnlyMen Terms of Service"
+msgstr "Az OnlyMen felhasználói feltételeinek megtekintése"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -13107,7 +13107,7 @@ msgstr "Láthatóvá teszi a bejegyzéseid megtekintéseinek számát."
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr "Állások a Blueskynál"
+msgstr "Állások az OnlyMennél"
 
 #: src/components/FeedInterstitials.tsx:496
 #: src/components/FeedInterstitials.tsx:555
@@ -13628,8 +13628,8 @@ msgid "Share this Starter Pack"
 msgstr "Kezdőcsomag továbbítása"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
-msgid "Share this Starter Pack and help people join your community on Bluesky."
-msgstr "Oszd meg ezt a kezdőcsomagot, hogy mások is csatlakozhassanak a Blueskyos közösségedhez!"
+msgid "Share this Starter Pack and help people join your community on OnlyMen."
+msgstr "Oszd meg ezt a kezdőcsomagot, hogy mások is csatlakozhassanak az OnlyMenes közösségedhez!"
 
 #: src/components/ShareDialog/ShareRow.tsx:309
 msgid "Share to {label}"
@@ -13922,8 +13922,8 @@ msgid "Sign in to account that is not listed"
 msgstr "Bejelentkezés egy másik felhasználói fiókba"
 
 #: src/components/dialogs/Signin.tsx:47
-msgid "Sign in to Bluesky or create a new account"
-msgstr "Jelentkezz be vagy hozz létre egy Bluesky-fiókot."
+msgid "Sign in to OnlyMen or create a new account"
+msgstr "Jelentkezz be vagy hozz létre egy OnlyMen-fiókot."
 
 #: src/screens/Messages/JoinRequest.tsx:219
 msgid "Sign in to request access to this group chat."
@@ -14369,7 +14369,7 @@ msgid "Storybook"
 msgstr "Mesekönyv"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
-msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgid "Streaming on Twitch? Set your live status on OnlyMen to add a badge to your avatar. Tapping it takes people straight to your stream."
 msgstr "Szoktál a Twitchen közvetíteni? Ha igen, akkor lehetőséged van az élő állapotodat a blueskyos profilodon is megjeleníteni. A jelvényre koppintva egy felhasználó megnyithatja az élő adásodat."
 
 #: src/components/Gallery/Storybook.tsx:370
@@ -14622,8 +14622,8 @@ msgid "Tall card"
 msgstr "Magas kártya"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
-msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
-msgstr "Koppints az alábbi gombra, hogy hozzáférést biztosíts a Blueskynak a hozzávetőleges GPS-es tartózkodási helyedhez. Ezzel az információval automatikusan és pontosan meghatározhatjuk a régiódban megjeleníthető tartalmakat és beállításokat."
+msgid "Tap below to allow OnlyMen to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgstr "Koppints az alábbi gombra, hogy hozzáférést biztosíts az OnlyMennek a hozzávetőleges GPS-es tartózkodási helyedhez. Ezzel az információval automatikusan és pontosan meghatározhatjuk a régiódban megjeleníthető tartalmakat és beállításokat."
 
 #: src/components/dms/MessageItem.tsx:697
 msgid "Tap for details"
@@ -14646,8 +14646,8 @@ msgid "Tap here to update your location with GPS."
 msgstr "Koppints ide a GPS-es ellenőrzéshez."
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
-msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "A Blueskyt érintő változtatások megértésének jelzéséhez és elfogadásához koppints ide"
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using OnlyMen"
+msgstr "Az OnlyMent érintő változtatások megértésének jelzéséhez és elfogadásához koppints ide"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14785,12 +14785,12 @@ msgid "Thank you for your feedback! It has been sent to the feed operator."
 msgstr "Köszönjük! A hírfolyam üzemeltetője megkapta a visszajelzést."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
-msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
-msgstr "Köszönjük, hogy segítettél a Bluesky biztonságának megőrzésében! Ez a bejegyzés megszegte a <0>közösségi irányelveket</0>."
+msgid "Thanks for helping keep OnlyMen safe. This post violated our <0>Community Guidelines</0>."
+msgstr "Köszönjük, hogy segítettél az OnlyMen biztonságának megőrzésében! Ez a bejegyzés megszegte a <0>közösségi irányelveket</0>."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
-msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr "Köszönjük, hogy segítettél a Bluesky biztonságának megőrzésében! Átvizsgáltuk a jelentést és megtettük a szükséges lépéseket. <0>A közösségi irányelvek megtekintése</0>."
+msgid "Thanks for helping keep OnlyMen safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgstr "Köszönjük, hogy segítettél az OnlyMen biztonságának megőrzésében! Átvizsgáltuk a jelentést és megtettük a szükséges lépéseket. <0>A közösségi irányelvek megtekintése</0>."
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
 msgid "Thanks for your feedback!"
@@ -14891,11 +14891,11 @@ msgstr "A válaszlánc szerzője elrejtette ezt a választ."
 
 #: src/components/dialogs/BirthDateSettings.tsx:169
 msgid "The birthdate you've entered means you are under 18 years old. Certain content and features may be unavailable to you."
-msgstr "A megadott születési dátum szerint még nem vagy felnőttkorú. Ez azt jelenti, hogy a Bluesky bizonyos tartalmai és funkciói nem lesznek elérhetőek Számodra."
+msgstr "A megadott születési dátum szerint még nem vagy felnőttkorú. Ez azt jelenti, hogy az OnlyMen bizonyos tartalmai és funkciói nem lesznek elérhetőek Számodra."
 
 #: src/screens/Moderation/index.tsx:468
-msgid "The Bluesky web application"
-msgstr "A Bluesky webalkalmazás"
+msgid "The OnlyMen web application"
+msgstr "Az OnlyMen webalkalmazás"
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14922,8 +14922,8 @@ msgid "The Discover feed now knows what you like"
 msgstr "A Felfedezés hírfolyam olyan tartalmakat jelenít meg, amelyek tetszhetnek Neked"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
-msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "Az alkalmazás jobb. Töltsd le a Blueskyt és onnan folytatjuk, ahol abbahagytad!"
+msgid "The experience is better in the app. Download OnlyMen now and we'll pick back up where you left off."
+msgstr "Az alkalmazás jobb. Töltsd le az OnlyMent és onnan folytatjuk, ahol abbahagytad!"
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -15161,8 +15161,8 @@ msgid "There was an unexpected issue in the application. Please let us know if t
 msgstr "Váratlan alkalmazáshiba történt. Kérjük jelentsd!"
 
 #: src/screens/SignupQueued.tsx:148
-msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Jelenleg rengeteg új felhasználó csatlakozik a Blueskyhoz. A fiókodat aktiválni fogjuk, amint tudjuk!"
+msgid "There's been a rush of new users to OnlyMen! We'll activate your account as soon as we can."
+msgstr "Jelenleg rengeteg új felhasználó csatlakozik az OnlyMenhez. A fiókodat aktiválni fogjuk, amint tudjuk!"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -15252,8 +15252,8 @@ msgstr "A fellebbezés címzettje: <0>{sourceName}</0>."
 
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
-msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr "Ez a fellebbezés a Bluesky moderálási szolgáltatásához lesz elküldve."
+msgid "This appeal will be sent to OnlyMen's moderation service."
+msgstr "Ez a fellebbezés az OnlyMen moderálási szolgáltatásához lesz elküldve."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
@@ -15261,8 +15261,8 @@ msgid "This author has chosen to make their posts visible only to people who are
 msgstr "Ez a szerző csak a bejelentkezett felhasználók számára kívánja megtekinthetővé tenni a bejegyzéseit."
 
 #: src/screens/Profile/components/GermButton.tsx:284
-msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "Ezzel a gombbal mások megnyithatják a Germ DM-profilodat üzenetküldés céljából. Az elérhetőség láthatósága a Germ DM-alkalmazásban kezelheő. Ha szét kívánod választani a Bluesky- és Germ DM-fiókjaidat, azt az alábbi gombbal teheted meg."
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your OnlyMen account from Germ DM altogether by clicking the button below."
+msgstr "Ezzel a gombbal mások megnyithatják a Germ DM-profilodat üzenetküldés céljából. Az elérhetőség láthatósága a Germ DM-alkalmazásban kezelheő. Ha szét kívánod választani az OnlyMen- és Germ DM-fiókjaidat, azt az alábbi gombbal teheted meg."
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -15326,7 +15326,7 @@ msgid "This content is not available because one of the users involved has block
 msgstr "Ez a tartalom jelenleg nem elérhető, mert az egyik kapcsolódó felhasználó letiltotta a másikat."
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
-msgid "This content is not viewable without a Bluesky account."
+msgid "This content is not viewable without an OnlyMen account."
 msgstr "Ezt a tartalmat bejelentkezés nélkül nem tekintheted meg."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
@@ -15439,7 +15439,7 @@ msgid "This labeler hasn't declared what labels it publishes, and may not be act
 msgstr "Ez a feljegyző nem jelentette ki a feljegyzési kategóriáit, ezért lehet, hogy nem aktív."
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
-msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
+msgid "This link can’t be added. It goes to a site that’s blocked on OnlyMen."
 msgstr "Ez a webhely tiltólistán van, ezért nem használható."
 
 #: src/components/dialogs/LinkWarning.tsx:95
@@ -15448,12 +15448,12 @@ msgstr "Ez a hivatkozás az alábbi honlapra mutat:"
 
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
-msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Ennek a(z) <0>{0}</0> által létrehozott listának a címe vagy leírása lehetséges, hogy megsérti a Bluesky közösségi irányelveit."
+msgid "This list – created by <0>{0}</0> – contains possible violations of OnlyMen's community guidelines in its name or description."
+msgstr "Ennek a(z) <0>{0}</0> által létrehozott listának a címe vagy leírása lehetséges, hogy megsérti az OnlyMen közösségi irányelveit."
 
 #: src/screens/List/ListHiddenScreen.tsx:149
-msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Ennek az Általad létrehozott listának a címe vagy leírása lehetséges, hogy megsérti a Bluesky közösségi irányelveit."
+msgid "This list – created by you – contains possible violations of OnlyMen's community guidelines in its name or description."
+msgstr "Ennek az Általad létrehozott listának a címe vagy leírása lehetséges, hogy megsérti az OnlyMen közösségi irányelveit."
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -15492,8 +15492,8 @@ msgstr ""
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
-msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "A bejegyzés adatai szerint az eredeti létrehozási dátuma <0>{0}</0> volt, de először ekkor jelent meg a Blueskyon: <1>{1}</1>"
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by OnlyMen on <1>{1}</1>."
+msgstr "A bejegyzés adatai szerint az eredeti létrehozási dátuma <0>{0}</0> volt, de először ekkor jelent meg az OnlyMenen: <1>{1}</1>"
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -15611,8 +15611,8 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "A videó előnézetét a böngésző nem tudja megjeleníteni, de ettől azt még fel lehet tölteni."
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
-msgstr "A különböző Bluesky-alkalmazásokban elért személyek becsült száma. Ezt a számot csak Te láthatod."
+msgid "This view count estimates how often your post was seen in OnlyMen’s apps. Only you can see this number."
+msgstr "A különböző OnlyMen-alkalmazásokban elért személyek becsült száma. Ezt a számot csak Te láthatod."
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
 msgid "This will create a new list with the same name, description, and members as this Starter Pack."
@@ -15624,8 +15624,8 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "Ezzel a(z) „{0}” kifejezés el lesz távolítva az elnémított szavak listájáról. Később bármikor újra felveheted."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
-msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "Ez véglegesen törölni fogja a(z) <0>{currentHandle}</0> Bluesky-fiókot és minden hozzá tartozó adatot. Ez a fiókot használó többi <1>AT Protokoll</1>-szolgáltatást is érinti."
+msgid "This will irreversibly delete your OnlyMen account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgstr "Ez véglegesen törölni fogja a(z) <0>{currentHandle}</0> OnlyMen-fiókot és minden hozzá tartozó adatot. Ez a fiókot használó többi <1>AT Protokoll</1>-szolgáltatást is érinti."
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15809,8 +15809,8 @@ msgid "Trending GIFs"
 msgstr "Felkapott GIF-ek"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Bluesky"
-msgstr "Felkapott a Blueskyon"
+msgid "Trending on OnlyMen"
+msgstr "Felkapott az OnlyMenen"
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:94
@@ -15891,8 +15891,8 @@ msgid "Type:"
 msgstr "Típus:"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
-msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "Nincs hozzáférésünk a tartózkodási helyedhez. Engedélyezned kell a Bluesky helyelérését a rendszerbeállításokban."
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for OnlyMen."
+msgstr "Nincs hozzáférésünk a tartózkodási helyedhez. Engedélyezned kell az OnlyMen helyelérését a rendszerbeállításokban."
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -16067,12 +16067,12 @@ msgid "Unfortunately, none of your subscribed labelers supports this report type
 msgstr "A feljegyzőid közül egyik sem támogatja ezt a jelentési típust."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
-msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "A megadott születési dátum szerint sajnos túl fiatal vagy a Bluesky használatához."
+msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access OnlyMen."
+msgstr "A megadott születési dátum szerint sajnos túl fiatal vagy az OnlyMen használatához."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
-msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "A saját állításod szerint ebben a régióban sajnos még túl fiatal vagy a Bluesky használatához."
+msgid "Unfortunately, your declared age indicates that you are not old enough to access OnlyMen in your region."
+msgstr "A saját állításod szerint ebben a régióban sajnos még túl fiatal vagy az OnlyMen használatához."
 
 #: src/screens/ModerationInbox/Report.tsx:184
 msgid "Unknown report reason"
@@ -16352,8 +16352,8 @@ msgid "Uploading video..."
 msgstr "Videó feltöltése folyamatban…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
-msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Egy alkalmazásjelszó használatával bármely egyéb Bluesky-kliensbe bejelentkezhetsz, anélkül hogy teljes hozzáférést biztosítanál a fiókodhoz vagy a valódi jelszavadhoz."
+msgid "Use app passwords to sign in to other OnlyMen clients without giving full access to your account or password."
+msgstr "Egy alkalmazásjelszó használatával bármely egyéb OnlyMen-kliensbe bejelentkezhetsz, anélkül hogy teljes hozzáférést biztosítanál a fiókodhoz vagy a valódi jelszavadhoz."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -16383,11 +16383,11 @@ msgid "Use this to sign in to the other app along with your handle."
 msgstr "A másik alkalmazásba a felhasználóneveddel és ezzel jelentkezhetsz be."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
-msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "Add meg a fiókod e-mail-címét vagy egy másik, tulajdonodat képző e-mail-címet, arra az esetre, ha a jövőben a KWS-nek vagy a Blueskynak fel kell vennie Veled a kapcsolatot."
+msgid "Use your account email address, or another real email address you control, in case KWS or OnlyMen needs to contact you."
+msgstr "Add meg a fiókod e-mail-címét vagy egy másik, tulajdonodat képző e-mail-címet, arra az esetre, ha a jövőben a KWS-nek vagy az OnlyMennek fel kell vennie Veled a kapcsolatot."
 
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:63
-msgid "Use your Bluesky account to try apps for blogging, photos, livestreams and more. No starting over."
+msgid "Use your OnlyMen account to try apps for blogging, photos, livestreams and more. No starting over."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:447
@@ -16506,8 +16506,8 @@ msgid "Verification Settings"
 msgstr "Hitelesítési beállítások"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
-msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "A Bluesky a megszokottól eltérően kezeli a hitelesítéseket. <0>További információ</0>."
+msgid "Verifications on OnlyMen work differently than on other platforms. <0>Learn more here.</0>"
+msgstr "Az OnlyMen a megszokottól eltérően kezeli a hitelesítéseket. <0>További információ</0>."
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16777,7 +16777,7 @@ msgstr "További részleteket a blogbejegyzésben olvashatsz (angolul)"
 
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:124
 #: src/screens/Atmosphere/components/AppCard/AppDialog.tsx:134
-msgid "View Bluesky profile"
+msgid "View OnlyMen profile"
 msgstr ""
 
 #: src/screens/Log.tsx:72
@@ -17068,8 +17068,8 @@ msgid "We estimate {estimatedTime} until your account is ready."
 msgstr "A fiókod elkészültéig becsült hátralévő idő: {estimatedTime}"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
-msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "Az életkor-ellenőrzést a <0>Kids Web Services</0> segítségével végezzük. Amikor az Indítás gombra kattintasz, a KWS e-mailben osztja meg Veled a folyamat teljesítéséhez szükséges utasításokat (angol nyelven). Amennyiben ezzel az e-mail-címmel már igazoltad magadat a KWS-en keresztül, akkor nem kell ismét megtenned. A folyamat befejeztével visszatérhetsz a Bluesky böngészéséhez."
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using OnlyMen."
+msgstr "Az életkor-ellenőrzést a <0>Kids Web Services</0> segítségével végezzük. Amikor az Indítás gombra kattintasz, a KWS e-mailben osztja meg Veled a folyamat teljesítéséhez szükséges utasításokat (angol nyelven). Amennyiben ezzel az e-mail-címmel már igazoltad magadat a KWS-en keresztül, akkor nem kell ismét megtenned. A folyamat befejeztével visszatérhetsz az OnlyMen böngészéséhez."
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -17187,7 +17187,7 @@ msgid "We’re having network issues, try again"
 msgstr "Hálózati hiba történt. Próbáld újra."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
-msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
+msgid "We’re introducing a new layer of verification on OnlyMen — an easy-to-see checkmark."
 msgstr "Bevezetjük a hitelesítés egy új formáját: egy könnyen látható jelvényt."
 
 #: src/screens/Signup/index.tsx:140
@@ -17195,8 +17195,8 @@ msgid "We’re so excited to have you join us!"
 msgstr "Örvendünk, hogy megismerhetünk!"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
-msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "Sajnáljuk, de az eszközöd által átadott életkoradatok szerint még nem vagy elég idős a Bluesky használatához."
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access OnlyMen."
+msgstr "Sajnáljuk, de az eszközöd által átadott életkoradatok szerint még nem vagy elég idős az OnlyMen használatához."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -17526,8 +17526,8 @@ msgid "You are a trusted verifier"
 msgstr "Megbítzható hitelesítő vagy"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
-msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "A helyi törvények szerint a Bluesky haszálata előtt igazolnod kell az életkorodat."
+msgid "You are accessing OnlyMen from a region that legally requires us to verify your age before allowing you to access the app."
+msgstr "A helyi törvények szerint az OnlyMen haszálata előtt igazolnod kell az életkorodat."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17552,7 +17552,7 @@ msgstr "Az élőadás-indítási jogosultságodat egy moderátor korlátozta. Az
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
-msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgid "You are currently unable to access OnlyMen's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
 msgstr "Jelenleg nincs hozzáférésed az életkor-igazolási folyamathoz. Ha úgy gondolod, hogy ez hibás megállapítás, vedd fel a kapcsolatot a <0>moderálási csapatunkkal</0>."
 
 #: src/screens/SignupQueued.tsx:175
@@ -17597,7 +17597,7 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "A megjelenített érdeklődési köröket bármikor szerkesztheted a Tartalom és mellékletek menüben."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
 msgstr "Ha szeretnéd, akkor lehetőséged van a fiók <0>átmeneti deaktiválására</0> is. Ezzel a fiókhoz tartozó profil, bejegyzések, hírfolyamok és listák mind eltűnnek más felhasználók számára, viszont lehetőséged lesz bejelentkezéssel újra aktiválni azt."
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
@@ -17631,8 +17631,8 @@ msgid "You can now choose to be notified when specific people post. If there’s
 msgstr "Mostantól feliratkozhatsz egyes személyek tevékenységeire. Ha van olyasvalaki, akinek a bejegyzéseiről szeretnél értesítéseket kapni, akkor nyisd meg a profilját és kattints a Követés gomb mellett található harang ikonra."
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
-msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
-msgstr "Barátokat mostantól hivatkozással vagy QR-kóddal is meghívhatsz a Blueskyra. Oszd meg velük a hivatkozást vagy olvastasd be velük a QR-kódot!"
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on OnlyMen."
+msgstr "Barátokat mostantól hivatkozással vagy QR-kóddal is meghívhatsz az OnlyMenre. Oszd meg velük a hivatkozást vagy olvastasd be velük a QR-kódot!"
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -17735,8 +17735,8 @@ msgid "You have blocked this user. You cannot view their content."
 msgstr "Letiltottad ezt a felhasználót, ezért nem tekintheted meg a tartalmait."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
-msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "Ugyan teljesítetted az életkor-igazolási folyamatot, de az eredmények alapján nem lehetünk biztosak abban, hogy valóban betöltötted-e 18. életévedet. A régiós törvények szerint emiatt a Bluesky bizonyos funkciói továbbra is korlátozva maradnak, amíg nem tudod bizonyítani felnőttlétedet."
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on OnlyMen must remain restricted until you're able to verify you're an adult."
+msgstr "Ugyan teljesítetted az életkor-igazolási folyamatot, de az eredmények alapján nem lehetünk biztosak abban, hogy valóban betöltötted-e 18. életévedet. A régiós törvények szerint emiatt az OnlyMen bizonyos funkciói továbbra is korlátozva maradnak, amíg nem tudod bizonyítani felnőttlétedet."
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17832,23 +17832,23 @@ msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for
 msgstr "Az életkor-igazolási folyamatot már {0} ezelőtt megkezdted. Az e-mailek célba érése akár 5 percig is eltarthat. Várj pár percet, mielőtt újra próbálkoznál."
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr "{timeAgoString} csatlakoztál a Blueskyhoz"
+msgid "You joined OnlyMen {timeAgoString} ago"
+msgstr "{timeAgoString} csatlakoztál az OnlyMenhez"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
-msgid "You joined Bluesky just now"
-msgstr "Épp most csatlakoztál a Blueskyhoz"
+msgid "You joined OnlyMen just now"
+msgstr "Épp most csatlakoztál az OnlyMenhez"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
-msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "{timeAgoString} csatlakoztál a Blueskyhoz egy kezdőcsomag igénybevételével"
+msgid "You joined OnlyMen using a Starter Pack {timeAgoString} ago"
+msgstr "{timeAgoString} csatlakoztál az OnlyMenhez egy kezdőcsomag igénybevételével"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
-msgid "You joined Bluesky using a Starter Pack just now"
-msgstr "Épp most csatlakoztál a Blueskyhoz egy kezdőcsomag igénybevételével"
+msgid "You joined OnlyMen using a Starter Pack just now"
+msgstr "Épp most csatlakoztál az OnlyMenhez egy kezdőcsomag igénybevételével"
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:148
-msgid "You just interacted with content made outside the Bluesky app, without leaving Bluesky. How neat is that?"
+msgid "You just interacted with content made outside the OnlyMen app, without leaving OnlyMen. How neat is that?"
 msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
@@ -17875,8 +17875,8 @@ msgid "You must be a chat owner to remove a member."
 msgstr "Tagokat csak a csoport tulajdonosa távolíthat el."
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "A Bluesky használatához be kell töltened a 13. életévedet. További információért olvasd el a <0>felhasználási feltételeket</0>."
+msgid "You must be at least {MIN_ACCESS_AGE} years old to use OnlyMen. Read our <0>Terms of Service</0> for more information."
+msgstr "Az OnlyMen használatához be kell töltened a {MIN_ACCESS_AGE}. életévedet. További információért olvasd el a <0>felhasználási feltételeket</0>."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17999,8 +17999,8 @@ msgid "You'll follow these people right away"
 msgstr "Ezeket a személyeket rögtön követni fogod"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
-msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr "A funkció használatához a készülék beállításaiban hozzáférést kell biztosítanod a Blueskynak."
+msgid "You'll need to go to the System Settings for OnlyMen and give permission if you want to use this feature."
+msgstr "A funkció használatához a készülék beállításaiban hozzáférést kell biztosítanod az OnlyMennek."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -18051,7 +18051,7 @@ msgstr "Elrejtettél egy szót vagy címkét ebben a bejegyzésben."
 
 #: src/components/contacts/screens/GetContacts.tsx:315
 msgid "You've denied access to your contacts"
-msgstr "A Bluesky jelenleg nem férhet hozzá a névjegyeidhez"
+msgstr "Az OnlyMen jelenleg nem férhet hozzá a névjegyeidhez"
 
 #: src/state/shell/progress-guide.tsx:235
 msgid "You've found some people to follow"
@@ -18146,8 +18146,8 @@ msgid "Your account is suspended"
 msgstr "A fiókod felfüggesztésre került"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
-msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
-msgstr "A Bluesky-fiókod fel van függesztve. A részletekért és a fellebbezési lehetőségekért ellenőrizd az értesítéseidet."
+msgid "Your account is suspended on OnlyMen. See your notices for details and available appeal options."
+msgstr "Az OnlyMen-fiókod fel van függesztve. A részletekért és a fellebbezési lehetőségekért ellenőrizd az értesítéseidet."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:59
@@ -18156,8 +18156,8 @@ msgid "Your account is temporarily suspended"
 msgstr "A fiókod átmenetileg fel van függesztve"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
-msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
-msgstr "A Bluesky-fiókod átmenetileg fel van függesztve. A részletekért és a fellebbezési lehetőségekért ellenőrizd az értesítéseidet."
+msgid "Your account is temporarily suspended on OnlyMen. See your notices for details and available appeal options."
+msgstr "Az OnlyMen-fiókod átmenetileg fel van függesztve. A részletekért és a fellebbezési lehetőségekért ellenőrizd az értesítéseidet."
 
 #: src/components/dms/InitiateChatFlow.tsx:868
 msgid "Your account is too new"
@@ -18181,8 +18181,8 @@ msgid "Your account repository, containing all public data records, can be downl
 msgstr "A fiókod adattára, ami az összes nyilvános adatodat tartalmazza, letölthető egy „CAR” fájlként. Ez a fájl nem tartalmaz csatolt képeket és videókat, sem pedig a személyes adataidat, amelyeket külön kell lekérned."
 
 #: src/screens/Takendown.tsx:211
-msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr "A fiókod megsértette a <0>Bluesky Social felhasználási feltételeit</0>. Küldtünk Számodra egy e-mailt a felfüggesztésed okáról és (adott esetben) hosszáról. Ha úgy gondolod, hogy a felfüggesztés tévedésből történt, lehetőséged van fellebbezni azt."
+msgid "Your account was found to be in violation of the <0>OnlyMen Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
+msgstr "A fiókod megsértette a <0>OnlyMen felhasználási feltételeit</0>. Küldtünk Számodra egy e-mailt a felfüggesztésed okáról és (adott esetben) hosszáról. Ha úgy gondolod, hogy a felfüggesztés tévedésből történt, lehetőséged van fellebbezni azt."
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 msgid "Your account was restored"
@@ -18223,8 +18223,8 @@ msgid "Your contact {name}"
 msgstr "A névjegyzékedben {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
-msgid "Your contact <0/> is on Bluesky"
-msgstr "Megtaláltuk egy ismerősödet a Blueskyon: <0/>"
+msgid "Your contact <0/> is on OnlyMen"
+msgstr "Megtaláltuk egy ismerősödet az OnlyMenen: <0/>"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
 msgid "Your content"
@@ -18262,11 +18262,11 @@ msgid "Your email appears to be invalid."
 msgstr "Az e-mail-címed érvénytelen."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
-msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "A Bluesky teljes funkcionalitásának kihasználásához az e-mail-címed visszaigazolása szükséges."
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of OnlyMen."
+msgstr "Az OnlyMen teljes funkcionalitásának kihasználásához az e-mail-címed visszaigazolása szükséges."
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:127
-msgid "Your favorite is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your favorite is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/state/shell/progress-guide.tsx:214
@@ -18287,8 +18287,8 @@ msgid "Your full handle will be <0>@{0}</0>"
 msgstr "A teljes felhasználóneved: <0>@{0}</0>"
 
 #: src/screens/Login/components/HostingProviderDialog.tsx:182
-msgid "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
-msgstr "E-mail-cím alapján nem lehet megállapítani a tárhelyszolgáltatót, ezért ehhez a Blueskyt feltételezzük. Ellenkező esetben add meg az e-mail-címedet vagy válassz tárhelyszolgáltatót kézileg."
+msgid "Your hosting provider can’t be detected from an email address, so the default OnlyMen service will be used. Enter your username instead, or set your provider manually."
+msgstr "E-mail-cím alapján nem lehet megállapítani a tárhelyszolgáltatót, ezért ehhez az OnlyMent feltételezzük. Ellenkező esetben add meg az e-mail-címedet vagy válassz tárhelyszolgáltatót kézileg."
 
 #: src/view/com/composer/state/video.ts:470
 msgid "Your hosting provider does not support videos this large. Please try again with a smaller file."
@@ -18370,15 +18370,15 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "A saját profilképed más fiókok profilképeivel körülvéve, többrétegű gyűrűs elrendezésben"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "A profilod, bejegyzéseid, hírfolyamaid és listáid mostantól el vannak rejtve a többi Bluesky-felhasználó elől. A fiókod újraaktiválásához jelentkezz be."
+msgid "Your profile, posts, feeds, and lists will no longer be visible to other OnlyMen users. You can reactivate your account at any time by logging in."
+msgstr "A profilod, bejegyzéseid, hírfolyamaid és listáid mostantól el vannak rejtve a többi OnlyMen-felhasználó elől. A fiókod újraaktiválásához jelentkezz be."
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
 msgid "Your pronouns show next to your handle on your profile."
 msgstr "Alább jelezheted, hogy hogyan kívánod másoktól, hogy Rád utaljanak a magyartól eltérő nyelveken. Válaszd ki a kívánt sorrendben a „she⁠/⁠her” (női), „he⁠/⁠him” (férfi) vagy „they⁠/⁠them” (semleges) gombokat az angol nyelven történő automatikus kitöltéshez, vagy gépelj be tetszőleges szöveget az alábbi szövegdobozba."
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:124
-msgid "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your recommendation is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1294
@@ -18417,7 +18417,7 @@ msgid "Your stuff stays yours"
 msgstr ""
 
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:130
-msgid "Your subscription is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+msgid "Your subscription is saved to your account, not to OnlyMen. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1627
