@@ -5290,11 +5290,11 @@ msgstr ""
 msgid "Download"
 msgstr "Download"
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:153
+#: src/screens/Settings/components/ExportCarDialog.tsx:154
 msgid "Download chat data"
 msgstr ""
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:158
+#: src/screens/Settings/components/ExportCarDialog.tsx:159
 msgctxt "button"
 msgid "Download chat data"
 msgstr "Download chat data"
@@ -5312,11 +5312,11 @@ msgstr "Download invite QR code"
 msgid "Download OnlyMen"
 msgstr "Download OnlyMen"
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:122
+#: src/screens/Settings/components/ExportCarDialog.tsx:123
 msgid "Download profile data"
 msgstr "Download profile data"
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:127
+#: src/screens/Settings/components/ExportCarDialog.tsx:128
 msgctxt "button"
 msgid "Download profile data"
 msgstr "Download profile data"
@@ -5858,8 +5858,8 @@ msgstr ""
 msgid "Error message"
 msgstr ""
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:55
-#: src/screens/Settings/components/ExportCarDialog.tsx:85
+#: src/screens/Settings/components/ExportCarDialog.tsx:56
+#: src/screens/Settings/components/ExportCarDialog.tsx:86
 msgid "Error occurred while saving file"
 msgstr ""
 
@@ -6013,7 +6013,7 @@ msgstr ""
 
 #: src/screens/Messages/Settings.tsx:329
 #: src/screens/Messages/Settings.tsx:338
-#: src/screens/Settings/components/ExportCarDialog.tsx:134
+#: src/screens/Settings/components/ExportCarDialog.tsx:135
 msgid "Export my chat data"
 msgstr "Export my chat data"
 
@@ -6022,7 +6022,7 @@ msgstr "Export my chat data"
 msgid "Export my data"
 msgstr ""
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:101
+#: src/screens/Settings/components/ExportCarDialog.tsx:102
 msgid "Export my profile data"
 msgstr "Export my profile data"
 
@@ -6525,8 +6525,8 @@ msgstr ""
 msgid "Fetch update"
 msgstr ""
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:51
-#: src/screens/Settings/components/ExportCarDialog.tsx:81
+#: src/screens/Settings/components/ExportCarDialog.tsx:52
+#: src/screens/Settings/components/ExportCarDialog.tsx:82
 msgid "File saved successfully!"
 msgstr ""
 
@@ -10657,6 +10657,10 @@ msgstr ""
 #: src/screens/Settings/Settings.tsx:471
 msgid "Open system log"
 msgstr ""
+
+#: src/screens/Settings/components/ExportCarDialog.tsx:175
+msgid "Open the OnlyMen help center"
+msgstr "Open the OnlyMen help center"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:448
 msgid "Open this group chat"
@@ -15532,9 +15536,9 @@ msgstr "This exact phrase"
 msgid "This feature allows users to receive notifications for your new posts and replies. Who do you want to enable this for?"
 msgstr ""
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:170
-msgid "This feature is in beta. You can read more about repository exports in <0>this blogpost</0>."
-msgstr ""
+#: src/screens/Settings/components/ExportCarDialog.tsx:171
+msgid "This feature is in beta. You can read more about repository exports in the <0>OnlyMen help center</0>."
+msgstr "This feature is in beta. You can read more about repository exports in the <0>OnlyMen help center</0>."
 
 #: src/lib/hooks/useCleanError.ts:63
 msgid "This feature is not available while using an app password. Please sign in with your main password."
@@ -16958,10 +16962,6 @@ msgstr "View author profile"
 msgid "View blocked user's profile"
 msgstr ""
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:174
-msgid "View blogpost for more details"
-msgstr ""
-
 #: src/screens/Log.tsx:72
 msgid "View debug entry"
 msgstr ""
@@ -17810,7 +17810,7 @@ msgstr "You can also <0>temporarily deactivate</0> your account instead. Your pr
 msgid "You can also discover new Custom Feeds to follow."
 msgstr ""
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:143
+#: src/screens/Settings/components/ExportCarDialog.tsx:144
 msgid "You can also download your chat data as a \"JSONL\" file. This file only includes chat messages that you have sent and does not include chat messages that you have received."
 msgstr ""
 
@@ -18389,7 +18389,7 @@ msgctxt "moderation-inbox-setting"
 msgid "Your account notifications"
 msgstr "Your account notifications"
 
-#: src/screens/Settings/components/ExportCarDialog.tsx:111
+#: src/screens/Settings/components/ExportCarDialog.tsx:112
 msgid "Your account repository, containing all public data records, can be downloaded as a \"CAR\" file. This file does not include media embeds, such as images, or your private data, which must be fetched separately."
 msgstr ""
 
