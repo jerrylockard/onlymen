@@ -453,26 +453,26 @@ module.exports = function (_config) {
               /*
                * Uncompressed TTF rather than WOFF2: iOS decompresses WOFF2
                * fonts on every launch, which took ~200 ms of the startup
-               * critical path. These are the same Inter 4.001 fonts as the
+               * critical path. These are the same variable fonts as the
                * WOFF2 files used on web.
                */
               fonts: [
-                './assets/fonts/inter/InterVariable.ttf',
-                './assets/fonts/inter/InterVariable-Italic.ttf',
+                './assets/fonts/manrope/ManropeVariable.ttf',
+                './assets/fonts/cormorant/CormorantGaramondVariable.ttf',
+                './assets/fonts/cormorant/CormorantGaramondVariable-Italic.ttf',
               ],
             },
             android: {
               fonts: [
-                './assets/fonts/inter/InterVariable.woff2',
-                './assets/fonts/inter/InterVariable-Italic.woff2',
-                './assets/fonts/inter/Inter-Regular.otf',
-                './assets/fonts/inter/Inter-Italic.otf',
-                './assets/fonts/inter/Inter-Medium.otf',
-                './assets/fonts/inter/Inter-MediumItalic.otf',
-                './assets/fonts/inter/Inter-SemiBold.otf',
-                './assets/fonts/inter/Inter-SemiBoldItalic.otf',
-                './assets/fonts/inter/Inter-Bold.otf',
-                './assets/fonts/inter/Inter-BoldItalic.otf',
+                './assets/fonts/manrope/Manrope-Regular.ttf',
+                './assets/fonts/manrope/Manrope-Medium.ttf',
+                './assets/fonts/manrope/Manrope-SemiBold.ttf',
+                './assets/fonts/manrope/Manrope-Bold.ttf',
+                './assets/fonts/manrope/Manrope-ExtraBold.ttf',
+                './assets/fonts/cormorant/CormorantGaramond-SemiBold.ttf',
+                './assets/fonts/cormorant/CormorantGaramond-SemiBoldItalic.ttf',
+                './assets/fonts/cormorant/CormorantGaramond-Bold.ttf',
+                './assets/fonts/cormorant/CormorantGaramond-BoldItalic.ttf',
               ],
             },
           },

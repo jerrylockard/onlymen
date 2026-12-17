@@ -36,31 +36,84 @@ export function setFontFamily(fontFamily: Device['fontFamily']) {
   device.set(['fontFamily'], fontFamily)
 }
 
+/**
+ * Text at least this big (the `text_2xl` atom) and at least semi-bold is
+ * treated as a title and set in Cormorant Garamond. Everything else uses
+ * Manrope.
+ */
+const HEADING_MIN_FONT_SIZE = 20.6
+const HEADING_MIN_FONT_WEIGHT = 600
+
+function getNumericFontWeight(fontWeight: TextStyle['fontWeight']) {
+  if (fontWeight === 'bold') return 700
+  if (fontWeight === 'normal' || fontWeight === undefined) return 400
+  return Number(fontWeight) || 400
+}
+
+/**
+ * Whether a text style is a big title that should use the heading font.
+ * Pass `baseFontSize` when `style.fontSize` has already been scaled by the
+ * user's font size setting, so the choice doesn't change with that setting.
+ */
+export function isHeadingStyle(
+  style: TextStyle,
+  baseFontSize: number | undefined = style.fontSize,
+) {
+  return (
+    (baseFontSize ?? 0) >= HEADING_MIN_FONT_SIZE &&
+    getNumericFontWeight(style.fontWeight) >= HEADING_MIN_FONT_WEIGHT
+  )
+}
+
 /*
- * Unused fonts are commented out, but the files are there if we need them.
+ * Inter is no longer bundled, but its files are still in assets/fonts/inter
+ * if we need them.
  */
 export function applyFonts(
   style: MutableTextStyle,
   fontFamily: 'system' | 'theme',
+  {
+    baseFontSize,
+    allowHeading = true,
+  }: {
+    /**
+     * The font size before the user's font scale was applied, if
+     * `style.fontSize` is already scaled.
+     */
+    baseFontSize?: number
+    /**
+     * Set to false for text inputs, which should always use the body font.
+     */
+    allowHeading?: boolean
+  } = {},
 ) {
   if (fontFamily === 'theme') {
-    if (IS_ANDROID) {
-      style.fontFamily =
-        {
-          400: 'Inter-Regular',
-          500: 'Inter-Medium',
-          600: 'Inter-SemiBold',
-          700: 'Inter-Bold',
-          800: 'Inter-Bold',
-          900: 'Inter-Bold',
-        }[String(style.fontWeight || '400')] || 'Inter-Regular'
+    const heading = allowHeading && isHeadingStyle(style, baseFontSize)
+    const weight = getNumericFontWeight(style.fontWeight)
 
-      if (style.fontStyle === 'italic') {
-        if (style.fontFamily === 'Inter-Regular') {
-          style.fontFamily = 'Inter-Italic'
-        } else {
+    if (IS_ANDROID) {
+      if (heading) {
+        style.fontFamily =
+          weight >= 700
+            ? 'CormorantGaramond-Bold'
+            : 'CormorantGaramond-SemiBold'
+
+        if (style.fontStyle === 'italic') {
           style.fontFamily += 'Italic'
         }
+      } else {
+        /*
+         * Manrope has no italic, so italic text shows upright on Android.
+         */
+        style.fontFamily =
+          {
+            400: 'Manrope-Regular',
+            500: 'Manrope-Medium',
+            600: 'Manrope-SemiBold',
+            700: 'Manrope-Bold',
+            800: 'Manrope-ExtraBold',
+            900: 'Manrope-ExtraBold',
+          }[weight] || 'Manrope-Regular'
       }
 
       /*
@@ -68,21 +121,29 @@ export function applyFonts(
        */
       delete style.fontWeight
       delete style.fontStyle
-    } else {
-      style.fontFamily = 'InterVariable'
+    } else if (heading) {
+      style.fontFamily = 'CormorantGaramondVariable'
 
       if (style.fontStyle === 'italic') {
         style.fontFamily += 'Italic'
       }
+    } else {
+      /*
+       * Manrope has no italic file. We leave `fontStyle: 'italic'` in place
+       * so the platform can slant it where it supports that.
+       */
+      style.fontFamily = 'ManropeVariable'
     }
 
     if (IS_WEB) {
       // fallback families only supported on web
-      style.fontFamily += `, ${WEB_FONT_FAMILIES}`
+      style.fontFamily += heading
+        ? `, Georgia, "Times New Roman", serif`
+        : `, ${WEB_FONT_FAMILIES}`
     }
 
     /**
-     * Disable contextual alternates and emoji overrides in Inter
+     * Disable contextual alternates and emoji overrides
      * {@link https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant}
      */
     if (IS_WEB) {

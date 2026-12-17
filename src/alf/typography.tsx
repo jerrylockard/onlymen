@@ -36,7 +36,8 @@ export function normalizeTextStyles(
   const s: MutableTextStyle = {...flatten(styles)}
 
   // should always be defined on these components
-  s.fontSize = (s.fontSize || atoms.text_md.fontSize) * fontScale
+  const baseFontSize = s.fontSize || atoms.text_md.fontSize
+  s.fontSize = baseFontSize * fontScale
 
   if (s?.lineHeight) {
     if (s.lineHeight !== 0 && s.lineHeight <= 2) {
@@ -46,7 +47,7 @@ export function normalizeTextStyles(
     s.lineHeight = s.fontSize
   }
 
-  applyFonts(s, fontFamily)
+  applyFonts(s, fontFamily, {baseFontSize})
 
   return s
 }

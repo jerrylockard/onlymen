@@ -239,7 +239,7 @@ export function createInput(Component: typeof TextInput) {
       ]),
     }
 
-    applyFonts(flattened, fonts.family)
+    applyFonts(flattened, fonts.family, {allowHeading: false})
 
     if (flattened.fontSize) {
       flattened.fontSize = Math.round(
